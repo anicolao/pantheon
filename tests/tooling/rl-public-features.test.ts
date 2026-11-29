@@ -65,8 +65,13 @@ test('pending effects preserve order and worship fields distinguish favored from
 }));
 
 test('queue schema covers every current standard action plus leader trigger',()=>{
- const actionMaximum=Math.max(...deckIds.filter(id=>definition(id).type==='Action').map(id=>actionEffects(id).length));
- const leaderMaximum=Math.max(...['melia','nereon','thaleia','doreios'].map(id=>leaderEffects(id).length));
- expect(actionMaximum+leaderMaximum).toBeLessThanOrEqual(maxPublicQueue);
+ // Only a matching god's Action can append a leader trigger. Combining the
+ // longest Poseidon Action with Melia's two effects invents an impossible queue.
+ for(const id of deckIds.filter(id=>definition(id).type==='Action')){
+  for(const leader of ['melia','nereon','thaleia','doreios']){
+   const trigger=definition(id).god===definition(leader).god?leaderEffects(leader):[];
+   expect(actionEffects(id).length+trigger.length).toBeLessThanOrEqual(maxPublicQueue);
+  }
+ }
  expect(new Set(extraFeatureNames).size).toBe(extraFeatureNames.length);
 });
