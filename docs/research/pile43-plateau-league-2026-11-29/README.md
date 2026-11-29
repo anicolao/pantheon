@@ -76,3 +76,11 @@ Theseus's refreshed matrix share is 46.07%; Thaleia remains his hardest opponent
 No batch-5 profile passed the improvement gate. Five profiles selected the incumbent, giving exactly zero paired change; the three selected trained checkpoints scored -1.58, -2.29, and -1.76 percentage points relative to their baselines. `theseus-first-plateau.json` records all comparisons. The accepted Theseus model is retained and marked operationally plateaued against the current field.
 
 Batch 6 returns to Perseus, currently weakest at 40.14% development-matrix share, with Thaleia the hardest opponent (16.25% Perseus share). His earlier plateau is no longer valid after Theseus's promotion. Eight new profiles start from the accepted Perseus checkpoint against the latest field.
+
+## Perseus plateau against promoted Theseus
+
+Batch 6 found no significant Perseus improvement against the updated field. Five profiles selected the incumbent. The three trained selections produced paired changes of -0.49, -1.65, and +1.74 percentage points; the positive result's simultaneous 95% interval was -0.69 to +4.18 points. The accepted Perseus model is retained. `perseus-retest-plateau.json` records all eight comparisons.
+
+Theseus and Perseus now have plateau marks against the same field. Batch 7 trains Doreios, the weakest unchecked leader, with eight profiles. His development-matrix win share is 45.36%; the improved Theseus is his hardest matchup (34.75% Doreios share).
+
+A separate 5,600-game audit of this field uses fresh seeds, recorded in `second-promotion-independent-audit.json`. It gives Theseus 46.07%, Perseus 39.61%, and Doreios 44.89% overall. This audit is descriptive and was not used for promotion, checkpoint selection, or training order.

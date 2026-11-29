@@ -1,0 +1,108 @@
+{
+  "batch": 6,
+  "leader": "perseus",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.3939732142857143,
+      "candidateShare": 0.3939732142857143
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.3941127232142857,
+      "candidateShare": 0.3941127232142857
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.0048828125,
+      "simultaneous95": [
+        -0.029683203097691645,
+        0.019917578097691645
+      ],
+      "baselineShare": 0.40220424107142855,
+      "candidateShare": 0.39732142857142855
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.3921595982142857,
+      "candidateShare": 0.3921595982142857
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": -0.016462053571428572,
+      "simultaneous95": [
+        -0.042948522307453205,
+        0.01002441516459606
+      ],
+      "baselineShare": 0.39453125,
+      "candidateShare": 0.37806919642857145
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.38895089285714285,
+      "candidateShare": 0.38895089285714285
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.39662388392857145,
+      "candidateShare": 0.39662388392857145
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-2",
+      "accepted": false,
+      "delta": 0.017438616071428572,
+      "simultaneous95": [
+        -0.006911394466681209,
+        0.04178862660953835
+      ],
+      "baselineShare": 0.38881138392857145,
+      "candidateShare": 0.40625
+    }
+  ],
+  "nextLeader": "doreios",
+  "plateauLeaders": [
+    "theseus",
+    "perseus"
+  ],
+  "meaning": "No significant improvement detected against field containing the promoted Theseus. Any later promotion clears these marks."
+}
