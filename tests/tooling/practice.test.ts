@@ -66,7 +66,7 @@ test('production card effects retain versioned compatibility except the explicit
    else if(card.type==='Action'&&!card.uniqueStartingCard)expect(card.supply).toEqual({2:6,3:9,4:12});
    else expect(card.supply).toEqual(definition.supply);
    if(card.type==='Action')expect(live.actionEffects(card.id)).toEqual(other.actionEffects(card.id));
-   if(card.type==='Leader')expect(live.leaderEffects(card.id)).toEqual([...other.leaderEffects(card.id),...(card.id==='melia'?[{kind:'discard',source:'melia',amount:1}]:[])]);
+   if(card.type==='Leader')expect(live.leaderEffects(card.id)).toEqual([...other.leaderEffects(card.id),...(card.id==='melia'?[{kind:'discard' as const,source:'melia',amount:1}]:[])]);
    if(card.type==='Event')for(const favored of [false,true])expect(live.worshipEffects(card.id,favored)).toEqual(other.worshipEffects(card.id,favored));
   }
  }
