@@ -1,0 +1,164 @@
+{
+  "batch": 1,
+  "selectedCandidate": 2,
+  "leader": "perseus",
+  "actorSHA256": "4e052f1c1f88e6b6bc1de798886f8f8695285a5712177233769435ed73f2ff38",
+  "baselineShare": 0.3726283482142857,
+  "candidateShare": 0.4243861607142857,
+  "delta": 0.0517578125,
+  "simultaneous95": [
+    0.024721936936120903,
+    0.0787936880638791
+  ],
+  "developmentMatrix": {
+    "melia": {
+      "perseus": 0.54,
+      "theseus": 0.5775,
+      "thaleia": 0.24,
+      "echo": 0.63,
+      "nereon": 0.485,
+      "achilles": 0.545,
+      "doreios": 0.5625
+    },
+    "perseus": {
+      "melia": 0.45999999999999996,
+      "thaleia": 0.16249999999999998,
+      "doreios": 0.5025,
+      "theseus": 0.565,
+      "echo": 0.4275,
+      "nereon": 0.3275,
+      "achilles": 0.51
+    },
+    "echo": {
+      "achilles": 0.5625,
+      "nereon": 0.4675,
+      "melia": 0.37,
+      "theseus": 0.5825,
+      "perseus": 0.5725,
+      "doreios": 0.435,
+      "thaleia": 0.47
+    },
+    "achilles": {
+      "echo": 0.4375,
+      "theseus": 0.605,
+      "doreios": 0.55,
+      "thaleia": 0.30000000000000004,
+      "melia": 0.45499999999999996,
+      "nereon": 0.5575,
+      "perseus": 0.49
+    },
+    "theseus": {
+      "melia": 0.4225,
+      "doreios": 0.6,
+      "thaleia": 0.15249999999999997,
+      "echo": 0.4175,
+      "perseus": 0.435,
+      "achilles": 0.395,
+      "nereon": 0.44999999999999996
+    },
+    "thaleia": {
+      "melia": 0.76,
+      "perseus": 0.8375,
+      "theseus": 0.8475,
+      "nereon": 0.65,
+      "doreios": 0.605,
+      "achilles": 0.7,
+      "echo": 0.53
+    },
+    "nereon": {
+      "echo": 0.5325,
+      "doreios": 0.5175,
+      "melia": 0.515,
+      "thaleia": 0.35,
+      "perseus": 0.6725,
+      "theseus": 0.55,
+      "achilles": 0.4425
+    },
+    "doreios": {
+      "nereon": 0.48250000000000004,
+      "theseus": 0.4,
+      "perseus": 0.4975,
+      "echo": 0.565,
+      "thaleia": 0.395,
+      "achilles": 0.45,
+      "melia": 0.4375
+    }
+  },
+  "independentMatrix": {
+    "melia": {
+      "perseus": 0.55,
+      "theseus": 0.6825,
+      "thaleia": 0.3075,
+      "echo": 0.595,
+      "nereon": 0.42500000000000004,
+      "achilles": 0.4925,
+      "doreios": 0.55
+    },
+    "perseus": {
+      "melia": 0.44999999999999996,
+      "thaleia": 0.16500000000000004,
+      "doreios": 0.5275000000000001,
+      "theseus": 0.5375,
+      "echo": 0.4275,
+      "nereon": 0.3225,
+      "achilles": 0.48750000000000004
+    },
+    "echo": {
+      "achilles": 0.565,
+      "nereon": 0.4775,
+      "melia": 0.405,
+      "theseus": 0.6375,
+      "perseus": 0.5725,
+      "doreios": 0.465,
+      "thaleia": 0.395
+    },
+    "achilles": {
+      "echo": 0.43500000000000005,
+      "theseus": 0.6425000000000001,
+      "doreios": 0.5175000000000001,
+      "thaleia": 0.23250000000000004,
+      "melia": 0.5075000000000001,
+      "nereon": 0.5349999999999999,
+      "perseus": 0.5125
+    },
+    "theseus": {
+      "melia": 0.3175,
+      "doreios": 0.6425000000000001,
+      "thaleia": 0.135,
+      "echo": 0.36250000000000004,
+      "perseus": 0.4625,
+      "achilles": 0.3575,
+      "nereon": 0.43999999999999995
+    },
+    "thaleia": {
+      "melia": 0.6925,
+      "perseus": 0.835,
+      "theseus": 0.865,
+      "nereon": 0.635,
+      "doreios": 0.6225,
+      "achilles": 0.7675,
+      "echo": 0.605
+    },
+    "nereon": {
+      "echo": 0.5225,
+      "doreios": 0.5325,
+      "melia": 0.575,
+      "thaleia": 0.365,
+      "perseus": 0.6775,
+      "theseus": 0.56,
+      "achilles": 0.465
+    },
+    "doreios": {
+      "nereon": 0.4675,
+      "theseus": 0.3575,
+      "perseus": 0.4725,
+      "echo": 0.5349999999999999,
+      "thaleia": 0.37749999999999995,
+      "achilles": 0.4825,
+      "melia": 0.44999999999999996
+    }
+  },
+  "independentSeedPrefix": "pile43-first-promotion-independent-20261129-v1",
+  "independentGames": 5600,
+  "independentUse": "Additional descriptive field audit; not used for promotion or checkpoint selection."
+}

@@ -50,3 +50,11 @@ During the first batch, completed candidates freed cores while late-started prof
 The first batch's rules and results remain unchanged. After it is recorded, the orchestrator requests a checkpointed controller stop, saves warm-start artifacts, and resumes with eight synchronized candidates. `sourceRevisions` retains the old source hashes and records the scheduler/trainer-only upgrade; changes to game or observation code are forbidden by this upgrade path. The run's `pipeline.py`, `pipeline-status.json`, and `warm-starts-first-batch.json` record this transition.
 
 Statistical-gate unit tests additionally check that a gain passing an uncorrected 95% test can fail the eight-candidate correction, that a sufficiently strong gain passes, and that mismatched paired game identities are rejected.
+
+## First promotion
+
+Perseus candidate 2 (`ppo-8`) was accepted after all eight candidates finished. Five passed the corrected gate. On its 3,584 fresh paired confirmation games, win share increased from 37.26% to 42.44%, a +5.18 percentage-point gain (simultaneous 95% interval +2.47 to +7.88 points).
+
+The refreshed development matrix gives Perseus 42.21%; an additional 5,600-game matrix on independent seeds gives 41.68%. Thaleia remains his hardest matchup (16.25% and 16.50% respectively). Theseus is now weakest (41.04% development, 38.82% independent), but Perseus continues until a batch fails the improvement gate. `first-promotion.json` records both matrices and the selected actor hash. The extra matrix was not used for promotion or checkpoint selection.
+
+The scheduler handoff completed successfully. Batch 2 was interrupted during the handoff, with its artifacts retained; synchronized training resumes as batch 3. Four profiles use screened continuation checkpoints and four start from the accepted incumbent. All compare against the accepted first-promotion checkpoint. The one-use warm-start manifest was consumed and cleared after all eight jobs launched.
