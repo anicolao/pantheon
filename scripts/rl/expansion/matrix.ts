@@ -5,14 +5,16 @@ import {gzipSync,gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {resolve} from 'node:path';
 import {ExpansionEnvironment,type Manifest} from './environment';
+import {LeagueEnvironment} from './league_environment';
+import {deployQueueFeatures} from './deploy_schema';
 import {commands,observation,leaders} from './schema';
 const hash=(path:string)=>createHash('sha256').update(readFileSync(path)).digest('hex');
 if(!isMainThread){
  let pair='',env:ExpansionEnvironment;
  parentPort!.on('message',({a,b,index}:{a:string;b:string;index:number})=>{
-  if(pair!==a+'--'+b){pair=a+'--'+b;env=new ExpansionEnvironment(a,workerData.manifest,b);}
+  if(pair!==a+'--'+b){pair=a+'--'+b;env=JSON.parse(readFileSync(workerData.manifest,'utf8')).baseField?new LeagueEnvironment(a,workerData.manifest,b):new ExpansionEnvironment(a,workerData.manifest,b);}
   let state=env.reset(`${workerData.prefix}:${pair}:${index}`);
-  while(!state.done){const options=commands(env.game);state=env.step(env.actors[a].action(observation(env.game),options.map(Boolean)));}
+  while(!state.done){const options=commands(env.game);state=env.step(env.actors[a].action(env instanceof LeagueEnvironment&&env.queueActors.has(a)?[...observation(env.game),...deployQueueFeatures(env.game.turn.deploy??[])]:observation(env.game),options.map(Boolean)));}
   parentPort!.postMessage({pair,index,info:state.info,replay:gzipSync(JSON.stringify({info:state.info,events:env.events}))});
  });
 }else{
@@ -22,7 +24,7 @@ if(!isMainThread){
  if(!Number.isSafeInteger(games)||games<4||games%2||!Number.isSafeInteger(workers)||workers<1)throw Error('Even game count and positive workers required');
  if(field.stageLeaders.length!==8||leaders.some(l=>!field.actors[l]))throw Error('Eight trained actors required');
  const pairs=leaders.flatMap((a,i)=>leaders.slice(i+1).map(b=>({a,b,pair:a+'--'+b}))),rows:Record<string,any[]>={};
- const protocol={manifest,manifestSHA256:hash(manifest),gamesPerPair:games,workers,prefix,pairs,sourceHashes:Object.fromEntries(['scripts/rl/expansion/matrix.ts','scripts/rl/expansion/environment.ts','scripts/rl/expansion/schema.ts','src/lib/game/actions.ts','src/lib/game/setup.ts'].map(p=>[p,hash(p)]))};
+ const protocol={manifest,manifestSHA256:hash(manifest),gamesPerPair:games,workers,prefix,pairs,sourceHashes:Object.fromEntries(['scripts/rl/expansion/matrix.ts','scripts/rl/expansion/environment.ts','scripts/rl/expansion/league_environment.ts','scripts/rl/expansion/schema.ts','src/lib/bots/expansion-schema.ts','src/lib/bots/deploy-schema.ts','src/lib/bots/rl-runtime.ts','src/lib/game/actions.ts','src/lib/game/setup.ts','src/lib/game/cards.ts','src/lib/game/expansion-cards.ts'].map(p=>[p,hash(p)]))};
  mkdirSync(out,{recursive:true});const protocolPath=resolve(out,'protocol.json');
  if(existsSync(protocolPath)){if(JSON.stringify(JSON.parse(readFileSync(protocolPath,'utf8')))!==JSON.stringify(protocol))throw Error('Cannot resume different matrix protocol');}
  else writeFileSync(protocolPath,JSON.stringify(protocol,null,2));
