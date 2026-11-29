@@ -16,10 +16,15 @@ class QueueGame(gym.Wrapper):
  def action_masks(self):return self.env.action_masks()
 def vector_queue(workers,prefix,field):
  return SubprocVecEnv([lambda i=i,leader=LEADER:QueueGame(LeagueGame(i,workers,prefix,leader,field)) for i in range(workers)],start_method='spawn')
+class BudgetProgress(Progress):
+ def __init__(self,deadline,stop_file):super().__init__();self.deadline=deadline;self.stop_file=stop_file
+ def _on_step(self):
+  keep=super()._on_step()
+  return keep and not ((self.deadline and time.time()>=self.deadline) or (self.stop_file and Path(self.stop_file).exists()))
 LEADER="achilles"
 def main():
  global LEADER
- p=argparse.ArgumentParser();p.add_argument('--screen',type=int,default=896);p.add_argument('--confirm',type=int,default=3584);p.add_argument('--leader',required=True);p.add_argument('--field',required=True);p.add_argument('--checkpoint');p.add_argument('--output',required=True);p.add_argument('--prefix',required=True);p.add_argument('--ruleset',default='recorded-engine');p.add_argument('--eval-prefix',default='independent-deploy-learner-eval-v1');p.add_argument('--workers',type=int,default=16);p.add_argument('--steps',type=int,default=4194304);p.add_argument('--lr',type=float,default=.0001);p.add_argument('--entropy',type=float,default=.003);p.add_argument('--temperature',type=float,default=1.);args=p.parse_args();LEADER=args.leader
+ p=argparse.ArgumentParser();p.add_argument('--deadline',type=float);p.add_argument('--stop-file');p.add_argument('--screen',type=int,default=896);p.add_argument('--confirm',type=int,default=3584);p.add_argument('--leader',required=True);p.add_argument('--field',required=True);p.add_argument('--checkpoint');p.add_argument('--output',required=True);p.add_argument('--prefix',required=True);p.add_argument('--ruleset',default='recorded-engine');p.add_argument('--eval-prefix',default='independent-deploy-learner-eval-v1');p.add_argument('--workers',type=int,default=16);p.add_argument('--steps',type=int,default=4194304);p.add_argument('--lr',type=float,default=.0001);p.add_argument('--entropy',type=float,default=.003);p.add_argument('--temperature',type=float,default=1.);args=p.parse_args();LEADER=args.leader
  assert args.steps%8==0 and args.screen%args.workers==args.confirm%args.workers==0 and args.screen%14==args.confirm%14==0
  torch.set_num_threads(1);torch.manual_seed(281129);np.random.seed(281129)
  out=Path(args.output).resolve();out.mkdir(parents=True);field=json.loads(Path(args.field).read_text());field['focusNewest']=False;frozen=out/'field.json';write(frozen,field)
@@ -43,15 +48,22 @@ def main():
   write(out/'migration.json',dict(oldFeatures=old.observation_space.shape[0],newFeatures=meta['features'],zeroInitializedExtraInputs=old.observation_space.shape[0]!=meta['features'],maxLogProbabilityDifference=delta,sourceCheckpoint=source_checkpoint))
   model.save(out/'incumbent');incumbent=MaskablePPO.load(out/'incumbent',device='cpu')
   with torch.no_grad():model.policy.action_net.weight.mul_(args.temperature);model.policy.action_net.bias.mul_(args.temperature)
+  def stopped():return (args.deadline and time.time()>=args.deadline) or (args.stop_file and Path(args.stop_file).exists())
+  def stop_at(label):
+   write(out/'status.json',dict(state='stopped',steps=model.num_timesteps,checkpoint=str(out/(label+'.zip')),reason='time budget or stop request'));return
+  if stopped():return stop_at('incumbent')
   def assess(m,label,namespace,n):
    rows=evaluate(evaluation,m,namespace,n);write(out/f'{label}-{namespace}.json',rows)
    result={**summary(rows),'nikeMarketActions':sum(r['nikeMarketActions'] for r in rows),'nikeWorships':sum(r['nikeWorships'] for r in rows),'gamesUsingNikeMarketActions':sum(r['nikeMarketActions']>0 for r in rows),'territoryDeploys':sum(r.get('territoryDeploys',0) for r in rows),'territoryDeployDraws':sum(r.get('territoryDeployDraws',0) for r in rows),'treasureDeploys':sum(r.get('treasureDeploys',0) for r in rows),'treasureDeployResolutions':sum(r.get('treasureDeployResolutions',0) for r in rows),'treasureDeployBonusCoins':sum(r.get('treasureDeployBonusCoins',0) for r in rows)}
    print(json.dumps(dict(stage=namespace,label=label,**result)),flush=True);return rows,result
   _,base=assess(incumbent,'incumbent','screen',args.screen);scores={'incumbent':base}
   for segment in range(8):
+   if stopped():return stop_at('incumbent' if segment==0 else 'ppo-'+str(segment))
    write(out/'status.json',dict(state='training',segment=segment+1,steps=segment*args.steps//8,scores=scores))
-   train.env_method('schedule','train-'+str(segment));model._last_obs=None;model.learn(total_timesteps=args.steps//8,reset_num_timesteps=segment==0,callback=Progress());label='ppo-'+str(segment+1);model.save(out/label)
+   train.env_method('schedule','train-'+str(segment));model._last_obs=None;model.learn(total_timesteps=args.steps//8,reset_num_timesteps=segment==0,callback=BudgetProgress(args.deadline,args.stop_file));label='ppo-'+str(segment+1);model.save(out/label)
+   if stopped():return stop_at(label)
    _,scores[label]=assess(model,label,'screen',args.screen);write(out/'screens.json',scores)
+  if stopped():return stop_at('ppo-8')
   best=max(scores,key=lambda name:scores[name]['share']);write(out/'selection.json',dict(selected=best,scores=scores));write(out/'status.json',dict(state='confirming',selected=best,steps=args.steps))
   a,baseline=assess(incumbent,'incumbent','confirm',args.confirm);candidate=MaskablePPO.load(out/best,device='cpu');b,result=assess(candidate,best,'confirm',args.confirm);comparison=paired(a,b)
   actor=export(candidate,LEADER,out/'selected.json',meta['schema'],out/(best+'.zip'))
