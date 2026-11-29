@@ -31,3 +31,12 @@ Artifacts: `balance-diagnostics/pile43-plateau-league-20261129/`.
 - `STOP`: creating this file requests a checkpointed stop.
 
 Run dependencies through `nix develop /tmp/pantheon-design-nix#rl` (the project's exact flake and lock). Resume with the same source snapshot and `--resume`; an interrupted batch's saved artifacts remain recoverable and the controller starts a fresh batch. No unrelated files or projects are modified.
+
+## Local validation before promotion
+
+- `bun test tests/backend/pile-quantities.test.ts tests/backend/actions.test.ts tests/backend/expansion.test.ts`: 64 passed.
+- `bun run test:simulation`: 149 passed. Historical replay checks retain exact results using their recorded old pile quantities; current-rule tests use the new supplies.
+- `bun test tests/tooling`: 323 passed, including public-information invariance, bot-driver reloads and multi-player games.
+- `bun run check`: zero errors and warnings.
+
+Commands ran through the pinned Nix environment. Browser E2E and deployment are not part of this training run.
