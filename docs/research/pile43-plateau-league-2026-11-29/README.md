@@ -70,3 +70,9 @@ Batch 4 starts eight Theseus candidates against the unchanged current field. His
 All eight Theseus profiles in batch 4 passed fresh paired confirmation with the eight-profile correction. Candidate 2 (`ppo-7`) was selected: 46.22% versus 39.09% on 3,584 paired confirmation games, a +7.13 percentage-point gain (simultaneous 95% interval +4.95 to +9.31 points). `theseus-first-promotion.json` records every comparison, the selected actor hash, and the refreshed development matrix.
 
 Theseus's refreshed matrix share is 46.07%; Thaleia remains his hardest opponent (19.50% Theseus share). Perseus is again weakest at 40.14%. The promotion clears Perseus's earlier plateau mark because his opponents changed. Batch 5 continues Theseus training from the accepted `ppo-7` checkpoint, using eight synchronized profiles without speculative warm starts.
+
+## Theseus plateau and Perseus retest
+
+No batch-5 profile passed the improvement gate. Five profiles selected the incumbent, giving exactly zero paired change; the three selected trained checkpoints scored -1.58, -2.29, and -1.76 percentage points relative to their baselines. `theseus-first-plateau.json` records all comparisons. The accepted Theseus model is retained and marked operationally plateaued against the current field.
+
+Batch 6 returns to Perseus, currently weakest at 40.14% development-matrix share, with Thaleia the hardest opponent (16.25% Perseus share). His earlier plateau is no longer valid after Theseus's promotion. Eight new profiles start from the accepted Perseus checkpoint against the latest field.
