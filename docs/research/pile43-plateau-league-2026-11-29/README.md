@@ -64,3 +64,9 @@ The scheduler handoff completed successfully. Batch 2 was interrupted during the
 Perseus's next completed batch (batch 3) produced no candidate passing the eight-profile corrected gate. The largest observed gain was candidate 1: +2.30 percentage points, with simultaneous 95% interval -0.36 to +4.97 points. This does not establish equivalence; it meets the declared operational plateau criterion. The accepted first-promotion model is retained. `perseus-first-plateau.json` records all eight comparisons.
 
 Batch 4 starts eight Theseus candidates against the unchanged current field. His development-matrix win share is 41.04%, with Thaleia the hardest opponent (15.25% Theseus share). The additional independent field audit gives 38.82% overall and 13.5% against Thaleia. Perseus's plateau mark will be cleared if any later leader is promoted.
+
+## Theseus first promotion
+
+All eight Theseus profiles in batch 4 passed fresh paired confirmation with the eight-profile correction. Candidate 2 (`ppo-7`) was selected: 46.22% versus 39.09% on 3,584 paired confirmation games, a +7.13 percentage-point gain (simultaneous 95% interval +4.95 to +9.31 points). `theseus-first-promotion.json` records every comparison, the selected actor hash, and the refreshed development matrix.
+
+Theseus's refreshed matrix share is 46.07%; Thaleia remains his hardest opponent (19.50% Theseus share). Perseus is again weakest at 40.14%. The promotion clears Perseus's earlier plateau mark because his opponents changed. Batch 5 continues Theseus training from the accepted `ppo-7` checkpoint, using eight synchronized profiles without speculative warm starts.
