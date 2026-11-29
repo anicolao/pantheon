@@ -84,3 +84,9 @@ Batch 6 found no significant Perseus improvement against the updated field. Five
 Theseus and Perseus now have plateau marks against the same field. Batch 7 trains Doreios, the weakest unchecked leader, with eight profiles. His development-matrix win share is 45.36%; the improved Theseus is his hardest matchup (34.75% Doreios share).
 
 A separate 5,600-game audit of this field uses fresh seeds, recorded in `second-promotion-independent-audit.json`. It gives Theseus 46.07%, Perseus 39.61%, and Doreios 44.89% overall. This audit is descriptive and was not used for promotion, checkpoint selection, or training order.
+
+## Doreios plateau and Achilles training
+
+Batch 7 produced no significant Doreios improvement. Four profiles selected the incumbent; the four trained selections changed win share by +1.67, +0.84, -1.98, and +0.86 percentage points. The largest gain had a simultaneous 95% interval of -0.80 to +4.15 points. The accepted model is retained. `doreios-first-plateau.json` records all eight comparisons.
+
+Theseus, Perseus, and Doreios now meet the operational plateau criterion against the same field. Batch 8 trains Achilles with eight profiles. His current development-matrix win share is 48.07%; Thaleia is his hardest opponent, with Achilles winning a 30.00% share.
