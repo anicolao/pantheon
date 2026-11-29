@@ -1,3 +1,4 @@
+import {runHistoricalExperiment} from './historical-rules';
 import {test,expect} from 'bun:test';
 import {setupExperiment,runExperiment} from '../../scripts/balance/experiment';
 import {activePlayer} from '../../src/lib/game/actions';
@@ -42,7 +43,7 @@ test('shared play takes usable income over a weaker terminal draw while preservi
 test('v15 controls exactly retain saved sampled behavior',()=>{
  for(const first of ['treasure','engine']){
   const saved=JSON.parse(gunzipSync(readFileSync('balance-results/shuffle-three-evaluation-v1/replays/0-'+first+'@new-'+first+'@old.json.gz')).toString());
-  expect(runExperiment(saved.options)).toEqual({result:saved.result,events:saved.events});
+  expect(runHistoricalExperiment(saved.options)).toEqual({result:saved.result,events:saved.events});
  }
 },180000);
 

@@ -1,3 +1,4 @@
+import {runHistoricalExperiment} from './historical-rules';
 import {readFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
 import {expect,test} from 'bun:test';
@@ -56,8 +57,8 @@ test('inert leader labels do not alter base-game decisions or results',()=>{
 test('standard-rule archived Treasure games retain identical results',()=>{
  for(const cell of ['treasure-treasure','treasure-engine','engine-treasure']){
   const saved=JSON.parse(gunzipSync(readFileSync(`balance-results/treasure-epsilon-v8/replays/thaleia-nereon-${cell}-0.json.gz`)).toString());
-  expect(runExperiment(saved.options).result).toEqual(saved.result);
+  expect(runHistoricalExperiment(saved.options).result).toEqual(saved.result);
  }
  const saved=JSON.parse(gunzipSync(readFileSync('balance-results/all-leaders-v5/replays/thaleia-nereon-engine-engine-0.json.gz')).toString());
- expect(runExperiment(saved.options).result).toEqual(saved.result);
+ expect(runHistoricalExperiment(saved.options).result).toEqual(saved.result);
 },30000);

@@ -157,7 +157,7 @@ export function leaderEffects(id: string, variant: PlayVariant = 'standard'): Ef
     ...(variant === 'thaleia-buy' ? [resource(id, 'buys', 1)] : []),
     ...(variant === 'thaleia-draw' || variant === 'leader-buffs' ? [{ kind: 'draw' as const, source: id, amount: 1 }] : [])];
   if (id === 'nereon') return [resource(id, 'coins', variant === 'leader-buffs' ? 2 : 1)];
-  if (id === 'melia') return [{ kind: 'draw', source: id, amount: variant === 'leader-buffs' ? 2 : 1 }];
+  if (id === 'melia') return [{ kind: 'draw', source: id, amount: variant === 'leader-buffs' ? 2 : 1 }, { kind: 'discard', source: id, amount: 1 }];
   if (id === 'doreios') return [{ kind: 'trash', source: id, amount: 1 }];
   return [];
 }

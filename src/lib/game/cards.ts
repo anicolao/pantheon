@@ -103,9 +103,9 @@ export const cards: CardDefinition[] = [
     "number": 6,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 6,
-      "3": 9,
-      "4": 12
+      "2": 8,
+      "3": 12,
+      "4": 16
     }
   },
   {
@@ -120,9 +120,9 @@ export const cards: CardDefinition[] = [
     "number": 7,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -137,9 +137,9 @@ export const cards: CardDefinition[] = [
     "number": 8,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -154,9 +154,9 @@ export const cards: CardDefinition[] = [
     "number": 9,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -171,9 +171,9 @@ export const cards: CardDefinition[] = [
     "number": 10,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -188,9 +188,9 @@ export const cards: CardDefinition[] = [
     "number": 11,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -205,9 +205,9 @@ export const cards: CardDefinition[] = [
     "number": 12,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -222,9 +222,9 @@ export const cards: CardDefinition[] = [
     "number": 13,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -239,9 +239,9 @@ export const cards: CardDefinition[] = [
     "number": 14,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -256,9 +256,9 @@ export const cards: CardDefinition[] = [
     "number": 15,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -273,9 +273,9 @@ export const cards: CardDefinition[] = [
     "number": 16,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -290,9 +290,9 @@ export const cards: CardDefinition[] = [
     "number": 17,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -307,9 +307,9 @@ export const cards: CardDefinition[] = [
     "number": 18,
     "startingCopiesPerPlayer": 0,
     "supply": {
-      "2": 8,
-      "3": 12,
-      "4": 16
+      "2": 6,
+      "3": 9,
+      "4": 12
     }
   },
   {
@@ -352,7 +352,7 @@ export const cards: CardDefinition[] = [
     "type": "Leader",
     "god": "Demeter",
     "cost": null,
-    "effect": "After you resolve the first Demeter Action you play this turn, +1 Card.",
+    "effect": "After you resolve the first Demeter Action you play this turn, +1 Card; discard 1 card.",
     "art": "melia",
     "artDescription": "Melia, original mortal Greek woman leader, mature face, curly auburn hair, olive green mantle, woven wheat circlet and basket of seeds, golden fields behind, dignified half-length portrait. No divine halo.",
     "number": 21,

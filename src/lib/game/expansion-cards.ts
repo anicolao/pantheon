@@ -7,7 +7,7 @@ export const houses = [
 ] as const;
 export const proposedCards: CardDefinition[] = [];
 function add(god:CardDefinition['god'],id:string,name:string,type:CardDefinition['type'],cost:number|null,effect:string,favored?:string,temple=false){
-  proposedCards.push({id,name,type,god,cost,effect,art:`../expansion/cards/${id}`,favored,number:31+proposedCards.length,artDescription:`${name}: original painted Greek illustration.`,startingCopiesPerPlayer:0,uniqueStartingCard:temple||undefined,supply:temple?{2:0,3:0,4:0}:type==='Action'?{2:8,3:12,4:16}:{2:1,3:1,4:1}});
+  proposedCards.push({id,name,type,god,cost,effect,art:`../expansion/cards/${id}`,favored,number:31+proposedCards.length,artDescription:`${name}: original painted Greek illustration.`,startingCopiesPerPlayer:0,uniqueStartingCard:temple||undefined,supply:temple?{2:0,3:0,4:0}:type==='Action'?{2:6,3:9,4:12}:{2:1,3:1,4:1}});
 }
 for(const house of houses){
  const {god,leader}=house;

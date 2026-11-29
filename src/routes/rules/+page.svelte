@@ -54,7 +54,8 @@
         <li>Keep your leader face up outside your deck. Leave space for your played cards and discard pile, and a shared trash pile.</li>
       </ol>
       <table><caption>Cards in each supply pile</caption><thead><tr><th scope="col">Pile</th><th scope="col">2 players</th><th scope="col">3 players</th><th scope="col">4 players</th></tr></thead><tbody>
-        <tr><th scope="row">Each Territory</th>{#each [2, 3, 4] as count}<td>{card('polis').supply[count as 2 | 3 | 4]}</td>{/each}</tr>
+        <tr><th scope="row">Hamlet / Polis</th>{#each [2, 3, 4] as count}<td>{card('polis').supply[count as 2 | 3 | 4]}</td>{/each}</tr>
+        <tr><th scope="row">Acropolis</th>{#each [2, 3, 4] as count}<td>{card('acropolis').supply[count as 2 | 3 | 4]}</td>{/each}</tr>
         <tr><th scope="row">Each regular Action</th>{#each [2, 3, 4] as count}<td>{card('oracles-acolyte').supply[count as 2 | 3 | 4]}</td>{/each}</tr>
         <tr><th scope="row">Obol / Drachma / Talent</th><td colspan="3">40 / 30 / 20 in every game</td></tr>
       </tbody></table>

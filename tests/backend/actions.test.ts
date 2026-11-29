@@ -52,7 +52,7 @@ test('every printed Action and Temple resolves its ordered resource and draw eff
   for (const [leader, god] of [['thaleia','athena'],['nereon','poseidon'],['melia','demeter'],['doreios','ares']]) {
     const state = game(leader, [`temple-of-${god}`, `temple-of-${god}`, 'obol']); play(state);
     expect(state.resources.worship).toBe(2); expect(state.resources.actions).toBe(leader === 'thaleia' ? 2 : 1);
-    if (state.turn.choice) choose(state, []);
+    if (state.turn.choice) choose(state, leader === 'melia' ? [state.decks.a.hand.at(-1)!.id] : []);
     const drawn = state.decks.a.hand.length; play(state);
     expect(state.resources.worship).toBe(3); expect(state.turn.choice).toBeNull(); expect(state.decks.a.hand.length).toBe(drawn - 1);
     expect(state.resources.coins).toBe(leader === 'nereon' ? 1 : 0);
@@ -66,7 +66,10 @@ test('trash is optional, rejects duplicates/self/non-hand targets, then triggers
     expect(state.decks.a.hand).toHaveLength(2); expect(state.turn.choice?.max).toBe(2);
     expect(() => choose(state, ['h-0'])).toThrow(); expect(() => choose(state, ['h-1', 'h-1'])).toThrow();
     choose(state, state.decks.a.hand.slice(0, n).map(card => card.id));
-    expect(state.trash.length).toBe(n); expect(state.decks.a.hand.length).toBe(3 - n); expect(state.turn.choice).toBeNull();
+    expect(state.trash.length).toBe(n); expect(state.decks.a.hand.length).toBe(3 - n);
+    expect(state.turn.choice).toMatchObject({kind:'discard',source:'melia',min:1,max:1});
+    expect(() => choose(state, [])).toThrow(); choose(state, [state.decks.a.hand[0].id]);
+    expect(state.decks.a.hand.length).toBe(2 - n); expect(state.turn.choice).toBeNull();
   }
   const empty = game('melia', ['seed-keeper'], []); play(empty); expect(empty.turn.leaderUsed).toBe(true); expect(empty.turn.choice).toBeNull();
 });
@@ -78,6 +81,8 @@ test('Harvest draws before mandatory discard and Melia draws only after that cho
   const id = state.turn.choice!.id; choose(state, ['d-1']);
   expect(state.decks.a.hand.map(card => card.id)).toEqual(['d-0','d-2']); expect(state.decks.a.discard[0].cardId).toBe('hamlet');
   expect(() => run(state, { type: 'choice/resolved', choiceId: id, targets: ['d-1'] })).toThrow();
+  expect(state.turn.choice).toMatchObject({kind:'discard',source:'melia',min:1,max:1});
+  choose(state,['d-0']);expect(state.decks.a.hand.map(card=>card.id)).toEqual(['d-2']);expect(state.turn.choice).toBeNull();
   const empty = game('melia', ['harvest-feast'], []); play(empty); expect(empty.turn.choice).toBeNull(); expect(empty.resources.actions).toBe(1);
 });
 
@@ -97,7 +102,8 @@ test('Sacred Grove empty or eligible gains finish before leader draw; empty pile
   const state = game('melia', ['sacred-grove']); play(state); expect(state.decks.a.hand).toHaveLength(0); expect(state.turn.choice?.kind).toBe('gain');
   expect(() => choose(state, ['polis'])).toThrow(); state.supply.hamlet = 0; expect(() => choose(state, ['hamlet'])).toThrow(); choose(state, ['sea-trade']);
   expect(state.resources.actions).toBe(1); expect(state.decks.a.hand).toHaveLength(1); expect(state.decks.a.discard[0].cardId).toBe('sea-trade');
-  const empty = game('melia', ['sacred-grove']); for (const id of Object.keys(empty.supply)) empty.supply[id] = 0; play(empty); expect(empty.turn.choice).toBeNull(); expect(empty.decks.a.hand).toHaveLength(1);
+  expect(state.turn.choice).toMatchObject({kind:'discard',source:'melia'});choose(state,[state.decks.a.hand[0].id]);expect(state.turn.choice).toBeNull();
+  const empty = game('melia', ['sacred-grove']); for (const id of Object.keys(empty.supply)) empty.supply[id] = 0; play(empty); expect(empty.turn.choice).toMatchObject({kind:'discard',source:'melia'}); expect(empty.decks.a.hand).toHaveLength(1);choose(empty,[empty.decks.a.hand[0].id]);expect(empty.turn.choice).toBeNull();expect(empty.decks.a.hand).toHaveLength(0);
 });
 
 test('Procession reveals publicly, discards Territory for coins, returns non-Territory, and excludes the revealed card from shuffles', () => {
@@ -138,7 +144,7 @@ test('individual and atomic Treasure play have the same totals, leave non-Treasu
 
 test('purchases pay exact cost and one Buy, including zero-cost; unavailable purchases do not mutate state',()=>{
   const state=game();run(state,{type:'phase/advanced'});run(state,{type:'phase/advanced'});state.resources.coins=4;state.resources.buys=3;
-  run(state,{type:'card/bought',cardId:'council-of-sages'});expect(state.resources.coins).toBe(0);expect(state.resources.buys).toBe(2);expect(state.supply['council-of-sages']).toBe(7);
+  run(state,{type:'card/bought',cardId:'council-of-sages'});expect(state.resources.coins).toBe(0);expect(state.resources.buys).toBe(2);expect(state.supply['council-of-sages']).toBe(5);
   run(state,{type:'card/bought',cardId:'obol'});expect(state.resources.buys).toBe(1);expect(state.decks.a.discard.at(-1)?.cardId).toBe('obol');
   state.supply.obol=0;const before=structuredClone(state);for(const id of ['obol','hamlet','temple-of-athena'])expect(()=>run(state,{type:'card/bought',cardId:id})).toThrow();expect(state).toEqual(before);
   state.resources.buys=0;state.resources.coins=8;expect(()=>run(state,{type:'card/bought',cardId:'acropolis'})).toThrow();

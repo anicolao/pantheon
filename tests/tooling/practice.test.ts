@@ -1,3 +1,4 @@
+import {withHistoricalSupplies} from '../simulation/historical-rules';
 import {test,expect} from 'bun:test';
 import {PracticeSession,BotTracker} from '../../src/lib/bots/session';
 import {decide,type BotKind} from '../../src/lib/bots/policy';
@@ -33,7 +34,7 @@ for(const kind of ['money','engine','classic-engine'] as BotKind[])for(const fir
   expect(standings(PracticeSession.restore(structuredClone(s.save())).game)).toEqual(standings(s.game));
  },120000);
 }
-test('practice entry point retains the exact historical Engine and current Money decisions',()=>{
+test('practice entry point retains the exact historical Engine and current Money decisions',()=>withHistoricalSupplies(()=>{
  const archived=JSON.parse(readFileSync('historical-thaleia/frozen-control.json','utf8'));
  const run=historicalRun(240000,[{name:'engine',historical:true},{name:'money'}],['thaleia','nereon']);
  expect(createHash('sha256').update(JSON.stringify(run.trace)).digest('hex')).toBe(archived.replaySHA256);
@@ -50,9 +51,9 @@ test('practice entry point retains the exact historical Engine and current Money
   const message=applyPlayCommand(game,uid,command,sequence);
   game.activity.push({sequence,message});tracker.observe(game,uid,start,command);
  }
-},120000);
+}),120000);
 
-test('production card effects remain compatible with the versioned bot controllers',async()=>{
+test('production card effects retain versioned compatibility except the explicit pile sizes and Melia discard',async()=>{
  const live=await import('../../src/lib/game/actions');
  const old=await import('../../historical-thaleia/source/src/lib/game/actions');
  const current=await import('../../balance-checkpoint/equal-turns/source/src/lib/game/actions');
@@ -60,9 +61,12 @@ test('production card effects remain compatible with the versioned bot controlle
  for(const card of cards){
   for(const other of [old,current]){
    const definition=other.definition(card.id);
-   expect([card.type,card.cost,card.god,card.vp,card.startingCopiesPerPlayer,card.supply]).toEqual([definition.type,definition.cost,definition.god,definition.vp,definition.startingCopiesPerPlayer,definition.supply]);
+   expect([card.type,card.cost,card.god,card.vp,card.startingCopiesPerPlayer]).toEqual([definition.type,definition.cost,definition.god,definition.vp,definition.startingCopiesPerPlayer]);
+   if(card.id==='acropolis')expect(card.supply).toEqual({2:8,3:12,4:16});
+   else if(card.type==='Action'&&!card.uniqueStartingCard)expect(card.supply).toEqual({2:6,3:9,4:12});
+   else expect(card.supply).toEqual(definition.supply);
    if(card.type==='Action')expect(live.actionEffects(card.id)).toEqual(other.actionEffects(card.id));
-   if(card.type==='Leader')expect(live.leaderEffects(card.id)).toEqual(other.leaderEffects(card.id));
+   if(card.type==='Leader')expect(live.leaderEffects(card.id)).toEqual([...other.leaderEffects(card.id),...(card.id==='melia'?[{kind:'discard',source:'melia',amount:1}]:[])]);
    if(card.type==='Event')for(const favored of [false,true])expect(live.worshipEffects(card.id,favored)).toEqual(other.worshipEffects(card.id,favored));
   }
  }

@@ -97,12 +97,13 @@ test('leader buffs add one coin/card beyond existing triggers, once per turn wit
     const before = structuredClone(game);
     for (const [target, variant] of [[before, 'thaleia-draw'], [game, 'leader-buffs']] as const) {
       applyPlayCommand(target, uid, { type: 'action/played', instanceId: 'temple-0' }, 100, variant);
+      if(leader==='melia'){expect(target.turn.choice?.kind).toBe('discard');applyPlayCommand(target,uid,{type:'choice/resolved',choiceId:target.turn.choice!.id,targets:['top']},100,variant);}
       applyPlayCommand(target, uid, { type: 'action/played', instanceId: 'temple-1' }, 101, variant);
     }
     expect(game.resources.coins - before.resources.coins).toBe(leader === 'nereon' ? 1 : 0);
     expect(game.decks[uid].hand.length - before.decks[uid].hand.length).toBe(leader === 'melia' ? 1 : 0);
     if (leader === 'melia') {
-      expect(game.decks[uid].hand.map(card => card.id)).toEqual(['top', 'reshuffle']);
+      expect(game.decks[uid].hand.map(card => card.id)).toEqual(['reshuffle']);
       expect(game.turn.shuffles[uid]).toBe(1);
     }
     expect(game.turn.leaderUsed).toBe(true);
