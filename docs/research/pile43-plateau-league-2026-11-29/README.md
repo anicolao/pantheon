@@ -58,3 +58,9 @@ Perseus candidate 2 (`ppo-8`) was accepted after all eight candidates finished. 
 The refreshed development matrix gives Perseus 42.21%; an additional 5,600-game matrix on independent seeds gives 41.68%. Thaleia remains his hardest matchup (16.25% and 16.50% respectively). Theseus is now weakest (41.04% development, 38.82% independent), but Perseus continues until a batch fails the improvement gate. `first-promotion.json` records both matrices and the selected actor hash. The extra matrix was not used for promotion or checkpoint selection.
 
 The scheduler handoff completed successfully. Batch 2 was interrupted during the handoff, with its artifacts retained; synchronized training resumes as batch 3. Four profiles use screened continuation checkpoints and four start from the accepted incumbent. All compare against the accepted first-promotion checkpoint. The one-use warm-start manifest was consumed and cleared after all eight jobs launched.
+
+## First plateau and Theseus training
+
+Perseus's next completed batch (batch 3) produced no candidate passing the eight-profile corrected gate. The largest observed gain was candidate 1: +2.30 percentage points, with simultaneous 95% interval -0.36 to +4.97 points. This does not establish equivalence; it meets the declared operational plateau criterion. The accepted first-promotion model is retained. `perseus-first-plateau.json` records all eight comparisons.
+
+Batch 4 starts eight Theseus candidates against the unchanged current field. His development-matrix win share is 41.04%, with Thaleia the hardest opponent (15.25% Theseus share). The additional independent field audit gives 38.82% overall and 13.5% against Thaleia. Perseus's plateau mark will be cleared if any later leader is promoted.
