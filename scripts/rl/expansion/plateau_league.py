@@ -34,7 +34,12 @@ def main(args):
  paths=[*sorted((ROOT/'scripts/rl/expansion').glob('*.py')),*sorted((ROOT/'scripts/rl/expansion').glob('*.ts')),*sorted((ROOT/'src/lib/game').glob('*.ts')),ROOT/'src/lib/bots/expansion-schema.ts',ROOT/'src/lib/bots/deploy-schema.ts',ROOT/'src/lib/bots/rl-runtime.ts',ROOT/'flake.nix',ROOT/'flake.lock']
  hashes={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
  if args.resume:
-  protocol=json.loads((out/'protocol.json').read_text());assert hashes==protocol['sources'],'Source drift'
+  protocol=json.loads((out/'protocol.json').read_text())
+  if hashes!=protocol['sources']:
+   changed={p for p in set(hashes)|set(protocol['sources']) if hashes.get(p)!=protocol['sources'].get(p)}
+   assert args.scheduler_upgrade and changed<= {'scripts/rl/expansion/plateau_league.py','scripts/rl/expansion/train_league_member.py'},'Source drift'
+   protocol.setdefault('sourceRevisions',[]).append(dict(sources=protocol['sources'],changed=sorted(changed),time=time.time(),reason='Schedule all candidate families together; permit independently confirmed warm starts'))
+   protocol['sources']=hashes;protocol['args']=vars(args);write(out/'protocol.json',protocol)
   state=json.loads((out/'state.json').read_text());field=json.loads(field_path.read_text());matrix=state['matrix']
  else:
   assert not field_path.exists(),'Existing run; use --resume'
@@ -42,6 +47,7 @@ def main(args):
   write(field_path,field);state=dict(batch=0,leader=None,plateau=[],history=[],matrix=matrix)
   write(out/'protocol.json',dict(startedAt=time.time(),sources=hashes,args=vars(args),profiles=PROFILES,stepsPerCandidate=args.steps,checkpointsPerCandidate=8,screen=896,confirm=3584,gate='Fresh paired seed-block lower confidence bound >0; Bonferroni correction for eight candidate families per batch. No global sequential error guarantee.',stop='All eight leaders fail to improve against the same current field. Every promotion clears prior plateau marks. Operational plateau means no detected positive improvement, not equivalence.',order='Weakest unchecked leader; continue that leader until a batch fails its gate.',cpuTarget=90,maxParallelCandidates=8,reportSeconds=600,deployment=False))
   write(out/'state.json',state)
+ warm_start_batch=state['batch']+1
  last_report=0;last_cpu=0;cpu=0;low_samples=0
  def intact():assert all(hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h for p,h in hashes.items()),'Source drift'
  def progress(stage,active=None):
@@ -71,6 +77,12 @@ def main(args):
    lr,entropy,temp=PROFILES[i];target=folder/f'candidate-{i+1}'
    if target.exists():target.rename(folder/f'candidate-{i+1}-interrupted-{time.time_ns()}')
    cmd=[sys.executable,'scripts/rl/expansion/train_league_member.py','--leader',hero,'--field',str(frozen),'--output',str(target),'--prefix',f'pile43-plateau-20261129:batch-{state["batch"]}:candidate-{i}:train','--eval-prefix',f'pile43-plateau-20261129:batch-{state["batch"]}:candidate-{i}:eval','--ruleset','acropolis4-actions3-melia-loot','--steps',str(args.steps),'--workers','8','--lr',str(lr),'--entropy',str(entropy),'--temperature',str(temp),'--stop-file',str(stop)]
+   if args.warm_starts and state['batch']==warm_start_batch:
+    warm=json.loads(Path(args.warm_starts).read_text());entry=warm.get(hero,{}).get(str(i))
+    if entry:
+     expected={h:v['sha256'] for h,v in field['actors'].items() if h!=hero}
+     if entry['opponents']==expected:
+      cmd+=['--checkpoint',entry['checkpoint'],'--reference-checkpoint',field['checkpoints'][hero]]
    log=target.with_suffix('.log').open('w');proc=subprocess.Popen(cmd,cwd=ROOT,stdout=log,stderr=subprocess.STDOUT);active[i]=(proc,log,target)
   try:
    while active or next_profile<limit:
@@ -107,7 +119,7 @@ def main(args):
   state['history'].append(outcome);write(folder/'result.json',outcome);write(out/'state.json',state);progress('batch-complete')
  progress('complete' if len(state['plateau'])==8 else 'stopped')
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('--output',required=True);p.add_argument('--field',required=True);p.add_argument('--initial-matrix',required=True);p.add_argument('--jobs',type=int,default=4);p.add_argument('--steps',type=int,default=2097152);p.add_argument('--resume',action='store_true');args=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--output',required=True);p.add_argument('--field',required=True);p.add_argument('--initial-matrix',required=True);p.add_argument('--jobs',type=int,default=8);p.add_argument('--steps',type=int,default=2097152);p.add_argument('--resume',action='store_true');p.add_argument('--scheduler-upgrade',action='store_true');p.add_argument('--warm-starts');args=p.parse_args()
  try:main(args)
  except BaseException as error:
   out=Path(args.output);out.mkdir(parents=True,exist_ok=True);write(out/'failure.json',dict(error=repr(error),time=time.time()));raise

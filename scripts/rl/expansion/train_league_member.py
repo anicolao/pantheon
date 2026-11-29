@@ -24,7 +24,7 @@ class BudgetProgress(Progress):
 LEADER="achilles"
 def main():
  global LEADER
- p=argparse.ArgumentParser();p.add_argument('--deadline',type=float);p.add_argument('--stop-file');p.add_argument('--screen',type=int,default=896);p.add_argument('--confirm',type=int,default=3584);p.add_argument('--leader',required=True);p.add_argument('--field',required=True);p.add_argument('--checkpoint');p.add_argument('--output',required=True);p.add_argument('--prefix',required=True);p.add_argument('--ruleset',default='recorded-engine');p.add_argument('--eval-prefix',default='independent-deploy-learner-eval-v1');p.add_argument('--workers',type=int,default=16);p.add_argument('--steps',type=int,default=4194304);p.add_argument('--lr',type=float,default=.0001);p.add_argument('--entropy',type=float,default=.003);p.add_argument('--temperature',type=float,default=1.);args=p.parse_args();LEADER=args.leader
+ p=argparse.ArgumentParser();p.add_argument('--deadline',type=float);p.add_argument('--stop-file');p.add_argument('--screen',type=int,default=896);p.add_argument('--confirm',type=int,default=3584);p.add_argument('--leader',required=True);p.add_argument('--field',required=True);p.add_argument('--checkpoint');p.add_argument('--reference-checkpoint');p.add_argument('--output',required=True);p.add_argument('--prefix',required=True);p.add_argument('--ruleset',default='recorded-engine');p.add_argument('--eval-prefix',default='independent-deploy-learner-eval-v1');p.add_argument('--workers',type=int,default=16);p.add_argument('--steps',type=int,default=4194304);p.add_argument('--lr',type=float,default=.0001);p.add_argument('--entropy',type=float,default=.003);p.add_argument('--temperature',type=float,default=1.);args=p.parse_args();LEADER=args.leader
  assert args.steps%8==0 and args.screen%args.workers==args.confirm%args.workers==0 and args.screen%14==args.confirm%14==0
  torch.set_num_threads(1);torch.manual_seed(281129);np.random.seed(281129)
  out=Path(args.output).resolve();out.mkdir(parents=True);field=json.loads(Path(args.field).read_text());field['focusNewest']=False;frozen=out/'field.json';write(frozen,field)
@@ -46,7 +46,9 @@ def main():
    x=torch.randn(128,meta['features']);a=old.policy.get_distribution(x[:,:old.observation_space.shape[0]]).distribution.logits;b=model.policy.get_distribution(x).distribution.logits
    delta=float((a-b).abs().max());assert torch.allclose(a,b,atol=1e-5,rtol=1e-5)
   write(out/'migration.json',dict(oldFeatures=old.observation_space.shape[0],newFeatures=meta['features'],zeroInitializedExtraInputs=old.observation_space.shape[0]!=meta['features'],maxLogProbabilityDifference=delta,sourceCheckpoint=source_checkpoint))
-  model.save(out/'incumbent');incumbent=MaskablePPO.load(out/'incumbent',device='cpu')
+  model.save(out/'incumbent');incumbent=MaskablePPO.load(args.reference_checkpoint or out/'incumbent',device='cpu')
+  assert incumbent.observation_space.shape==model.observation_space.shape
+  incumbent.save(out/'incumbent')
   with torch.no_grad():model.policy.action_net.weight.mul_(args.temperature);model.policy.action_net.bias.mul_(args.temperature)
   def stopped():return (args.deadline and time.time()>=args.deadline) or (args.stop_file and Path(args.stop_file).exists())
   def stop_at(label):

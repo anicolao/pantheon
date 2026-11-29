@@ -10,7 +10,7 @@ The initial heads-up ranking uses the action-size sweep's 100 seeds per matchup 
 
 ## Batch and stopping protocol
 
-`scripts/rl/expansion/plateau_league.py` trains one leader at a time against the frozen current field. It starts four parallel candidate runs, adding candidates up to eight after sustained CPU utilization below 90%. Each candidate has eight environment workers, 2,097,152 decisions, eight saved checkpoints, 896 screening games, and 3,584 fresh paired confirmation games. The eight learning/exploration profiles are declared before the run.
+`scripts/rl/expansion/plateau_league.py` trains one leader at a time against the frozen current field. The revised scheduler starts all eight candidate runs together. The initial batch used four with adaptive expansion; late launches caused a long period below the utilization target as earlier candidates finished. Each candidate has eight environment workers, 2,097,152 decisions, eight saved checkpoints, 896 screening games, and 3,584 fresh paired confirmation games. The eight learning/exploration profiles are declared before the run.
 
 A candidate is promoted only if its paired improvement's lower confidence bound exceeds zero. Bounds use independent two-seat seed blocks and a Bonferroni correction for all eight candidate families in that batch, including profiles not launched. This is a per-batch test; it does not provide a global error guarantee over indefinite sequential batches. Train/evaluation seeds differ between batches and candidates. Screening selects checkpoints; confirmation is fresh. Matrix ranking uses fixed development seeds for comparability, not independent confirmation.
 
@@ -40,3 +40,13 @@ Run dependencies through `nix develop /tmp/pantheon-design-nix#rl` (the project'
 - `bun run check`: zero errors and warnings.
 
 Commands ran through the pinned Nix environment. Browser E2E and deployment are not part of this training run.
+
+## Scheduler revision and warm starts
+
+During the first batch, completed candidates freed cores while late-started profiles still had substantial training remaining. Four useful Perseus continuations were launched from the best independently confirmed checkpoint to seed the next batch, restoring utilization above 98%. These continuations are not promoted directly.
+
+`--checkpoint` selects the learner's warm start; `--reference-checkpoint` separately selects the actual accepted incumbent for screening and confirmation. Warm starts must match every opponent actor hash, are used only for the first resumed batch, and still pass a fresh paired promotion test against that batch's incumbent. Later batches start from the latest accepted checkpoint.
+
+The first batch's rules and results remain unchanged. After it is recorded, the orchestrator requests a checkpointed controller stop, saves warm-start artifacts, and resumes with eight synchronized candidates. `sourceRevisions` retains the old source hashes and records the scheduler/trainer-only upgrade; changes to game or observation code are forbidden by this upgrade path. The run's `pipeline.py`, `pipeline-status.json`, and `warm-starts-first-batch.json` record this transition.
+
+Statistical-gate unit tests additionally check that a gain passing an uncorrected 95% test can fail the eight-candidate correction, that a sufficiently strong gain passes, and that mismatched paired game identities are rejected.
