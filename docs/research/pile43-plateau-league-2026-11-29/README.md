@@ -208,3 +208,9 @@ The audit used four workers to occupy spare evaluation capacity. Host utilizatio
 No batch-24 profile passed corrected confirmation. Seven selected the incumbent. Candidate 1 selected `ppo-8`: 45.65% to 47.06%, a +1.41 percentage-point change with a simultaneous 95% interval of -0.99 to +3.80 points. All nine distinct confirmation samples contained 3,584 replay-verified games with matching paired seeds. The accepted batch-23 actor hash was verified unchanged; `perseus-third-promotion-plateau.json` records all comparisons.
 
 Perseus now meets the operational plateau criterion against the current field. Batch 25 trains Theseus, the weakest unchecked leader at 41.64% development-matrix share; Thaleia remains his hardest opponent at 19.50% Theseus share. Seven leaders still need non-improving batches against this field. All eight new training processes were verified live, with utilization back above 99%.
+
+## Theseus plateau against promoted Perseus
+
+No batch-25 profile passed corrected confirmation. Four selected the incumbent; the four trained selections changed paired win share by -0.21, -0.22, +1.53, and -0.81 percentage points. The largest gain had a simultaneous 95% interval of -0.35 to +3.42 points. All 12 distinct confirmation samples contained 3,584 replay-verified games with matching paired seeds. The accepted batch-4 Theseus actor hash was verified unchanged; `theseus-after-perseus-plateau.json` records all comparisons.
+
+Perseus and Theseus now meet the operational plateau criterion against this field. Batch 26 trains Doreios, the weakest unchecked leader at 42.11% development-matrix share; Theseus is his hardest opponent at 34.75% Doreios share. Six leaders still need non-improving batches against this field. All eight new workers were verified live. CPU utilization during batch 25 was frequently below the 90% target, generally around 50–60%, with occasional periods above 99%; no other projects were modified.
