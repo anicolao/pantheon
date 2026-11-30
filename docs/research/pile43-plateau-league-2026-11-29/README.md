@@ -96,3 +96,9 @@ Theseus, Perseus, and Doreios now meet the operational plateau criterion against
 Five of the eight batch-8 profiles passed fresh paired confirmation with the eight-profile correction. Candidate 3 (`ppo-2`) had the largest confirmed gain and was selected: 51.28% versus 47.74% over 3,584 paired confirmation games, a +3.54 percentage-point gain (simultaneous 95% interval +1.82 to +5.27 points). `achilles-first-promotion.json` records all comparisons, the actor hash, and the refreshed development matrix.
 
 The refreshed matrix gives Achilles 50.93% overall, up from 48.07%; Thaleia remains his hardest opponent (32.75% Achilles share). Batch 9 continues training Achilles from the accepted checkpoint. This promotion clears the Theseus, Perseus, and Doreios plateau marks because their opponents changed.
+
+## Achilles plateau and Perseus retest
+
+No batch-9 profile passed the corrected improvement gate. Two profiles selected the incumbent. The six trained selections changed paired win share by +0.60, +0.45, -0.32, -0.08, +0.88, and +0.86 percentage points. The largest gain had a simultaneous 95% interval of -1.08 to +2.84 points. The accepted Achilles model is retained and meets the operational plateau criterion. `achilles-first-plateau.json` records all eight comparisons.
+
+Batch 10 returns to Perseus, the weakest unchecked leader against the updated field. His development-matrix win share is 39.79%, with Thaleia the hardest opponent (16.25% Perseus share). Only Achilles currently has a valid plateau mark; earlier marks were cleared by his promotion.
