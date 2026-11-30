@@ -158,3 +158,9 @@ Echo now meets the operational plateau criterion against the current field. Batc
 No batch-17 profile passed corrected confirmation. Four selected the incumbent; the four trained selections changed paired win share by +1.72, -1.30, +0.10, and -4.02 percentage points. The largest gain had a simultaneous 95% interval of -0.80 to +4.23 points. All 12 distinct confirmation samples contained 3,584 games and passed replay verification; incumbent selections reuse their own baseline sample. The accepted Perseus model is retained; `perseus-after-echo-plateau.json` records all comparisons.
 
 Echo and Perseus now meet the operational plateau criterion against the same field. Batch 18 trains Doreios, the weakest unchecked leader at 43.68% development-matrix share. Theseus is his hardest opponent (34.75% Doreios share). CPU utilization returned to 99.50% as the new batch started.
+
+## Doreios plateau against promoted Echo
+
+No batch-18 profile passed corrected confirmation. One selected the incumbent; the seven trained selections changed paired win share by +0.57, +1.38, +0.31, +0.25, +0.11, +0.68, and +1.27 percentage points. The largest gain had a simultaneous 95% interval of -0.79 to +3.55 points. All 15 distinct confirmation samples contained 3,584 games and passed replay verification. The accepted Doreios model is retained; `doreios-after-echo-plateau.json` records all comparisons.
+
+Echo, Perseus, and Doreios now meet the operational plateau criterion against the same field. Batch 19 trains Theseus, the weakest unchecked leader at 44.82% development-matrix share. Thaleia is his hardest opponent (19.50% Theseus share). CPU utilization returned to 99.73% as the new batch started.
