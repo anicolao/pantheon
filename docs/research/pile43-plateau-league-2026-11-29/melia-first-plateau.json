@@ -1,0 +1,103 @@
+{
+  "batch": 21,
+  "leader": "melia",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": 0.0034877232142857145,
+      "simultaneous95": [
+        -0.01951671715362063,
+        0.02649216358219206
+      ],
+      "baselineShare": 0.5987723214285714,
+      "candidateShare": 0.6022600446428571
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.017857142857142856,
+      "simultaneous95": [
+        -0.0054497624061858214,
+        0.04116404812047153
+      ],
+      "baselineShare": 0.5846819196428571,
+      "candidateShare": 0.6025390625
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5965401785714286,
+      "candidateShare": 0.5965401785714286
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.023158482142857144,
+      "simultaneous95": [
+        -0.047148080940495454,
+        0.0008311166547811666
+      ],
+      "baselineShare": 0.5739397321428571,
+      "candidateShare": 0.55078125
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": 0.015625,
+      "simultaneous95": [
+        -0.0072599790834476895,
+        0.03850997908344769
+      ],
+      "baselineShare": 0.58984375,
+      "candidateShare": 0.60546875
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5913783482142857,
+      "candidateShare": 0.5913783482142857
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5814732142857143,
+      "candidateShare": 0.5814732142857143
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5828683035714286,
+      "candidateShare": 0.5828683035714286
+    }
+  ],
+  "decision": "Retain accepted Melia; mark Melia plateaued against this field and train Perseus in batch 22. All 12 distinct confirmation samples contain 3584 replay-verified games."
+}
