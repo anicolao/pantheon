@@ -170,3 +170,9 @@ Echo, Perseus, and Doreios now meet the operational plateau criterion against th
 No batch-19 profile passed corrected confirmation. Four selected the incumbent; the four trained selections changed paired win share by -0.64, -0.03, +0.17, and -1.51 percentage points. The largest gain had a simultaneous 95% interval of -1.89 to +2.22 points. All 12 distinct confirmation samples contained 3,584 games and passed replay verification. The accepted Theseus model is retained; `theseus-after-echo-plateau.json` records all comparisons.
 
 Echo, Perseus, Doreios, and Theseus now meet the operational plateau criterion against the same field. Batch 20 trains Melia, the weakest unchecked leader at 48.54% development-matrix share. Thaleia is her hardest opponent (24.00% Melia share). CPU utilization returned to 99.45% as the new batch started.
+
+## Melia first promotion
+
+Seven of eight batch-20 candidates passed corrected confirmation. Candidate 2, checkpoint `ppo-8`, had the largest confirmed gain: 48.38% to 58.02%, a +9.64 percentage-point change with a simultaneous 95% interval of +7.18 to +12.10 points. All 16 distinct confirmation samples contained 3,584 replay-verified games. The accepted actor hash matches the field manifest; `melia-first-promotion.json` records all eight comparisons.
+
+The refreshed development matrix puts Melia at 59.07%, up from 48.54%; Thaleia remains her toughest opponent at 32.00% Melia share. These descriptive results are separate from the fresh paired promotion gate. All earlier plateau marks are cleared because the field changed. Batch 21 continues Melia from the accepted checkpoint, with eight profiles running. CPU utilization returned above 90% after the brief matrix-refresh handoff.

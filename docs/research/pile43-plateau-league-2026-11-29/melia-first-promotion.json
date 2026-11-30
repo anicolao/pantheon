@@ -1,0 +1,115 @@
+{
+  "batch": 20,
+  "leader": "melia",
+  "selectedCandidate": 2,
+  "actorSHA256": "8c385d0eca704d1523aeb79a1f8b8d9da1fea464b49e19a2df18fac180a5c3cd",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-5",
+      "accepted": true,
+      "delta": 0.09291294642857142,
+      "simultaneous95": [
+        0.0690332801863486,
+        0.11679261267079424
+      ],
+      "baselineShare": 0.48702566964285715,
+      "candidateShare": 0.5799386160714286
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-8",
+      "accepted": true,
+      "delta": 0.09640066964285714,
+      "simultaneous95": [
+        0.07175270852603427,
+        0.12104863075968
+      ],
+      "baselineShare": 0.4838169642857143,
+      "candidateShare": 0.5802176339285714
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-4",
+      "accepted": true,
+      "delta": 0.06821986607142858,
+      "simultaneous95": [
+        0.04295058270203163,
+        0.09348914944082552
+      ],
+      "baselineShare": 0.4921875,
+      "candidateShare": 0.5604073660714286
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.06040736607142857,
+      "simultaneous95": [
+        0.0353207840327925,
+        0.08549394811006464
+      ],
+      "baselineShare": 0.4892578125,
+      "candidateShare": 0.5496651785714286
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-4",
+      "accepted": true,
+      "delta": 0.08621651785714286,
+      "simultaneous95": [
+        0.06249470356698708,
+        0.10993833214729865
+      ],
+      "baselineShare": 0.49483816964285715,
+      "candidateShare": 0.5810546875
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "ppo-4",
+      "accepted": true,
+      "delta": 0.05650111607142857,
+      "simultaneous95": [
+        0.03287587585874982,
+        0.08012635628410732
+      ],
+      "baselineShare": 0.48856026785714285,
+      "candidateShare": 0.5450613839285714
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": 0.018136160714285716,
+      "simultaneous95": [
+        -0.006711893049245021,
+        0.04298421447781645
+      ],
+      "baselineShare": 0.48046875,
+      "candidateShare": 0.4986049107142857
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-4",
+      "accepted": true,
+      "delta": 0.07254464285714286,
+      "simultaneous95": [
+        0.04809668719726466,
+        0.09699259851702106
+      ],
+      "baselineShare": 0.49428013392857145,
+      "candidateShare": 0.5668247767857143
+    }
+  ],
+  "developmentMatrix": {
+    "melia": 0.5907142857142857,
+    "perseus": 0.355,
+    "echo": 0.5503571428571429,
+    "achilles": 0.49464285714285716,
+    "theseus": 0.42642857142857143,
+    "thaleia": 0.6767857142857143,
+    "nereon": 0.47964285714285715,
+    "doreios": 0.42642857142857143
+  },
+  "decision": "Promote candidate-2 ppo-8; clear all plateau marks and continue Melia in batch 21. All 16 confirmation samples contain 3584 replay-verified games."
+}
