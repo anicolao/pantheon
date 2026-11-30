@@ -1,0 +1,106 @@
+{
+  "batch": 26,
+  "leader": "doreios",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": -0.002650669642857143,
+      "simultaneous95": [
+        -0.02818144926969494,
+        0.022880109983980653
+      ],
+      "baselineShare": 0.4203404017857143,
+      "candidateShare": 0.41768973214285715
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-2",
+      "accepted": false,
+      "delta": 0.014090401785714286,
+      "simultaneous95": [
+        -0.008648759329934608,
+        0.03682956290136318
+      ],
+      "baselineShare": 0.42759486607142855,
+      "candidateShare": 0.44168526785714285
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": -0.0034877232142857145,
+      "simultaneous95": [
+        -0.026115659647518275,
+        0.019140213218946843
+      ],
+      "baselineShare": 0.4291294642857143,
+      "candidateShare": 0.42564174107142855
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.4330357142857143,
+      "candidateShare": 0.4330357142857143
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": 0.018833705357142856,
+      "simultaneous95": [
+        -0.004479360747350163,
+        0.042146771461635875
+      ],
+      "baselineShare": 0.4154575892857143,
+      "candidateShare": 0.43429129464285715
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": 0.015904017857142856,
+      "simultaneous95": [
+        -0.00892697441751747,
+        0.04073501013180318
+      ],
+      "baselineShare": 0.4310825892857143,
+      "candidateShare": 0.44698660714285715
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.42271205357142855,
+      "candidateShare": 0.42271205357142855
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": 0.012555803571428572,
+      "simultaneous95": [
+        -0.01086521473395426,
+        0.03597682187681141
+      ],
+      "baselineShare": 0.4252232142857143,
+      "candidateShare": 0.43777901785714285
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 14,
+  "gamesPerSample": 3584,
+  "actorSHA256": "c1de42aace5ac28ff0422749a16e310dafbe1137d901ddd3a90d1ed54567fa00",
+  "decision": "No profile passed corrected confirmation; retain Doreios and train Nereon next."
+}
