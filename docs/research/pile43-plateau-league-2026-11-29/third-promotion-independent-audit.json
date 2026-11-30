@@ -1,0 +1,89 @@
+{
+  "games": 5600,
+  "seedPrefix": "pile43-third-promotion-independent-20261129-v1",
+  "use": "Additional descriptive field audit only; not used for promotion, checkpoint selection, or training order.",
+  "matrix": {
+    "melia": {
+      "perseus": 0.525,
+      "theseus": 0.595,
+      "thaleia": 0.31999999999999995,
+      "echo": 0.6325000000000001,
+      "nereon": 0.38,
+      "achilles": 0.4375,
+      "doreios": 0.5425
+    },
+    "perseus": {
+      "melia": 0.475,
+      "thaleia": 0.1775,
+      "doreios": 0.56,
+      "theseus": 0.42500000000000004,
+      "echo": 0.39249999999999996,
+      "nereon": 0.3225,
+      "achilles": 0.47750000000000004
+    },
+    "echo": {
+      "achilles": 0.5525,
+      "nereon": 0.52,
+      "melia": 0.3675,
+      "theseus": 0.595,
+      "perseus": 0.6075,
+      "doreios": 0.42,
+      "thaleia": 0.4825
+    },
+    "achilles": {
+      "echo": 0.4475,
+      "theseus": 0.61,
+      "doreios": 0.5449999999999999,
+      "thaleia": 0.29500000000000004,
+      "melia": 0.5625,
+      "nereon": 0.6025,
+      "perseus": 0.5225
+    },
+    "theseus": {
+      "melia": 0.405,
+      "doreios": 0.5875,
+      "thaleia": 0.21999999999999997,
+      "echo": 0.405,
+      "perseus": 0.575,
+      "achilles": 0.39,
+      "nereon": 0.39749999999999996
+    },
+    "thaleia": {
+      "melia": 0.68,
+      "perseus": 0.8225,
+      "theseus": 0.78,
+      "nereon": 0.65,
+      "doreios": 0.66,
+      "achilles": 0.705,
+      "echo": 0.5175000000000001
+    },
+    "nereon": {
+      "echo": 0.48,
+      "doreios": 0.465,
+      "melia": 0.62,
+      "thaleia": 0.35,
+      "perseus": 0.6775,
+      "theseus": 0.6025,
+      "achilles": 0.3975
+    },
+    "doreios": {
+      "nereon": 0.5349999999999999,
+      "theseus": 0.4125,
+      "perseus": 0.44,
+      "echo": 0.5800000000000001,
+      "thaleia": 0.33999999999999997,
+      "achilles": 0.455,
+      "melia": 0.4575
+    }
+  },
+  "shares": {
+    "melia": 0.4903571428571429,
+    "perseus": 0.4042857142857143,
+    "echo": 0.5064285714285715,
+    "achilles": 0.5121428571428571,
+    "theseus": 0.4257142857142857,
+    "thaleia": 0.6878571428571428,
+    "nereon": 0.5132142857142857,
+    "doreios": 0.46
+  }
+}
