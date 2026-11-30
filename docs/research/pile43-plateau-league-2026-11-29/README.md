@@ -122,3 +122,9 @@ Achilles, Perseus, and Doreios now meet the operational plateau criterion agains
 The machine lost power during Theseus batch 12 confirmation. All eight training runs and checkpoint selections had finished and survived on disk; no confirmation result had completed. After verifying that the controller and its workers were absent, confirmation was restarted from the saved incumbent and selected checkpoints, using the original evaluation prefixes, 3,584-game samples, and unchanged promotion gate. Immutable engine and training source hashes were checked against the original protocol before launching recovery.
 
 Recovery runs only evaluation workers, without allocating unused training environments. It will finalize batch 12 using the original eight-profile correction and then resume the existing league controller. Training is not repeated and no candidate is selected using partial confirmation results. The machine is back on AC power; the first recovery utilization check measured 99.89% CPU busy. Recovery artifacts and logs remain in the run directory alongside the original checkpoints.
+
+## Theseus plateau and Echo training
+
+Batch 12 confirmation recovered successfully. Every saved confirmation game passed replay verification. Two profiles selected the incumbent; the six trained selections changed paired win share by -0.64, -0.52, -0.11, -0.49, -1.48, and -2.58 percentage points. None passed the corrected improvement gate, so the accepted Theseus model is retained. `theseus-after-achilles-plateau.json` records all eight comparisons.
+
+Achilles, Perseus, Doreios, and Theseus now meet the operational plateau criterion against the same field. The recovered controller automatically launched batch 13 for Echo, with eight profiles. Echo's development-matrix share is 47.96%; Melia is his hardest opponent (37.00% Echo share). Nereon, Melia, and Thaleia remain unchecked after Echo unless another promotion clears these marks.
