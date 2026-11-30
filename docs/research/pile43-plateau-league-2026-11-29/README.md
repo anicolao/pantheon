@@ -128,3 +128,9 @@ Recovery runs only evaluation workers, without allocating unused training enviro
 Batch 12 confirmation recovered successfully. Every saved confirmation game passed replay verification. Two profiles selected the incumbent; the six trained selections changed paired win share by -0.64, -0.52, -0.11, -0.49, -1.48, and -2.58 percentage points. None passed the corrected improvement gate, so the accepted Theseus model is retained. `theseus-after-achilles-plateau.json` records all eight comparisons.
 
 Achilles, Perseus, Doreios, and Theseus now meet the operational plateau criterion against the same field. The recovered controller automatically launched batch 13 for Echo, with eight profiles. Echo's development-matrix share is 47.96%; Melia is his hardest opponent (37.00% Echo share). Nereon, Melia, and Thaleia remain unchecked after Echo unless another promotion clears these marks.
+
+## Echo first promotion
+
+Two batch-13 profiles passed the eight-profile corrected confirmation gate. Candidate 8 (`ppo-8`) had the largest confirmed gain: +3.19 percentage points over 3,584 paired confirmation games, with simultaneous 95% interval +0.55 to +5.84 points. Candidate 3 also passed (+2.89 points, interval +0.31 to +5.47). Every completed confirmation game passed replay verification. `echo-first-promotion.json` records all eight comparisons, the selected actor hash, and the refreshed development matrix.
+
+Echo's development share increases from 47.96% to 50.71%. Nereon is now his hardest matchup (39.75% Echo share). This promotion clears Achilles, Perseus, Doreios, and Theseus's plateau marks because their opponents changed. Batch 14 continues Echo training from the accepted checkpoint against the updated field. CPU usage briefly dropped while final confirmation jobs drained and the matrix refreshed; training then resumes with all eight profiles.
