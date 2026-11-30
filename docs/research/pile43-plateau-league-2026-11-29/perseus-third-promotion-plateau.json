@@ -1,0 +1,105 @@
+{
+  "batch": 24,
+  "leader": "perseus",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.014090401785714286,
+      "simultaneous95": [
+        -0.009852675464117359,
+        0.03803347903554593
+      ],
+      "baselineShare": 0.4564732142857143,
+      "candidateShare": 0.47056361607142855
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.4697265625,
+      "candidateShare": 0.4697265625
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.46595982142857145,
+      "candidateShare": 0.46595982142857145
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.4428013392857143,
+      "candidateShare": 0.4428013392857143
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.4566127232142857,
+      "candidateShare": 0.4566127232142857
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.45689174107142855,
+      "candidateShare": 0.45689174107142855
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.4623325892857143,
+      "candidateShare": 0.4623325892857143
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.4575892857142857,
+      "candidateShare": 0.4575892857142857
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 9,
+  "gamesPerSample": 3584,
+  "decision": "No corrected confirmation improvement; retain batch-23 Perseus. Mark Perseus plateaued against this field and train Theseus next."
+}

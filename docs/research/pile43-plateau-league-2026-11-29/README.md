@@ -202,3 +202,9 @@ A fresh 5,600-game matrix (100 paired seeds, 200 games per matchup) evaluated th
 Win shares against the other seven leaders: Thaleia 69.36%, Melia 55.46%, Echo 51.04%, Achilles 47.89%, Perseus 47.29%, Doreios 43.61%, Nereon 43.32%, Theseus 42.04%.
 
 The audit used four workers to occupy spare evaluation capacity. Host utilization fell below the 90% target during confirmation, then recovered to approximately 100%; no other projects were modified.
+
+## Perseus plateau after the third promotion
+
+No batch-24 profile passed corrected confirmation. Seven selected the incumbent. Candidate 1 selected `ppo-8`: 45.65% to 47.06%, a +1.41 percentage-point change with a simultaneous 95% interval of -0.99 to +3.80 points. All nine distinct confirmation samples contained 3,584 replay-verified games with matching paired seeds. The accepted batch-23 actor hash was verified unchanged; `perseus-third-promotion-plateau.json` records all comparisons.
+
+Perseus now meets the operational plateau criterion against the current field. Batch 25 trains Theseus, the weakest unchecked leader at 41.64% development-matrix share; Thaleia remains his hardest opponent at 19.50% Theseus share. Seven leaders still need non-improving batches against this field. All eight new training processes were verified live, with utilization back above 99%.
