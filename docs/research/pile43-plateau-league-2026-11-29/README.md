@@ -116,3 +116,9 @@ An additional independent 5,600-game field audit gives Achilles 51.21%, Perseus 
 No batch-11 profile passed the corrected improvement gate. One selected the incumbent. The seven trained selections changed paired win share by -2.16, +1.91, -0.33, -0.08, -0.10, +0.67, and +0.49 percentage points. The largest gain had a simultaneous 95% interval of -0.51 to +4.33 points. The accepted Doreios model is retained. `doreios-after-achilles-plateau.json` records all eight comparisons.
 
 Achilles, Perseus, and Doreios now meet the operational plateau criterion against the same field. Batch 12 returns to Theseus, weakest among the remaining unchecked leaders at 45.50% development-matrix share. Thaleia is his hardest opponent (19.50% Theseus share).
+
+## Batch 12 power-loss recovery
+
+The machine lost power during Theseus batch 12 confirmation. All eight training runs and checkpoint selections had finished and survived on disk; no confirmation result had completed. After verifying that the controller and its workers were absent, confirmation was restarted from the saved incumbent and selected checkpoints, using the original evaluation prefixes, 3,584-game samples, and unchanged promotion gate. Immutable engine and training source hashes were checked against the original protocol before launching recovery.
+
+Recovery runs only evaluation workers, without allocating unused training environments. It will finalize batch 12 using the original eight-profile correction and then resume the existing league controller. Training is not repeated and no candidate is selected using partial confirmation results. The machine is back on AC power; the first recovery utilization check measured 99.89% CPU busy. Recovery artifacts and logs remain in the run directory alongside the original checkpoints.
