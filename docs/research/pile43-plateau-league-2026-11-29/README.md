@@ -194,3 +194,11 @@ The refreshed development matrix puts Perseus at 40.96%, up from 35.50%; Thaleia
 Five batch-23 profiles passed corrected confirmation. Candidate 5, checkpoint `ppo-5`, had the largest confirmed gain: 40.00% to 45.05%, a +5.05 percentage-point change with a simultaneous 95% interval of +2.67 to +7.43 points. All 16 confirmation samples contained 3,584 replay-verified games. The selected actor hash matches the field manifest; `perseus-third-promotion.json` records all comparisons.
 
 The refreshed development matrix puts Perseus at 46.29%, up from 40.96%; Thaleia remains his hardest opponent at 19.50% Perseus share. These descriptive results are separate from the fresh paired promotion gate. All plateau marks are cleared because the field changed. Batch 24 continues Perseus from the accepted checkpoint. Utilization dipped during the final-worker tail and matrix handoff, then returned to 99.18% in the new eight-profile batch.
+
+## Independent audit after the ninth promotion
+
+A fresh 5,600-game matrix (100 paired seeds, 200 games per matchup) evaluated the accepted batch-23 field while batch 24 was in confirmation. All 28 pairs, saved replays, seed identities, paired starting seats, manifest hash, and actor hashes were verified. This is an independent descriptive audit, not a promotion gate or a replacement for the development matrix. Full matchups and hashes are in `ninth-promotion-independent-audit.json`.
+
+Win shares against the other seven leaders: Thaleia 69.36%, Melia 55.46%, Echo 51.04%, Achilles 47.89%, Perseus 47.29%, Doreios 43.61%, Nereon 43.32%, Theseus 42.04%.
+
+The audit used four workers to occupy spare evaluation capacity. Host utilization fell below the 90% target during confirmation, then recovered to approximately 100%; no other projects were modified.
