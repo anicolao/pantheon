@@ -146,3 +146,9 @@ Echo's fixed development-matrix share is 50.54%, slightly below the prior model'
 Two batch-15 profiles passed corrected confirmation. Candidate 5 (`ppo-7`) had the largest confirmed gain: +3.01 percentage points over 3,584 paired games, with simultaneous 95% interval +0.36 to +5.66 points. Candidate 1 also passed (+2.80 points, interval +0.12 to +5.49). Every confirmation game passed replay verification, and the selected actor hash was verified. `echo-third-promotion.json` records all comparisons and the refreshed development matrix.
 
 Echo's development-field share rises to 56.79%; Thaleia remains his hardest opponent (51.25% Echo share). Batch 16 continues Echo training from this checkpoint. All plateau marks remain cleared. CPU utilization returned to 99.84% after the evaluation-to-training handoff.
+
+## Echo plateau and Perseus retest
+
+No batch-16 profile passed corrected confirmation. Five selected the incumbent; the three trained selections changed paired win share by -0.61, +0.46, and +1.33 percentage points. The largest gain had a simultaneous 95% interval of -1.13 to +3.78 points. Every confirmation game passed replay verification. The accepted Echo model is retained; `echo-first-plateau.json` records all eight comparisons.
+
+Echo now meets the operational plateau criterion against the current field. Batch 17 returns to Perseus, the weakest unchecked leader at 38.32% development-matrix share. Thaleia is his hardest opponent (16.25% Perseus share). The earlier plateau marks remain invalidated by Echo's promotions, so seven leaders still need a non-improving batch against this field.

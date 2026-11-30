@@ -1,0 +1,103 @@
+{
+  "batch": 16,
+  "leader": "echo",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5680803571428571,
+      "candidateShare": 0.5680803571428571
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5657087053571429,
+      "candidateShare": 0.5657087053571429
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.006138392857142857,
+      "simultaneous95": [
+        -0.03316006934329018,
+        0.02088328362900447
+      ],
+      "baselineShare": 0.5496651785714286,
+      "candidateShare": 0.5435267857142857
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5622209821428571,
+      "candidateShare": 0.5622209821428571
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.004603794642857143,
+      "simultaneous95": [
+        -0.020067322785895365,
+        0.029274912071609652
+      ],
+      "baselineShare": 0.5768694196428571,
+      "candidateShare": 0.5814732142857143
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5684988839285714,
+      "candidateShare": 0.5684988839285714
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5630580357142857,
+      "candidateShare": 0.5630580357142857
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": 0.013253348214285714,
+      "simultaneous95": [
+        -0.011298182199569724,
+        0.03780487862814115
+      ],
+      "baselineShare": 0.5597098214285714,
+      "candidateShare": 0.5729631696428571
+    }
+  ],
+  "decision": "Retain the accepted Echo model: no profile passed the eight-profile corrected improvement gate. Echo meets the operational plateau criterion; batch 17 trains Perseus against this field. Every confirmation game passed replay verification."
+}
