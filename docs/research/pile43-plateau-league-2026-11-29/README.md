@@ -182,3 +182,9 @@ The refreshed development matrix puts Melia at 59.07%, up from 48.54%; Thaleia r
 No batch-21 profile passed corrected confirmation. Four selected the incumbent; the four trained selections changed paired win share by +0.35, +1.79, -2.32, and +1.56 percentage points. The largest observed gain had a simultaneous 95% interval of -0.54 to +4.12 points. All 12 distinct confirmation samples contained 3,584 replay-verified games. The accepted batch-20 Melia model is retained; `melia-first-plateau.json` records all comparisons.
 
 Melia now meets the operational plateau criterion against the current field. Batch 22 trains Perseus, the weakest unchecked leader at 35.50% development-matrix share. Thaleia remains his hardest opponent (16.25% Perseus share). Seven leaders still need a non-improving batch against this field. CPU utilization returned to 99.74% as the new batch started.
+
+## Perseus second promotion
+
+Two batch-22 profiles passed corrected confirmation. Candidate 7, checkpoint `ppo-7`, had the largest confirmed gain: 36.65% to 39.91%, a +3.26 percentage-point change with a simultaneous 95% interval of +0.69 to +5.83 points. Candidate 5 also passed (+2.68 points, interval +0.23 to +5.13). All 15 distinct confirmation samples contained 3,584 replay-verified games. The selected actor hash matches the field manifest; `perseus-second-promotion.json` records all comparisons.
+
+The refreshed development matrix puts Perseus at 40.96%, up from 35.50%; Thaleia remains his hardest opponent at 19.00% Perseus share. These descriptive results are separate from the fresh paired promotion gate. All earlier plateau marks are cleared because the field changed. Batch 23 continues Perseus from the accepted checkpoint. CPU utilization briefly fell to 82.84% during the final-worker tail, then returned above 90% as the new eight-profile batch started.
