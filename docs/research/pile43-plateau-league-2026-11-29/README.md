@@ -140,3 +140,9 @@ Echo's development share increases from 47.96% to 50.71%. Nereon is now his hard
 Candidate 3 (`ppo-7`) was the only batch-14 profile to pass corrected confirmation: +2.80 percentage points over 3,584 paired games, with simultaneous 95% interval +0.10 to +5.51 points. The lower bound is close to zero, but passes the predeclared gate. Candidate 2's larger screening gain did not confirm; its fresh paired gain was +1.35 points (interval -1.22 to +3.92). Every confirmation game passed replay verification. `echo-second-promotion.json` records all comparisons, the accepted actor hash, and the refreshed development matrix.
 
 Echo's fixed development-matrix share is 50.54%, slightly below the prior model's 50.71%; this descriptive matrix does not override the fresh paired confirmation gate. Thaleia is now his hardest development opponent (43.00% Echo share). Batch 15 continues Echo from the newly accepted checkpoint. All plateau marks remain cleared. CPU usage briefly fell as confirmation jobs drained and the next batch initialized.
+
+## Echo third promotion
+
+Two batch-15 profiles passed corrected confirmation. Candidate 5 (`ppo-7`) had the largest confirmed gain: +3.01 percentage points over 3,584 paired games, with simultaneous 95% interval +0.36 to +5.66 points. Candidate 1 also passed (+2.80 points, interval +0.12 to +5.49). Every confirmation game passed replay verification, and the selected actor hash was verified. `echo-third-promotion.json` records all comparisons and the refreshed development matrix.
+
+Echo's development-field share rises to 56.79%; Thaleia remains his hardest opponent (51.25% Echo share). Batch 16 continues Echo training from this checkpoint. All plateau marks remain cleared. CPU utilization returned to 99.84% after the evaluation-to-training handoff.

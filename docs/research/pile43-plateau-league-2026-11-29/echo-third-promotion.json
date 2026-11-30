@@ -1,0 +1,179 @@
+{
+  "batch": 15,
+  "leader": "echo",
+  "selectedCandidate": 5,
+  "actorSHA256": "fb9ff20c07ddacddce8016c3f0eadffd646e4e4cd850f7a7fa4e445518eaff23",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-8",
+      "accepted": true,
+      "delta": 0.028041294642857144,
+      "simultaneous95": [
+        0.0012101310986377643,
+        0.05487245818707652
+      ],
+      "baselineShare": 0.5358537946428571,
+      "candidateShare": 0.5638950892857143
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": 0.011858258928571428,
+      "simultaneous95": [
+        -0.014331734344754918,
+        0.038048252201897774
+      ],
+      "baselineShare": 0.5340401785714286,
+      "candidateShare": 0.5458984375
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": 0.0015345982142857143,
+      "simultaneous95": [
+        -0.024403916989833633,
+        0.027473113418405064
+      ],
+      "baselineShare": 0.5436662946428571,
+      "candidateShare": 0.5452008928571429
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": -0.028878348214285716,
+      "simultaneous95": [
+        -0.05702994333587086,
+        -0.0007267530927005696
+      ],
+      "baselineShare": 0.5365513392857143,
+      "candidateShare": 0.5076729910714286
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.030133928571428572,
+      "simultaneous95": [
+        0.003631703200376278,
+        0.056636153942480866
+      ],
+      "baselineShare": 0.5279017857142857,
+      "candidateShare": 0.5580357142857143
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5431082589285714,
+      "candidateShare": 0.5431082589285714
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5267857142857143,
+      "candidateShare": 0.5267857142857143
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.017299107142857144,
+      "simultaneous95": [
+        -0.007691658915292672,
+        0.04228987320100696
+      ],
+      "baselineShare": 0.5242745535714286,
+      "candidateShare": 0.5415736607142857
+    }
+  ],
+  "developmentMatrix": {
+    "melia": {
+      "perseus": 0.54,
+      "theseus": 0.5775,
+      "thaleia": 0.24,
+      "echo": 0.41000000000000003,
+      "nereon": 0.485,
+      "achilles": 0.5825,
+      "doreios": 0.5625
+    },
+    "perseus": {
+      "melia": 0.45999999999999996,
+      "thaleia": 0.16249999999999998,
+      "doreios": 0.5025,
+      "theseus": 0.42000000000000004,
+      "echo": 0.32499999999999996,
+      "nereon": 0.3275,
+      "achilles": 0.485
+    },
+    "echo": {
+      "achilles": 0.56,
+      "nereon": 0.515,
+      "melia": 0.59,
+      "theseus": 0.605,
+      "perseus": 0.675,
+      "doreios": 0.5175,
+      "thaleia": 0.5125
+    },
+    "achilles": {
+      "echo": 0.43999999999999995,
+      "theseus": 0.615,
+      "doreios": 0.585,
+      "thaleia": 0.3275,
+      "melia": 0.4175,
+      "nereon": 0.5900000000000001,
+      "perseus": 0.515
+    },
+    "theseus": {
+      "melia": 0.4225,
+      "doreios": 0.6525000000000001,
+      "thaleia": 0.19499999999999995,
+      "echo": 0.395,
+      "perseus": 0.58,
+      "achilles": 0.385,
+      "nereon": 0.5075000000000001
+    },
+    "thaleia": {
+      "melia": 0.76,
+      "perseus": 0.8375,
+      "theseus": 0.805,
+      "nereon": 0.65,
+      "doreios": 0.605,
+      "achilles": 0.6725,
+      "echo": 0.48750000000000004
+    },
+    "nereon": {
+      "echo": 0.485,
+      "doreios": 0.5175,
+      "melia": 0.515,
+      "thaleia": 0.35,
+      "perseus": 0.6725,
+      "theseus": 0.4925,
+      "achilles": 0.41
+    },
+    "doreios": {
+      "nereon": 0.48250000000000004,
+      "theseus": 0.3475,
+      "perseus": 0.4975,
+      "echo": 0.48250000000000004,
+      "thaleia": 0.395,
+      "achilles": 0.415,
+      "melia": 0.4375
+    }
+  },
+  "decision": "Promote candidate 5 (ppo-7), the largest confirmed gain passing the eight-profile corrected gate; continue Echo training in batch 16. All confirmation games passed replay verification."
+}
