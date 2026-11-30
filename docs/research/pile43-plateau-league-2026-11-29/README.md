@@ -110,3 +110,9 @@ Batch 10 found no significant Perseus improvement. Two profiles selected the inc
 Achilles and Perseus now meet the operational plateau criterion against the same field. Batch 11 returns to Doreios, currently weakest among unchecked leaders at 44.86% development-matrix share. Theseus is his hardest development matchup (34.75% Doreios share).
 
 An additional independent 5,600-game field audit gives Achilles 51.21%, Perseus 40.43%, and Doreios 46.00% overall. Doreios's hardest matchup on these fresh seeds is Thaleia (34.00%). `third-promotion-independent-audit.json` records this descriptive audit; it was not used for promotion, checkpoint selection, or training order.
+
+## Doreios plateau against promoted Achilles
+
+No batch-11 profile passed the corrected improvement gate. One selected the incumbent. The seven trained selections changed paired win share by -2.16, +1.91, -0.33, -0.08, -0.10, +0.67, and +0.49 percentage points. The largest gain had a simultaneous 95% interval of -0.51 to +4.33 points. The accepted Doreios model is retained. `doreios-after-achilles-plateau.json` records all eight comparisons.
+
+Achilles, Perseus, and Doreios now meet the operational plateau criterion against the same field. Batch 12 returns to Theseus, weakest among the remaining unchecked leaders at 45.50% development-matrix share. Thaleia is his hardest opponent (19.50% Theseus share).
