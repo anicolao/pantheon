@@ -1,0 +1,106 @@
+{
+  "batch": 39,
+  "leader": "theseus",
+  "actorSHA256": "2062d7b24db741aa091f575045cbd947eb6545845af1896a5a69bf35006c8377",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.38602120535714285,
+      "candidateShare": 0.38602120535714285
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.011300223214285714,
+      "simultaneous95": [
+        -0.03257741552912585,
+        0.009976969100554426
+      ],
+      "baselineShare": 0.4038783482142857,
+      "candidateShare": 0.392578125
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.009347098214285714,
+      "simultaneous95": [
+        -0.032596577917351995,
+        0.013902381488780565
+      ],
+      "baselineShare": 0.38699776785714285,
+      "candidateShare": 0.37765066964285715
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.38881138392857145,
+      "candidateShare": 0.38881138392857145
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.0078125,
+      "simultaneous95": [
+        -0.015461249927830118,
+        0.031086249927830118
+      ],
+      "baselineShare": 0.3931361607142857,
+      "candidateShare": 0.4009486607142857
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-2",
+      "accepted": false,
+      "delta": 0.0023716517857142855,
+      "simultaneous95": [
+        -0.014412627085766216,
+        0.019155930657194786
+      ],
+      "baselineShare": 0.388671875,
+      "candidateShare": 0.3910435267857143
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.3989955357142857,
+      "candidateShare": 0.3989955357142857
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.0030691964285714285,
+      "simultaneous95": [
+        -0.02602002511244689,
+        0.019881632255304035
+      ],
+      "baselineShare": 0.40694754464285715,
+      "candidateShare": 0.4038783482142857
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 13,
+  "gamesPerSample": 3584,
+  "decision": "No candidate passed corrected confirmation. Retain accepted Theseus model and mark operational plateau against the current field."
+}
