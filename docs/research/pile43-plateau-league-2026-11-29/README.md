@@ -260,3 +260,9 @@ Doreios now meets the operational plateau criterion against the current field. S
 No batch-32 profile passed corrected confirmation. One selected the incumbent. The best trained selection, candidate 8 at `ppo-6`, improved paired share by 1.90 percentage points, with a simultaneous 95% interval of -0.39 to +4.18 points. All 15 distinct confirmation samples contained 3,584 replay-verified games with matching seeds and paired starting seats. The accepted Theseus actor hash was verified unchanged; `theseus-after-doreios-plateau.json` records every comparison.
 
 Doreios and Theseus now meet the operational plateau criterion against the current field. Six leaders remain. Batch 33 trains Perseus, the weakest unchecked leader, whose development share is 45.50%; Thaleia is its hardest opponent at 19.50%. CPU utilization remained approximately 97–99% during confirmation, briefly fell as workers finished, and returned above 98% when the next batch began. No other projects were modified.
+
+## Perseus fourth promotion
+
+Batch 33 promoted candidate 7 at `ppo-8`, the only profile passing corrected confirmation: a paired improvement of 2.76 percentage points, with a simultaneous 95% interval of +0.03 to +5.49 points. This is a narrow pass, not evidence of a large or precisely estimated gain. All 14 distinct confirmation samples contained 3,584 replay-verified games with matching seeds and paired starting seats. The promoted actor hash was verified against the latest-field manifest; `perseus-fourth-promotion.json` records every comparison.
+
+This is the twelfth accepted promotion. It clears the Doreios and Theseus plateau marks because the field changed. The controller refreshes the development matrix before continuing Perseus. CPU utilization remained approximately 95–99% through training and confirmation, with a brief decline as confirmation workers finished. No other projects were modified.

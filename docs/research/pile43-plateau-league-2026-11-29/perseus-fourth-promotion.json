@@ -1,0 +1,107 @@
+{
+  "batch": 33,
+  "leader": "perseus",
+  "selectedCandidate": 7,
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.019391741071428572,
+      "simultaneous95": [
+        -0.04593857730769221,
+        0.007155095164835069
+      ],
+      "baselineShare": 0.4341517857142857,
+      "candidateShare": 0.41476004464285715
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.43233816964285715,
+      "candidateShare": 0.43233816964285715
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": -0.04631696428571429,
+      "simultaneous95": [
+        -0.06905351151050312,
+        -0.02358041706092545
+      ],
+      "baselineShare": 0.458984375,
+      "candidateShare": 0.4126674107142857
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.458984375,
+      "candidateShare": 0.458984375
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.005022321428571429,
+      "simultaneous95": [
+        -0.02035538440700623,
+        0.030400027264149088
+      ],
+      "baselineShare": 0.4486607142857143,
+      "candidateShare": 0.4536830357142857
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.005719866071428571,
+      "simultaneous95": [
+        -0.03305531720193803,
+        0.021615585059080886
+      ],
+      "baselineShare": 0.43484933035714285,
+      "candidateShare": 0.4291294642857143
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "ppo-8",
+      "accepted": true,
+      "delta": 0.027622767857142856,
+      "simultaneous95": [
+        0.0003084685467757385,
+        0.05493706716750997
+      ],
+      "baselineShare": 0.439453125,
+      "candidateShare": 0.46707589285714285
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": 0.012555803571428572,
+      "simultaneous95": [
+        -0.012747791729708347,
+        0.037859398872565495
+      ],
+      "baselineShare": 0.44642857142857145,
+      "candidateShare": 0.458984375
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 14,
+  "gamesPerSample": 3584,
+  "actorSHA256": "e18cd876854ba38af5074cfd6ce5ee57d68368d76b8988a3569a311d21823e68",
+  "decision": "Candidate 7 at ppo-8 alone passed corrected confirmation. Promote Perseus, clear plateau marks, refresh development matrix and continue Perseus."
+}
