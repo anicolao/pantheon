@@ -228,3 +228,9 @@ All eight batch-27 profiles passed corrected confirmation. Candidate 8 selected 
 This is the tenth accepted promotion. It clears the three prior plateau marks because the field changed. The controller is refreshing the development matrix before continuing Nereon. CPU utilization stayed approximately 97–100% throughout this batch apart from the transition after confirmation workers finished; no other projects were modified.
 
 The refreshed 5,600-game development matrix was verified against all 28 result files and saved replay metadata, paired seats, seed identities, and the manifest hash. Nereon now has 52.39% mean share, with Thaleia the hardest opponent at 36.25%. Batch 28 continues from the promoted checkpoint; all eight migrations preserve action probabilities exactly. This development matrix reuses the fixed development seeds and is not an independent confirmation sample.
+
+## Nereon plateau after first promotion
+
+No batch-28 profile passed corrected confirmation. Four selected the incumbent. The trained selections changed paired win share by -0.01, -2.80, -2.06, and +0.92 percentage points; the largest gain had a simultaneous 95% interval of -1.44 to +3.28 points. All 12 distinct confirmation samples contained 3,584 replay-verified games with matching seeds and paired starting seats. The promoted Nereon actor hash was verified unchanged; `nereon-first-plateau.json` records every comparison.
+
+Nereon now meets the operational plateau criterion against the current field. Seven other leaders still require non-improving batches against this field. The controller continues with the weakest unchecked leader. CPU utilization remained approximately 95–99% during training and confirmation, apart from brief worker handoffs; no other projects were modified.
