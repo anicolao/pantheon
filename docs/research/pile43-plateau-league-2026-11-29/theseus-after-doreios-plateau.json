@@ -1,0 +1,106 @@
+{
+  "batch": 32,
+  "leader": "theseus",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.013811383928571428,
+      "simultaneous95": [
+        -0.03445009780434702,
+        0.006827329947204159
+      ],
+      "baselineShare": 0.41476004464285715,
+      "candidateShare": 0.4009486607142857
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.016322544642857144,
+      "simultaneous95": [
+        -0.03552818735788622,
+        0.0028830980721719357
+      ],
+      "baselineShare": 0.41713169642857145,
+      "candidateShare": 0.4008091517857143
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": -0.013671875,
+      "simultaneous95": [
+        -0.03619658968795178,
+        0.008852839687951784
+      ],
+      "baselineShare": 0.41685267857142855,
+      "candidateShare": 0.40318080357142855
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.41238839285714285,
+      "candidateShare": 0.41238839285714285
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.0018136160714285715,
+      "simultaneous95": [
+        -0.02094156466502904,
+        0.017314332522171898
+      ],
+      "baselineShare": 0.41434151785714285,
+      "candidateShare": 0.4125279017857143
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.0037667410714285715,
+      "simultaneous95": [
+        -0.02720364766947824,
+        0.019670165526621097
+      ],
+      "baselineShare": 0.40890066964285715,
+      "candidateShare": 0.40513392857142855
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": -0.011300223214285714,
+      "simultaneous95": [
+        -0.032127871821341025,
+        0.009527425392769595
+      ],
+      "baselineShare": 0.42006138392857145,
+      "candidateShare": 0.4087611607142857
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": 0.018973214285714284,
+      "simultaneous95": [
+        -0.0038820929768445048,
+        0.04182852154827307
+      ],
+      "baselineShare": 0.40555245535714285,
+      "candidateShare": 0.42452566964285715
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 15,
+  "gamesPerSample": 3584,
+  "actorSHA256": "2062d7b24db741aa091f575045cbd947eb6545845af1896a5a69bf35006c8377",
+  "decision": "No profile passed corrected confirmation; retain Theseus. Continue with Perseus, weakest unchecked leader."
+}
