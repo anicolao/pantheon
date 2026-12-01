@@ -1,0 +1,107 @@
+{
+  "batch": 40,
+  "leader": "achilles",
+  "selectedCandidate": 7,
+  "actorSHA256": "f4a286f4245ca453dcacf48070a149fae381b13b04c0c9d519bb8b323f991b45",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.014787946428571428,
+      "simultaneous95": [
+        -0.006242809326128692,
+        0.035818702183271545
+      ],
+      "baselineShare": 0.42745535714285715,
+      "candidateShare": 0.44224330357142855
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": 0.00027901785714285713,
+      "simultaneous95": [
+        -0.016070930127649537,
+        0.01662896584193525
+      ],
+      "baselineShare": 0.45228794642857145,
+      "candidateShare": 0.4525669642857143
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.023018973214285716,
+      "simultaneous95": [
+        0.002814180664074968,
+        0.04322376576449646
+      ],
+      "baselineShare": 0.443359375,
+      "candidateShare": 0.4663783482142857
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.43931361607142855,
+      "candidateShare": 0.43931361607142855
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": 0.009068080357142858,
+      "simultaneous95": [
+        -0.010278362531253164,
+        0.028414523245538878
+      ],
+      "baselineShare": 0.44754464285714285,
+      "candidateShare": 0.4566127232142857
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": 0.006277901785714286,
+      "simultaneous95": [
+        -0.01140625247784797,
+        0.023962056049276544
+      ],
+      "baselineShare": 0.4448939732142857,
+      "candidateShare": 0.451171875
+    },
+    {
+      "candidate": 7,
+      "selected": "ppo-8",
+      "accepted": true,
+      "delta": 0.033203125,
+      "simultaneous95": [
+        0.011549302236621681,
+        0.05485694776337832
+      ],
+      "baselineShare": 0.46023995535714285,
+      "candidateShare": 0.49344308035714285
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-8",
+      "accepted": true,
+      "delta": 0.024135044642857144,
+      "simultaneous95": [
+        0.004918270425108132,
+        0.043351818860606156
+      ],
+      "baselineShare": 0.439453125,
+      "candidateShare": 0.46358816964285715
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 15,
+  "gamesPerSample": 3584,
+  "decision": "Promote candidate 7 ppo-8; largest paired improvement among three corrected-gate passes. Refresh development matrix and clear plateau marks."
+}
