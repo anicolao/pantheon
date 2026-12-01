@@ -1,0 +1,107 @@
+{
+  "batch": 30,
+  "leader": "doreios",
+  "selectedCandidate": 1,
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-3",
+      "accepted": true,
+      "delta": 0.026227678571428572,
+      "simultaneous95": [
+        0.002519973085491567,
+        0.04993538405736558
+      ],
+      "baselineShare": 0.3950892857142857,
+      "candidateShare": 0.4213169642857143
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-2",
+      "accepted": false,
+      "delta": 0.009486607142857142,
+      "simultaneous95": [
+        -0.013182371333616221,
+        0.032155585619330504
+      ],
+      "baselineShare": 0.41085379464285715,
+      "candidateShare": 0.4203404017857143
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": 0.0126953125,
+      "simultaneous95": [
+        -0.010553803751878844,
+        0.035944428751878844
+      ],
+      "baselineShare": 0.42061941964285715,
+      "candidateShare": 0.43331473214285715
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.41029575892857145,
+      "candidateShare": 0.41029575892857145
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        -0.0225549439003439,
+        0.0225549439003439
+      ],
+      "baselineShare": 0.41866629464285715,
+      "candidateShare": 0.41866629464285715
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.40220424107142855,
+      "candidateShare": 0.40220424107142855
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.03515625,
+      "simultaneous95": [
+        -0.06073763258577322,
+        -0.009574867414226775
+      ],
+      "baselineShare": 0.4341517857142857,
+      "candidateShare": 0.3989955357142857
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": 0.001953125,
+      "simultaneous95": [
+        -0.023207394629319422,
+        0.027113644629319422
+      ],
+      "baselineShare": 0.41573660714285715,
+      "candidateShare": 0.41768973214285715
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 14,
+  "gamesPerSample": 3584,
+  "actorSHA256": "cbfb74d75a6f6acd54af71ffcde0b96dbb2fd942967a79cafeafe833399e8fdf",
+  "decision": "Promote candidate 1 ppo-3. Clear plateau marks because the field changed; continue Doreios."
+}

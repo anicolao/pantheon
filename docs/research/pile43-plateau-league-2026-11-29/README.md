@@ -240,3 +240,9 @@ Nereon now meets the operational plateau criterion against the current field. Se
 No batch-29 profile passed corrected confirmation. Three selected the incumbent. The best trained selection, candidate 6 at `ppo-8`, improved paired share by 0.96 percentage points, with a simultaneous 95% interval of -1.36 to +3.29 points. All 13 distinct confirmation samples contained 3,584 replay-verified games with matching seeds and paired starting seats. The accepted Theseus actor hash was verified unchanged; `theseus-after-nereon-plateau.json` records every comparison.
 
 Nereon and Theseus now meet the operational plateau criterion against the current field. Six leaders remain. Batch 30 trains Doreios, the weakest unchecked leader, whose development share is 41.00%; Theseus is its hardest opponent at 34.75%. CPU utilization averaged above 96% through the final Theseus training and confirmation stages. No other projects were modified.
+
+## Doreios first promotion
+
+Batch 30 promoted candidate 1 at `ppo-3`, the only profile passing corrected confirmation: 39.51% to 42.13%, a paired improvement of 2.62 percentage points with a simultaneous 95% interval of +0.25 to +4.99 points. All 14 distinct confirmation samples contained 3,584 replay-verified games with matching seeds and paired starting seats. The promoted actor hash was verified against the latest-field manifest; `doreios-first-promotion.json` records every comparison.
+
+This is the eleventh accepted promotion. It clears the Nereon and Theseus plateau marks because the field changed. The controller continues Doreios in batch 31 after refreshing the development matrix. CPU utilization averaged approximately 97–98% through the final training and confirmation stages, with a brief drop while completed workers handed off to matrix evaluation. No other projects were modified.
