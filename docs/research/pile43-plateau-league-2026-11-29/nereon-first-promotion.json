@@ -1,0 +1,107 @@
+{
+  "batch": 27,
+  "leader": "nereon",
+  "selectedCandidate": 8,
+  "actorSHA256": "ecc6f927cae1bd93b89652c336c5ff8f240d10d7d0719ae8b8a146c980be3845",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-4",
+      "accepted": true,
+      "delta": 0.06724330357142858,
+      "simultaneous95": [
+        0.04224981316030854,
+        0.09223679398254861
+      ],
+      "baselineShare": 0.4428013392857143,
+      "candidateShare": 0.5100446428571429
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.08175223214285714,
+      "simultaneous95": [
+        0.05612021494983775,
+        0.10738424933587652
+      ],
+      "baselineShare": 0.4380580357142857,
+      "candidateShare": 0.5198102678571429
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-4",
+      "accepted": true,
+      "delta": 0.08203125,
+      "simultaneous95": [
+        0.05803424862817719,
+        0.10602825137182281
+      ],
+      "baselineShare": 0.43736049107142855,
+      "candidateShare": 0.5193917410714286
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "ppo-2",
+      "accepted": true,
+      "delta": 0.041713169642857144,
+      "simultaneous95": [
+        0.01563978554131902,
+        0.06778655374439527
+      ],
+      "baselineShare": 0.44029017857142855,
+      "candidateShare": 0.4820033482142857
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-6",
+      "accepted": true,
+      "delta": 0.08830915178571429,
+      "simultaneous95": [
+        0.06340013907574109,
+        0.11321816449568749
+      ],
+      "baselineShare": 0.42745535714285715,
+      "candidateShare": 0.5157645089285714
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "ppo-8",
+      "accepted": true,
+      "delta": 0.09221540178571429,
+      "simultaneous95": [
+        0.0653009952499579,
+        0.11912980832147067
+      ],
+      "baselineShare": 0.41489955357142855,
+      "candidateShare": 0.5071149553571429
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "ppo-5",
+      "accepted": true,
+      "delta": 0.049525669642857144,
+      "simultaneous95": [
+        0.023813398413002358,
+        0.07523794087271193
+      ],
+      "baselineShare": 0.43191964285714285,
+      "candidateShare": 0.4814453125
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-8",
+      "accepted": true,
+      "delta": 0.09402901785714286,
+      "simultaneous95": [
+        0.0683399053740928,
+        0.11971813034019292
+      ],
+      "baselineShare": 0.43052455357142855,
+      "candidateShare": 0.5245535714285714
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 16,
+  "gamesPerSample": 3584,
+  "decision": "Promote candidate 8 ppo-8, the largest improvement passing corrected confirmation; refresh the field and continue Nereon."
+}
