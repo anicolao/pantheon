@@ -1,0 +1,106 @@
+{
+  "batch": 43,
+  "leader": "theseus",
+  "actorSHA256": "2062d7b24db741aa091f575045cbd947eb6545845af1896a5a69bf35006c8377",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.009765625,
+      "simultaneous95": [
+        -0.032657810174477844,
+        0.013126560174477848
+      ],
+      "baselineShare": 0.40318080357142855,
+      "candidateShare": 0.39341517857142855
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.0029296875,
+      "simultaneous95": [
+        -0.025175084502203703,
+        0.019315709502203703
+      ],
+      "baselineShare": 0.3818359375,
+      "candidateShare": 0.37890625
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.010323660714285714,
+      "simultaneous95": [
+        -0.03251069743963434,
+        0.011863376011062915
+      ],
+      "baselineShare": 0.39773995535714285,
+      "candidateShare": 0.38741629464285715
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.39578683035714285,
+      "candidateShare": 0.39578683035714285
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": 0.012555803571428572,
+      "simultaneous95": [
+        -0.007459559573177871,
+        0.032571166716035015
+      ],
+      "baselineShare": 0.38113839285714285,
+      "candidateShare": 0.39369419642857145
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.025390625,
+      "simultaneous95": [
+        -0.04981596456601439,
+        -0.0009652854339856076
+      ],
+      "baselineShare": 0.40555245535714285,
+      "candidateShare": 0.38016183035714285
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.38699776785714285,
+      "candidateShare": 0.38699776785714285
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": 0.009765625,
+      "simultaneous95": [
+        -0.010879207676639292,
+        0.03041045767663929
+      ],
+      "baselineShare": 0.39522879464285715,
+      "candidateShare": 0.40499441964285715
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 14,
+  "gamesPerSample": 3584,
+  "decision": "No profile passed the corrected confirmation gate; retain incumbent Theseus."
+}
