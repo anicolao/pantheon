@@ -103,5 +103,88 @@
   ],
   "verifiedDistinctConfirmationSamples": 15,
   "gamesPerSample": 3584,
-  "decision": "Promote candidate 7 ppo-8; largest paired improvement among three corrected-gate passes. Refresh development matrix and clear plateau marks."
+  "decision": "Promote candidate 7 ppo-8; largest paired improvement among three corrected-gate passes. Refresh development matrix and clear plateau marks.",
+  "developmentMatrix": {
+    "echo": {
+      "thaleia": 0.5125,
+      "nereon": 0.4025,
+      "melia": 0.4675,
+      "doreios": 0.5325,
+      "theseus": 0.605,
+      "achilles": 0.635,
+      "perseus": 0.53
+    },
+    "thaleia": {
+      "echo": 0.48750000000000004,
+      "nereon": 0.6375,
+      "melia": 0.68,
+      "doreios": 0.6125,
+      "theseus": 0.805,
+      "achilles": 0.725,
+      "perseus": 0.6325
+    },
+    "nereon": {
+      "echo": 0.5974999999999999,
+      "thaleia": 0.36250000000000004,
+      "melia": 0.595,
+      "doreios": 0.56,
+      "theseus": 0.57,
+      "achilles": 0.4675,
+      "perseus": 0.2425
+    },
+    "melia": {
+      "echo": 0.5325,
+      "thaleia": 0.31999999999999995,
+      "nereon": 0.405,
+      "doreios": 0.585,
+      "theseus": 0.73,
+      "achilles": 0.605,
+      "perseus": 0.585
+    },
+    "doreios": {
+      "echo": 0.4675,
+      "thaleia": 0.38749999999999996,
+      "nereon": 0.43999999999999995,
+      "melia": 0.41500000000000004,
+      "theseus": 0.3625,
+      "achilles": 0.545,
+      "perseus": 0.525
+    },
+    "theseus": {
+      "echo": 0.395,
+      "thaleia": 0.19499999999999995,
+      "nereon": 0.43000000000000005,
+      "melia": 0.27,
+      "doreios": 0.6375,
+      "achilles": 0.3825,
+      "perseus": 0.43
+    },
+    "achilles": {
+      "echo": 0.365,
+      "thaleia": 0.275,
+      "nereon": 0.5325,
+      "melia": 0.395,
+      "doreios": 0.45499999999999996,
+      "theseus": 0.6174999999999999,
+      "perseus": 0.72
+    },
+    "perseus": {
+      "echo": 0.47,
+      "thaleia": 0.36750000000000005,
+      "nereon": 0.7575000000000001,
+      "melia": 0.41500000000000004,
+      "doreios": 0.475,
+      "theseus": 0.5700000000000001,
+      "achilles": 0.28
+    }
+  },
+  "developmentMatrixVerification": {
+    "games": 5600,
+    "manifestSHA256": "6c7f741f474313f8e566a993416a6ad583c499292e3e2ddc4c962793b1e82330",
+    "prefix": "acropolis-count-exploratory-20261129-v1",
+    "allReplayVerified": true,
+    "savedReplayMetadataMatched": true,
+    "pairedSeatsAndSeedIdentitiesVerified": true,
+    "fixedDevelopmentSeeds": true
+  }
 }
