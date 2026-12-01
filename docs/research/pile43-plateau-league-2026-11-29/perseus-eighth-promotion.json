@@ -1,0 +1,107 @@
+{
+  "batch": 47,
+  "leader": "perseus",
+  "selectedCandidate": 5,
+  "actorSHA256": "3662deefbef2f0408cb61491b67c2156ea269afc4b1f1b953d10161145872adf",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.017438616071428572,
+      "simultaneous95": [
+        -0.007763505625710973,
+        0.04264073776856812
+      ],
+      "baselineShare": 0.6157924107142857,
+      "candidateShare": 0.6332310267857143
+    },
+    {
+      "candidate": 2,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.6300223214285714,
+      "candidateShare": 0.6300223214285714
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": -0.006556919642857143,
+      "simultaneous95": [
+        -0.030324399801804246,
+        0.01721056051608996
+      ],
+      "baselineShare": 0.6208147321428571,
+      "candidateShare": 0.6142578125
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.6092354910714286,
+      "candidateShare": 0.6092354910714286
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-3",
+      "accepted": true,
+      "delta": 0.023297991071428572,
+      "simultaneous95": [
+        0.0011948069339902702,
+        0.04540117520886687
+      ],
+      "baselineShare": 0.6209542410714286,
+      "candidateShare": 0.6442522321428571
+    },
+    {
+      "candidate": 6,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.6262555803571429,
+      "candidateShare": 0.6262555803571429
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.6181640625,
+      "candidateShare": 0.6181640625
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": -0.006556919642857143,
+      "simultaneous95": [
+        -0.028495900063286502,
+        0.015382060777572214
+      ],
+      "baselineShare": 0.6385323660714286,
+      "candidateShare": 0.6319754464285714
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 12,
+  "gamesPerSample": 3584,
+  "decision": "Promote candidate 5 ppo-3; reset plateau marks. Development matrix refresh pending."
+}
