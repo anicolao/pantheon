@@ -282,3 +282,9 @@ No batch-35 profile passed corrected confirmation. Four selected the incumbent. 
 
 Perseus now meets the operational plateau criterion against the current field; seven other leaders still require non-improving batches. Batch 36 trains Theseus, the weakest unchecked leader, whose development share is 39.18%; Thaleia is its hardest opponent at 19.50%. CPU utilization stayed approximately 95–99% through training and confirmation, then briefly declined as confirmation workers finished. No other projects were modified. Failure to find a significant improvement is not proof of equivalence or a theoretical ceiling.
 
+## Theseus plateau after Perseus fifth promotion
+
+No batch-36 profile passed corrected confirmation. Three selected the incumbent. The best trained selection, candidate 2 at `ppo-6`, improved paired share by 0.57 percentage points, with a simultaneous 95% interval of -1.70 to +2.84 points. All 13 distinct confirmation samples contained 3,584 replay-verified games with matching seeds and paired starting seats. The accepted Theseus actor hash was verified unchanged; `theseus-after-perseus-fifth-promotion-plateau.json` records every comparison.
+
+Perseus and Theseus now meet the operational plateau criterion against the current field; six other leaders still require non-improving batches. The controller proceeds to the weakest unchecked leader in batch 37. CPU utilization stayed approximately 95–99% through training and confirmation, with brief handoff fluctuations and a return above 99% as the next batch began. No other projects were modified.
+
