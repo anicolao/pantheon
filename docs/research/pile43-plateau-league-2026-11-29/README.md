@@ -248,3 +248,9 @@ Batch 30 promoted candidate 1 at `ppo-3`, the only profile passing corrected con
 This is the eleventh accepted promotion. It clears the Nereon and Theseus plateau marks because the field changed. The controller continues Doreios in batch 31 after refreshing the development matrix. CPU utilization averaged approximately 97–98% through the final training and confirmation stages, with a brief drop while completed workers handed off to matrix evaluation. No other projects were modified.
 
 The refreshed 5,600-game development matrix was verified against every result row and saved replay metadata, paired starting seats, seed identities, and the manifest hash. Doreios now has 41.86% mean share, with Theseus the hardest opponent at 36.25%. All eight batch-31 migrations preserve the promoted checkpoint action probabilities exactly. This matrix reuses fixed development seeds and is not an independent confirmation sample.
+
+## Doreios plateau after first promotion
+
+No batch-31 profile passed corrected confirmation. Two selected the incumbent. The best trained selection, candidate 8 at `ppo-4`, improved paired share by 1.44 percentage points, with a simultaneous 95% interval of -1.03 to +3.91 points. All 14 distinct confirmation samples contained 3,584 replay-verified games with matching seeds and paired starting seats. The promoted Doreios actor hash was verified unchanged; `doreios-first-plateau.json` records every comparison.
+
+Doreios now meets the operational plateau criterion against the current field. Seven other leaders still need non-improving batches against this field. Batch 32 trains Theseus, the weakest unchecked leader, whose development share is 40.32%; Thaleia is its hardest opponent at 19.50%. CPU utilization averaged approximately 97–98% through later training and confirmation, apart from worker handoffs. No other projects were modified.
