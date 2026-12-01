@@ -103,5 +103,88 @@
   ],
   "verifiedDistinctConfirmationSamples": 12,
   "gamesPerSample": 3584,
-  "decision": "Promote candidate 5 ppo-3; reset plateau marks. Development matrix refresh pending."
+  "decision": "Promote candidate 5 ppo-3; reset plateau marks; continue Perseus in batch 48.",
+  "developmentMatrix": {
+    "echo": {
+      "thaleia": 0.5125,
+      "nereon": 0.4025,
+      "melia": 0.4675,
+      "doreios": 0.5325,
+      "theseus": 0.605,
+      "achilles": 0.6075,
+      "perseus": 0.5225
+    },
+    "thaleia": {
+      "echo": 0.48750000000000004,
+      "nereon": 0.6375,
+      "melia": 0.68,
+      "doreios": 0.6125,
+      "theseus": 0.805,
+      "achilles": 0.685,
+      "perseus": 0.6025
+    },
+    "nereon": {
+      "echo": 0.5974999999999999,
+      "thaleia": 0.36250000000000004,
+      "melia": 0.595,
+      "doreios": 0.56,
+      "theseus": 0.57,
+      "achilles": 0.425,
+      "perseus": 0.2325
+    },
+    "melia": {
+      "echo": 0.5325,
+      "thaleia": 0.31999999999999995,
+      "nereon": 0.405,
+      "doreios": 0.585,
+      "theseus": 0.73,
+      "achilles": 0.595,
+      "perseus": 0.3625
+    },
+    "doreios": {
+      "echo": 0.4675,
+      "thaleia": 0.38749999999999996,
+      "nereon": 0.43999999999999995,
+      "melia": 0.41500000000000004,
+      "theseus": 0.3625,
+      "achilles": 0.5575,
+      "perseus": 0.3975
+    },
+    "theseus": {
+      "echo": 0.395,
+      "thaleia": 0.19499999999999995,
+      "nereon": 0.43000000000000005,
+      "melia": 0.27,
+      "doreios": 0.6375,
+      "achilles": 0.4275,
+      "perseus": 0.4275
+    },
+    "achilles": {
+      "echo": 0.39249999999999996,
+      "thaleia": 0.31499999999999995,
+      "nereon": 0.575,
+      "melia": 0.405,
+      "doreios": 0.4425,
+      "theseus": 0.5725,
+      "perseus": 0.0
+    },
+    "perseus": {
+      "echo": 0.47750000000000004,
+      "thaleia": 0.39749999999999996,
+      "nereon": 0.7675,
+      "melia": 0.6375,
+      "doreios": 0.6025,
+      "theseus": 0.5725,
+      "achilles": 1.0
+    }
+  },
+  "developmentMatrixVerification": {
+    "games": 5600,
+    "manifestSHA256": "7b1dab8804af01d0c01c2a742a374509e961c5d11935346ce87ec4888bb55ff4",
+    "prefix": "acropolis-count-exploratory-20261129-v1",
+    "allReplaysVerified": true,
+    "savedReplayMetadataMatches": true,
+    "pairedSeatsVerified": true,
+    "matchesControllerState": true
+  }
 }
