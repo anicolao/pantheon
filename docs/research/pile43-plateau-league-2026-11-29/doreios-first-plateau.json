@@ -1,42 +1,42 @@
 {
-  "batch": 31,
+  "batch": 7,
   "leader": "doreios",
   "results": [
     {
       "candidate": "candidate-1",
-      "selected": "ppo-2",
+      "selected": "incumbent",
       "accepted": false,
-      "delta": 0.011160714285714286,
+      "delta": 0.0,
       "simultaneous95": [
-        -0.012852560656458187,
-        0.03517398922788676
+        0.0,
+        0.0
       ],
-      "baselineShare": 0.41922433035714285,
-      "candidateShare": 0.43038504464285715
+      "baselineShare": 0.46107700892857145,
+      "candidateShare": 0.46107700892857145
     },
     {
       "candidate": "candidate-2",
-      "selected": "ppo-1",
+      "selected": "ppo-8",
       "accepted": false,
-      "delta": -0.012974330357142858,
+      "delta": 0.016741071428571428,
       "simultaneous95": [
-        -0.03622280356607866,
-        0.010274142851792947
+        -0.008011272082429244,
+        0.0414934149395721
       ],
-      "baselineShare": 0.4326171875,
-      "candidateShare": 0.41964285714285715
+      "baselineShare": 0.45047433035714285,
+      "candidateShare": 0.4672154017857143
     },
     {
       "candidate": "candidate-3",
-      "selected": "ppo-2",
+      "selected": "incumbent",
       "accepted": false,
-      "delta": 0.0023716517857142855,
+      "delta": 0.0,
       "simultaneous95": [
-        -0.020709205442107796,
-        0.025452509013536365
+        0.0,
+        0.0
       ],
-      "baselineShare": 0.4388950892857143,
-      "candidateShare": 0.44126674107142855
+      "baselineShare": 0.4439174107142857,
+      "candidateShare": 0.4439174107142857
     },
     {
       "candidate": "candidate-4",
@@ -47,32 +47,32 @@
         0.0,
         0.0
       ],
-      "baselineShare": 0.43094308035714285,
-      "candidateShare": 0.43094308035714285
+      "baselineShare": 0.4575892857142857,
+      "candidateShare": 0.4575892857142857
     },
     {
       "candidate": "candidate-5",
-      "selected": "ppo-4",
+      "selected": "ppo-8",
       "accepted": false,
-      "delta": 0.0013950892857142857,
+      "delta": 0.008370535714285714,
       "simultaneous95": [
-        -0.022665177637715406,
-        0.025455356209143975
+        -0.015076923023389173,
+        0.0318179944519606
       ],
-      "baselineShare": 0.4232700892857143,
-      "candidateShare": 0.42466517857142855
+      "baselineShare": 0.4613560267857143,
+      "candidateShare": 0.4697265625
     },
     {
       "candidate": "candidate-6",
-      "selected": "ppo-2",
+      "selected": "ppo-6",
       "accepted": false,
-      "delta": -0.017717633928571428,
+      "delta": -0.019810267857142856,
       "simultaneous95": [
-        -0.04258744731064927,
-        0.0071521794535064145
+        -0.0444470004824644,
+        0.00482646476817869
       ],
-      "baselineShare": 0.4310825892857143,
-      "candidateShare": 0.41336495535714285
+      "baselineShare": 0.45228794642857145,
+      "candidateShare": 0.43247767857142855
     },
     {
       "candidate": "candidate-7",
@@ -83,24 +83,21 @@
         0.0,
         0.0
       ],
-      "baselineShare": 0.44056919642857145,
-      "candidateShare": 0.44056919642857145
+      "baselineShare": 0.4633091517857143,
+      "candidateShare": 0.4633091517857143
     },
     {
       "candidate": "candidate-8",
-      "selected": "ppo-4",
+      "selected": "ppo-2",
       "accepted": false,
-      "delta": 0.014369419642857142,
+      "delta": 0.008649553571428572,
       "simultaneous95": [
-        -0.010344999860264185,
-        0.03908383914597847
+        -0.013096407735191076,
+        0.03039551487804822
       ],
-      "baselineShare": 0.4306640625,
-      "candidateShare": 0.44503348214285715
+      "baselineShare": 0.45103236607142855,
+      "candidateShare": 0.45968191964285715
     }
   ],
-  "verifiedDistinctConfirmationSamples": 14,
-  "gamesPerSample": 3584,
-  "actorSHA256": "cbfb74d75a6f6acd54af71ffcde0b96dbb2fd942967a79cafeafe833399e8fdf",
-  "decision": "No profile passed corrected confirmation; retain promoted Doreios. Continue with Theseus, weakest unchecked leader."
+  "decision": "Retain incumbent; no candidate passed the eight-profile corrected gate."
 }
