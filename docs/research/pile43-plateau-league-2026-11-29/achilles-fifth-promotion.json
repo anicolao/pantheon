@@ -1,0 +1,107 @@
+{
+  "batch": 50,
+  "leader": "achilles",
+  "selectedCandidate": 1,
+  "actorSHA256": "a8fbb2a2fe7043881080fd6e9452c0dbbc290ff54a9d74341815e76f9a70dc2a",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-2",
+      "accepted": true,
+      "delta": 0.017857142857142856,
+      "simultaneous95": [
+        0.0025139365133847267,
+        0.03320034920090099
+      ],
+      "baselineShare": 0.45131138392857145,
+      "candidateShare": 0.4691685267857143
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": 0.0008370535714285714,
+      "simultaneous95": [
+        -0.01476550524497072,
+        0.016439612387827863
+      ],
+      "baselineShare": 0.4546595982142857,
+      "candidateShare": 0.4554966517857143
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-2",
+      "accepted": false,
+      "delta": -0.004045758928571429,
+      "simultaneous95": [
+        -0.023579027715510032,
+        0.015487509858367176
+      ],
+      "baselineShare": 0.4642857142857143,
+      "candidateShare": 0.46023995535714285
+    },
+    {
+      "candidate": 4,
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": 0.009207589285714286,
+      "simultaneous95": [
+        -0.00949181852598077,
+        0.02790699709740934
+      ],
+      "baselineShare": 0.45591517857142855,
+      "candidateShare": 0.46512276785714285
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-2",
+      "accepted": false,
+      "delta": 0.014927455357142858,
+      "simultaneous95": [
+        -0.0016551041322104294,
+        0.03151001484649615
+      ],
+      "baselineShare": 0.4662388392857143,
+      "candidateShare": 0.48116629464285715
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": 0.0012555803571428572,
+      "simultaneous95": [
+        -0.014647254878360527,
+        0.01715841559264624
+      ],
+      "baselineShare": 0.46065848214285715,
+      "candidateShare": 0.4619140625
+    },
+    {
+      "candidate": 7,
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": 0.009765625,
+      "simultaneous95": [
+        -0.009295068277574287,
+        0.028826318277574287
+      ],
+      "baselineShare": 0.45200892857142855,
+      "candidateShare": 0.46177455357142855
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.0005580357142857143,
+      "simultaneous95": [
+        -0.018921251655131064,
+        0.017805180226559632
+      ],
+      "baselineShare": 0.46847098214285715,
+      "candidateShare": 0.46791294642857145
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 16,
+  "gamesPerSample": 3584,
+  "decision": "Promote candidate 1 ppo-2, the sole passing fresh paired improvement. Reset all plateau marks and continue Achilles."
+}
