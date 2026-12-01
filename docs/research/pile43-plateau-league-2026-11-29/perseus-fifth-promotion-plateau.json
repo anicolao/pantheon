@@ -1,0 +1,106 @@
+{
+  "batch": 35,
+  "leader": "perseus",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5237165178571429,
+      "candidateShare": 0.5237165178571429
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": 0.006975446428571429,
+      "simultaneous95": [
+        -0.017399438541380773,
+        0.03135033139852363
+      ],
+      "baselineShare": 0.5104631696428571,
+      "candidateShare": 0.5174386160714286
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": -0.024832589285714284,
+      "simultaneous95": [
+        -0.051825691698546825,
+        0.002160513127118256
+      ],
+      "baselineShare": 0.5051618303571429,
+      "candidateShare": 0.48032924107142855
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5184151785714286,
+      "candidateShare": 0.5184151785714286
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": 0.006138392857142857,
+      "simultaneous95": [
+        -0.01936420195524417,
+        0.031640987669529885
+      ],
+      "baselineShare": 0.5104631696428571,
+      "candidateShare": 0.5166015625
+    },
+    {
+      "candidate": 6,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5140904017857143,
+      "candidateShare": 0.5140904017857143
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5016741071428571,
+      "candidateShare": 0.5016741071428571
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.0244140625,
+      "simultaneous95": [
+        -0.001717330557301163,
+        0.05054545555730117
+      ],
+      "baselineShare": 0.5139508928571429,
+      "candidateShare": 0.5383649553571429
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 12,
+  "gamesPerSample": 3584,
+  "actorSHA256": "bad9d865888abb60cc5f225a370a3feb65150945c7cf4df3f749d8408d343710",
+  "decision": "No profile passed corrected confirmation. Keep the accepted Perseus actor and mark Perseus plateaued against the current field."
+}

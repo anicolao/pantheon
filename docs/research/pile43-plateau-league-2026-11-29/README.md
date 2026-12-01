@@ -276,3 +276,9 @@ This is the thirteenth accepted promotion. The controller continues Perseus in b
 
 The refreshed 5,600-game development matrix was verified against every result row and saved replay metadata, paired starting seats, seed identities, and the manifest hash. Perseus now has 53.82% mean share, with Thaleia its hardest opponent at 36.75%. All eight batch-35 migrations preserve the promoted checkpoint action probabilities exactly. This matrix reuses fixed development seeds and is not an independent confirmation sample.
 
+## Perseus plateau after fifth promotion
+
+No batch-35 profile passed corrected confirmation. Four selected the incumbent. The best trained selection, candidate 8 at `ppo-8`, improved paired share by 2.44 percentage points, with a simultaneous 95% interval of -0.17 to +5.05 points. All 12 distinct confirmation samples contained 3,584 replay-verified games with matching seeds and paired starting seats. The accepted Perseus actor hash was verified unchanged; `perseus-fifth-promotion-plateau.json` records every comparison.
+
+Perseus now meets the operational plateau criterion against the current field; seven other leaders still require non-improving batches. Batch 36 trains Theseus, the weakest unchecked leader, whose development share is 39.18%; Thaleia is its hardest opponent at 19.50%. CPU utilization stayed approximately 95–99% through training and confirmation, then briefly declined as confirmation workers finished. No other projects were modified. Failure to find a significant improvement is not proof of equivalence or a theoretical ceiling.
+
