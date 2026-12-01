@@ -368,3 +368,9 @@ Batch 48 found no confirmed improvement. Seven profiles selected the incumbent; 
 
 All 64 training checkpoints and screening sets were verified before confirmation. This establishes one of eight required plateau marks for the current field, not evidence of equivalence or a theoretical ceiling. Batch 49 trains Achilles, the weakest remaining leader at 38.61% in the development matrix; its hardest matchup is Perseus (0% on that fixed sample). CPU utilization was about 99.5% at the new batch start. No other projects were modified.
 
+## Achilles fourth promotion
+
+Batch 49 promoted candidate 3 at `ppo-8`, improving fresh paired win share by 6.00 percentage points (simultaneous 95% interval +3.92 to +8.07). Candidate 1 also passed, at +5.19 points (interval +3.10 to +7.28). The selected candidate improved from 39.45% to 45.45% on its fresh confirmation set. All 14 distinct confirmation samples contained 3,584 replay-verified games with unique seeds, paired starting seats, and matching candidate/incumbent identities. Corrected gates were recomputed (floating-point intervals matched within 1e-14) and the promoted actor hash matches the latest-field manifest. `achilles-fourth-promotion.json` records all comparisons.
+
+This is the twentieth accepted promotion. All 64 training checkpoints and screening sets were verified. All plateau marks reset; batch 50 continues Achilles from the promoted model. The refreshed development matrix still needs independent artifact verification before reporting its standings. Utilization remained approximately 98–100% through active training and most confirmation, briefly dropping as workers finished, then recovering to 98.38% at batch 50 start. No other projects were modified.
+
