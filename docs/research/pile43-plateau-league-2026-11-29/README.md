@@ -288,3 +288,9 @@ No batch-36 profile passed corrected confirmation. Three selected the incumbent.
 
 Perseus and Theseus now meet the operational plateau criterion against the current field; six other leaders still require non-improving batches. The controller proceeds to the weakest unchecked leader in batch 37. CPU utilization stayed approximately 95–99% through training and confirmation, with brief handoff fluctuations and a return above 99% as the next batch began. No other projects were modified.
 
+
+## Doreios second promotion
+
+Batch 37 promoted candidate 2 at `ppo-8`, improving fresh paired win share by 3.59 percentage points with a simultaneous 95% interval of +1.29 to +5.89 points. Candidate 3 also passed, at +3.04 points, but candidate 2 had the larger improvement. All 15 distinct confirmation samples contained 3,584 replay-verified games with unique seeds, paired starting seats, and matching candidate/incumbent seed identities. The promoted actor hash matches the latest-field manifest. `doreios-second-promotion.json` records all eight comparisons.
+
+This is the fourteenth accepted promotion. All plateau marks must be re-established against the updated field. The controller is refreshing the development matrix before continuing Doreios. All 64 training checkpoints passed archive integrity checks and all 64 screening sets passed replay verification. CPU utilization remained approximately 95–99% during the active batch, declining briefly as confirmation workers finished and matrix evaluation started. No other projects were modified.
