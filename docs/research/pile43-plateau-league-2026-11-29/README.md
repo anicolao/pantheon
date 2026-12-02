@@ -404,3 +404,9 @@ The controller advanced to batch 54, Nereon, at 48.93% development share; its to
 All eight candidates completed 2,097,152 decisions and eight screening checkpoints. None passed the Bonferroni-eight simultaneous 95% improvement gate; the batch-27 Nereon actor remains unchanged. Verified all 64 checkpoint archives/screens and all 13 distinct confirmation samples (3,584 games each), including replay verification, unique seeds, paired seats, and candidate/incumbent game identity. Corrected intervals were recomputed and matched the controller result. Full results: `nereon-after-achilles-fifth-promotion-plateau.json`.
 
 The unchanged field now has plateau checks for Achilles, Theseus, Doreios, and Nereon. Batch 55 proceeds to Melia. CPU utilization remained approximately 99% during confirmation. A failed improvement gate is not evidence of equivalence or a theoretical ceiling.
+
+### Batch 55: Melia second promotion
+
+Candidate 1 checkpoint 8 passed fresh confirmation with a +4.4224 percentage-point gain (simultaneous 95% interval +1.9825 to +6.8624 points), increasing its confirmation win share from 50.2093% to 54.6317%. Four candidates passed the Bonferroni-eight gate; candidate 1 had the largest paired improvement and was promoted. This is the 22nd accepted promotion overall.
+
+Verified all 64 checkpoint archives/screens and all 14 distinct confirmation samples of 3,584 games, including unique seeds, replay verification, paired seats, and candidate/incumbent identity. Recomputed corrected gates and verified the selected actor hash against the accepted manifest. Full results: `melia-second-promotion.json`. Development matrix refresh is pending. All prior plateau checks must be repeated against the changed field. CPU was approximately 98–99% during active confirmation and declined as workers finished.
