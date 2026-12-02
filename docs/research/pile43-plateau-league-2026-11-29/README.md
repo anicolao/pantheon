@@ -380,3 +380,9 @@ Batch 50 promoted candidate 1 at `ppo-2`, improving fresh paired win share by 1.
 
 This is the twenty-first accepted promotion. All 64 training checkpoints and screening sets were verified. All plateau marks reset; batch 51 continues Achilles from the promoted model. The refreshed 5,600-game development matrix was verified against all result rows and replay metadata, exact seed identities, paired seats, manifest hash, and controller state. Achilles averages 47.75%, up from 45.43%; against Perseus it rises from 48.5% to 57%, and against its hardest opponent Thaleia from 31.5% to 37.5%. These fixed development results are not independent estimates. All eight batch-51 migrations preserve policy outputs exactly. Utilization stayed approximately 95–99% during active training and confirmation, briefly dropping during handoff, then reaching 100% at batch 51 start. No other projects were modified.
 
+
+### Batch 51: Achilles plateau after fifth promotion
+
+All eight profiles completed 2,097,152 training decisions and eight checkpoint screens. None passed fresh confirmation with the eight-comparison adjusted gate. The largest positive confirmation delta was candidate 4 (ppo-1): +0.837 percentage points, simultaneous 95% interval −0.889 to +2.563 points. Two profiles selected the incumbent. Verified all 14 distinct confirmation samples (3,584 games each), unique seeds, replay flags, paired starting seats, and candidate/incumbent seed identities. All 64 checkpoint archives and screen samples were verified during training. The batch 50 actor remains unchanged. This is a failed improvement batch, not proof of equivalence or a theoretical ceiling.
+
+The controller advanced to batch 52, Theseus, with Achilles the only current plateau mark. Theseus has 39.18% development win share and 19.5% against its strongest opponent, Thaleia. Active CPU utilization at handoff was 99.46%. See `achilles-fifth-promotion-plateau.json`.
