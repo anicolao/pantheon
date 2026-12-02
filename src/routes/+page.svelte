@@ -49,6 +49,7 @@
         <SanctuaryLink href={`${base}/play/`} label="Play" primary />
         {#if room}<SanctuaryLink href={`${base}/play/?room=${encodeURIComponent(room)}`} label="Continue" />{/if}
         <SanctuaryLink href={`${base}/rules/`} label="Learn" />
+        <a class="expansion-entry" href={`${base}/expansion/`}>Play the expansion · eight leaders →</a>
       </nav>
       {#if unreachable}
         <div class="return-status" role="status"><p>We couldn’t reach your table.</p><button onclick={findTable}>Try again</button></div>
@@ -72,6 +73,8 @@
   h1 { position:absolute; margin:0; left:24%; top:5%; width:55%; height:25%; }
   h1 img { display:block; width:100%; height:100%; object-fit:contain; }
   .menu { position:absolute; top:round(nearest,32svh,1px); left:round(nearest,36vw,1px); width:round(nearest,31vw,2px); display:grid; gap:round(nearest,clamp(6px,1svh,24px),1px); }
+  .expansion-entry { justify-self:center; display:flex; align-items:center; justify-content:center; min-height:44px; padding:6px 12px; border:1px solid #d6b87988; border-radius:8px; background:#071522d9; color:#f7e9c9; font-size:clamp(13px,1.6svh,24px); text-align:center; text-decoration:none; }
+  .expansion-entry:hover { border-color:#f7e9c9; background:#173043ed; }
   .table-cards { position:absolute; left:9%; bottom:5%; width:82%; height:31%; }
   /* Keep angled cards on stable compositing layers through image/font loading. */
   .display-card,.display-back { position:absolute; bottom:0; will-change:transform; }
