@@ -1,0 +1,106 @@
+{
+  "batch": 58,
+  "leader": "doreios",
+  "actorSHA256": "b55b2e0641f6284ada605db9bf5406da852846ae093424adc205c8b6f61cecbb",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.41685267857142855,
+      "candidateShare": 0.41685267857142855
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-1",
+      "delta": -0.026785714285714284,
+      "simultaneous95": [
+        -0.04809056800395857,
+        -0.005480860567469995
+      ],
+      "accepted": false,
+      "baselineShare": 0.4400111607142857,
+      "candidateShare": 0.41322544642857145
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-2",
+      "delta": -0.007393973214285714,
+      "simultaneous95": [
+        -0.030702675485211266,
+        0.01591472905663984
+      ],
+      "accepted": false,
+      "baselineShare": 0.4058314732142857,
+      "candidateShare": 0.3984375
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.40708705357142855,
+      "candidateShare": 0.40708705357142855
+    },
+    {
+      "candidate": 5,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.4320591517857143,
+      "candidateShare": 0.4320591517857143
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-6",
+      "delta": 0.00390625,
+      "simultaneous95": [
+        -0.020762418724687624,
+        0.028574918724687624
+      ],
+      "accepted": false,
+      "baselineShare": 0.42843191964285715,
+      "candidateShare": 0.43233816964285715
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.4204799107142857,
+      "candidateShare": 0.4204799107142857
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-8",
+      "delta": 0.00390625,
+      "simultaneous95": [
+        -0.020171010391714178,
+        0.027983510391714178
+      ],
+      "accepted": false,
+      "baselineShare": 0.42117745535714285,
+      "candidateShare": 0.42508370535714285
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 12,
+  "gamesPerSample": 3584,
+  "decision": "No profile passed corrected confirmation; retain batch 37 Doreios."
+}
