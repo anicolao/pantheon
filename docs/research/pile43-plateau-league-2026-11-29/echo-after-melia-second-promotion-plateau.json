@@ -1,0 +1,106 @@
+{
+  "batch": 61,
+  "leader": "echo",
+  "actorSHA256": "fb9ff20c07ddacddce8016c3f0eadffd646e4e4cd850f7a7fa4e445518eaff23",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.5111607142857143,
+      "candidateShare": 0.5111607142857143
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-8",
+      "delta": 0.011858258928571428,
+      "simultaneous95": [
+        -0.015675960128678206,
+        0.03939247798582106
+      ],
+      "accepted": false,
+      "baselineShare": 0.5001395089285714,
+      "candidateShare": 0.5119977678571429
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-2",
+      "delta": -0.014927455357142858,
+      "simultaneous95": [
+        -0.040684811348521005,
+        0.010829900634235287
+      ],
+      "accepted": false,
+      "baselineShare": 0.5150669642857143,
+      "candidateShare": 0.5001395089285714
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.50390625,
+      "candidateShare": 0.50390625
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-4",
+      "delta": 0.0011160714285714285,
+      "simultaneous95": [
+        -0.023951901790114284,
+        0.02618404464725714
+      ],
+      "accepted": false,
+      "baselineShare": 0.5174386160714286,
+      "candidateShare": 0.5185546875
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-3",
+      "delta": -0.005161830357142857,
+      "simultaneous95": [
+        -0.03169774404382755,
+        0.02137408332954184
+      ],
+      "accepted": false,
+      "baselineShare": 0.5055803571428571,
+      "candidateShare": 0.5004185267857143
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.5053013392857143,
+      "candidateShare": 0.5053013392857143
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-1",
+      "delta": -0.004185267857142857,
+      "simultaneous95": [
+        -0.027544092819894988,
+        0.019173557105609276
+      ],
+      "accepted": false,
+      "baselineShare": 0.5118582589285714,
+      "candidateShare": 0.5076729910714286
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 13,
+  "gamesPerSample": 3584,
+  "decision": "No profile passed corrected confirmation; retain batch 15 Echo."
+}
