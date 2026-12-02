@@ -13,7 +13,7 @@
   import { onMount, tick, untrack } from 'svelte';
   import { fly } from 'svelte/transition';
   import { cubicOut } from 'svelte/easing';
-  import { motionDuration, MOTION_SPEED, pileIsMoving } from './motion';
+  import { motionDuration, MOTION_SPEED, pileIsMoving, animationRate } from './motion';
   import { sortHand } from './hand-order';
   import { tablePlayed } from './table-play';
   import { tablePurchases } from './table-purchases';
@@ -36,10 +36,11 @@
   import type { PublicActivity } from '$lib/game/public-table';
   import PublicMotion from './PublicMotion.svelte';
   import SupplyCoverflow from './SupplyCoverflow.svelte';
+  import GameSettings from './GameSettings.svelte';
   import { activePlayer, canPlayAction, canPlayTreasure, canDeployCard, canDeployTerritory, departureReminder, definition, standings, eligibleGains } from '$lib/game/actions';
 
-  let { game, uid, roomId, status, busy, error, dismissError, command, retry, again, onSettled, onReady, motionRate = 1 }: {
-    game: SetupState; uid: string; roomId: string; status: string; busy: boolean; error: string;
+  let { game, uid, roomId, status, busy, error, dismissError, command, retry, again, onSettled, onReady, motionRate = $bindable(1), marketLayout = $bindable('coverflow') }: {
+    marketLayout?: 'coverflow' | 'grid'; game: SetupState; uid: string; roomId: string; status: string; busy: boolean; error: string;
     command: (command: GameCommand, expectedRevision?: number) => Promise<void>; retry: () => void; again: () => void;
     dismissError?:()=>void; onSettled?: (revision:number)=>void; onReady?: (revision:number)=>void; motionRate?: number;
   } = $props();
@@ -313,10 +314,10 @@
 
 <svelte:window onkeydown={event => { if(event.key === 'Escape' && !modal && !supplyWarning && !showResults) drawer = ''; }} />
 
-<main style:--motion-speed={MOTION_SPEED} class="session" class:drafting={game.phase === 'draft'} data-status={status} aria-busy={busy || (status === 'synced' && automaticTreasures)}>
+<main use:animationRate={motionRate} style:--motion-speed={MOTION_SPEED} class="session" class:drafting={game.phase === 'draft'} data-status={status} aria-busy={busy || (status === 'synced' && automaticTreasures)}>
   <picture class="environment" aria-hidden="true"><source media="(max-aspect-ratio:3/4)" srcset={`${base}/assets/ui/table-mobile.webp`} /><img src={`${base}/assets/ui/table-desktop.webp`} alt="" draggable="false" /></picture>
   <div class="composition" class:covered={showResults} class:choosing={!!inlineChoice} inert={status !== 'synced' || modal === 'chronicle' || modal === 'zone'} data-e2e-layout={(modal && modal!=='worship') || supplyWarning || (ownChoice && !inlineChoice && !worshipChoice) || showResults || status !== 'synced' ? undefined : true}>
-    {#if game.phase === 'draft'}<header><a href={`${base}/`} aria-label="Back to sanctuary">‹ Sanctuary</a>{#if /^[A-Z]{4,5}$/.test(roomId)}<span><span class="code-label">Game code </span><strong>{roomId}</strong><BuildInfo /></span>{:else}<span>{game.playerCount} players<BuildInfo /></span>{/if}</header>{/if}
+    {#if game.phase === 'draft'}<header><div class="sanctuary-controls"><a href={`${base}/`} aria-label="Back to sanctuary">‹ Sanctuary</a><GameSettings bind:marketLayout bind:motionRate /></div>{#if /^[A-Z]{4,5}$/.test(roomId)}<span><span class="code-label">Game code </span><strong>{roomId}</strong><BuildInfo /></span>{:else}<span>{game.playerCount} players<BuildInfo /></span>{/if}</header>{/if}
     {#if game.phase === 'draft'}
       <div class="draft-title"><h1>Choose your<br />Bloodline</h1><p aria-live="polite">{isChoice ? 'Your choice' : `${nameOf(chooser)} chooses`}</p></div>
       {#key selected}<img class="hero" class:illustrated={!leaderIds.includes(selected as typeof leaderIds[number])} src={leaderIds.includes(selected as typeof leaderIds[number]) ? `${base}/assets/ui/hero-${selected}.webp` : `${base}/assets/cards/${links.leader.art}.webp`} alt="" draggable="false" in:arrive />{/key}
@@ -344,7 +345,7 @@
       <div class="drawer-toggles"><button data-public-zone="players-handle" aria-label="Players and Chronicle" aria-controls="player-drawer" aria-expanded={drawer === 'players'} onclick={()=>toggleDrawer('players')}>{drawer === 'players' ? '×' : '☰'}<span>Players</span></button><button aria-label="Worship" aria-controls="worship-drawer" aria-expanded={drawer === 'worship'} onclick={()=>toggleDrawer('worship')}>{drawer === 'worship' ? '×' : '☷'}<span>Worship</span></button></div>
       {#if portraitLayout && drawer}<button class="drawer-scrim" class:players-open={drawer==='players'} aria-label="Close sidebar" onclick={()=>drawer=''}></button>{/if}
       <aside id="player-drawer" class="player-sidebar" class:drawer-open={drawer === 'players'} inert={portraitLayout && drawer !== 'players'} aria-label="Players and Chronicle">
-      <header class="table-navigation"><a href={`${base}/`} aria-label="Back to sanctuary">‹ Sanctuary</a>{#if /^[A-Z]{4,5}$/.test(roomId)}<span><span class="code-label">Game code </span><strong>{roomId}</strong><BuildInfo /></span>{:else}<span>{game.playerCount} players<BuildInfo /></span>{/if}</header>
+      <header class="table-navigation"><div class="sanctuary-controls"><a href={`${base}/`} aria-label="Back to sanctuary">‹ Sanctuary</a><GameSettings bind:marketLayout bind:motionRate /></div>{#if /^[A-Z]{4,5}$/.test(roomId)}<span><span class="code-label">Game code </span><strong>{roomId}</strong><BuildInfo /></span>{:else}<span>{game.playerCount} players<BuildInfo /></span>{/if}</header>
 
       <section class="opponents" aria-label="Other players">
         {#each opponents as id}
@@ -379,7 +380,7 @@
       {#if worshipVisible}<WorshipOverlay bind:this={worshipOverlay} covered={isExpansionChoice(choice)} effectsSettled={settledRevision>=game.activity.length} {game} {uid} selected={worshipChoice?.source ?? worshipEvent} {ready} {error} {dismissError} {command} close={()=>void finishWorshipReturn()} sourceRect={worshipSource} prepareReturn={prepareWorshipReturn} choice={isExpansionChoice(choice)?choice:worshipChoice} targets={worshipTargets} resolve={resolveWorship}/>{/if}
       {#if inlineChoice}{#key inlineChoice.id}<InlineChoice shareSelection bind:this={interaction} {game} {uid} choice={inlineChoice} {ready} {error} {reduced} {command} bind:targets={interactionTargets} bind:busy={interactionBusy} handled={id=>localChoices=[...localChoices.slice(-15),id]}/>{/key}{/if}
       <div class="table-card-measure" bind:clientWidth={tableCardWidth} aria-hidden="true"></div>
-      <div class="table-supply" inert={!!drawer || (worshipVisible && !worshipChoice) || (!!inlineChoice && inlineChoice.kind!=='gain')}><SupplyCoverflow bind:this={supply} sharedBrowsing followAffordable={settledRevision >= game.activity.length} {motionRate} sharedCardWidth={tableCardWidth} {game} {uid} ready={ready && !interactionBusy} {command} selection={marketChoice ? {options:worshipOptions,selected:turnUid===uid?worshipTargets:[],choose:selectWorshipTarget,kind:marketChoice.kind,choiceId:marketChoice.id,browsedCardId:marketChoice.browsedCardId,readOnly:turnUid!==uid} : undefined} visible={(!modal || worshipVisible) && !supplyWarning && (!ownChoice || !!worshipChoice || !!inlineChoice) && !showResults && !drawer} inspect={id=>inspect(id)} onDialog={open=>supplyWarning=open}/></div>
+      <div class="table-supply" inert={!!drawer || (worshipVisible && !worshipChoice) || (!!inlineChoice && inlineChoice.kind!=='gain')}><SupplyCoverflow bind:marketLayout bind:this={supply} sharedBrowsing followAffordable={settledRevision >= game.activity.length} {motionRate} sharedCardWidth={tableCardWidth} {game} {uid} ready={ready && !interactionBusy} {command} selection={marketChoice ? {options:worshipOptions,selected:turnUid===uid?worshipTargets:[],choose:selectWorshipTarget,kind:marketChoice.kind,choiceId:marketChoice.id,browsedCardId:marketChoice.browsedCardId,readOnly:turnUid!==uid} : undefined} visible={(!modal || worshipVisible) && !supplyWarning && (!ownChoice || !!worshipChoice || !!inlineChoice) && !showResults && !drawer} inspect={id=>inspect(id)} onDialog={open=>supplyWarning=open}/></div>
       <aside class="action-sidebar" class:many-gods={game.sharedEvents.length > 2} aria-label="Worship, turn status, and controls" style:--god-count={game.sharedEvents.length}>
       <div id="worship-drawer" class="worship-drawer" class:drawer-open={drawer === 'worship'} inert={portraitLayout && drawer !== 'worship'}>
       <h2 class="drawer-title">Worship</h2>
@@ -469,6 +470,7 @@
   .trash-control{position:absolute;left:46%;top:1%;width:8%;height:44px;background:#071321c9;border:1px solid #aa8e52;border-radius:12px;--icon-size:20px;z-index:6;}.opponent-discard{border:0;padding:0 4px;background:#07132199;min-height:44px;font:inherit;color:inherit;border-radius:6px;}.played-cards{display:flex;gap:12px;height:100%;justify-content:center;}.played-cards button{height:100%;aspect-ratio:5/7;padding:0;border:0;background:none;}.play-area:has(.played-cards){left:31%;width:38%;}.play-area:has(.played-cards) .played-cards{margin-left:25%;}.outcome{position:absolute;left:4%;top:7%;width:13%;height:23%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0;border:0;background:none;--icon-size:clamp(18px,2svh,42px);}.outcome-card{width:70%;}.hand-pages{position:absolute;left:1%;bottom:22%;width:18%;display:flex;justify-content:center;gap:8px;align-items:center;font-size:clamp(12px,1.6svh,32px);}.hand-pages button{min-width:44px;min-height:44px;border:1px solid #b99653;background:#071321;border-radius:8px;color:#f2d694;font-size:24px;}.discard-pile{border:0;padding:0;background:none;color:inherit;}.play-command{max-width:440px;margin:16px auto 0;--control-height:52px;--control-font:24px;}.play-command p{margin:8px 0 0;color:#edca8d;font-size:15px;}.inspection:has(.play-command) .inspected{width:min(260px,35svh);}
   .composition.covered{visibility:hidden;}
   .session{height:100svh;min-height:600px;position:relative;isolation:isolate;overflow:clip;background:#071321;}.environment{position:absolute;inset:0;z-index:-2;}.environment img{height:100%;width:100%;object-fit:cover;}.composition{height:100%;position:relative;--control-height:clamp(50px,6.5svh,128px);--control-font:clamp(22px,3svh,58px);}
+  .sanctuary-controls{display:flex;align-items:center;gap:5px;}
   header{position:absolute;top:1.2%;left:2%;right:2%;display:flex;justify-content:space-between;align-items:center;z-index:6;font-size:clamp(12px,1.6svh,30px);}header a,header>span{padding:8px 14px;background:#071522d9;border:1px solid #ae91516b;border-radius:24px;color:#ecd5a1;text-decoration:none;}header a{min-height:44px;display:flex;align-items:center;}header strong{letter-spacing:.12em;}
   button{color:inherit;}button.draft-card,.leaders button,.altars button,.own-leader{position:relative;border:0;background:none;padding:0;}button:focus-visible{outline:3px solid #ffdf8e;outline-offset:3px;border-radius:8px;}.draft-card:hover,.altars button:hover{filter:brightness(1.13);}
   .draft-title{position:absolute;left:5%;top:10%;width:28%;text-align:center;z-index:2;text-shadow:0 2px 5px #000;}h1{font:500 clamp(36px,5.4svh,110px)/.95 'Cormorant Garamond',serif;text-transform:uppercase;color:#f4db9f;margin:0;}.draft-title p{font:500 clamp(22px,3svh,58px)/1.2 'Cormorant Garamond',serif;margin:20px 0;}
@@ -478,6 +480,7 @@
   .draft-order{position:absolute;right:3%;top:9%;width:14%;text-align:center;}.draft-order h2{font:500 clamp(14px,1.8svh,34px)/1 'Cormorant Garamond',serif;color:#edd196;text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px;}.draft-order>div{display:flex;flex-direction:column;align-items:center;}.order-portrait{width:min(8vw,12svh);}.draft-order p{font-size:clamp(11px,1.3svh,26px);line-height:1.2;margin:0 0 10px;}.order-index{display:none;}.current p{color:#ffe099;}
   .draft-order.many{display:grid;grid-template-columns:1fr 1fr;gap:10px;}.draft-order.many h2{grid-column:1/-1;}.many .order-portrait{width:8svh;}.many p{font-size:clamp(10px,1.2svh,24px);}
   .opponents{position:absolute;top:5%;left:22%;width:56%;height:13%;display:flex;justify-content:center;gap:6%;}.opponent{position:relative;display:grid;grid-template-columns:1fr 1.6fr;align-items:center;width:40%;max-width:34svh;}.opponent-portrait{width:100%;max-width:10svh;}.hidden-hand{position:relative;display:flex;justify-content:center;min-width:0;height:9svh;}.hidden-hand img{width:25%;height:100%;object-fit:contain;margin-left:-7%;}
+  .table-supply:has(:global(.grid-slot:hover)),.table-supply:has(:global(.grid-slot:focus-within)){z-index:20;}
   .table-supply{position:absolute;left:0;top:20%;width:100%;height:34%;}
   
   .altars{position:absolute;left:1%;top:41%;width:98%;display:grid;grid-template-columns:18% 18%;justify-content:space-between;gap:2svh;pointer-events:none;}.altars button{pointer-events:auto;}.altars.four{top:35%;grid-template-columns:min(14vw,20svh) min(14vw,20svh);gap:1svh;}

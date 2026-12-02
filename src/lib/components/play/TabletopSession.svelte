@@ -4,7 +4,8 @@
   import EffectIcon from "../expansion/EffectIcon.svelte";
   import {isExpansionChoice} from "$lib/game/actions";
   import {botDifficulties,botLabels,type BotKind} from '$lib/game/bot-kind';
-  import { pileIsMoving } from './motion';
+  import { pileIsMoving, animationRate } from './motion';
+  import GameSettings from './GameSettings.svelte';
   import { onMount, tick, untrack } from 'svelte';
   import { base } from '$app/paths';
   import PublicMotion from '$lib/components/play/PublicMotion.svelte';
@@ -28,7 +29,7 @@
   import type { BotProposal } from '$lib/bots/table';
   import { freshTable, occupy, begin, rematch, append, advanceEmptyActions, restoreTable, actor, edges, seatUid, seatName, type Edge, type Seat, type Tabletop } from '$lib/tabletop/table';
 
-  let {initialTable,expansion=false,persist=true,motionRate=1,onState,onReady}:{initialTable?:Tabletop;expansion?:boolean;persist?:boolean;motionRate?:number;onState?:(table:Tabletop)=>void;onReady?:(revision:number,available:boolean)=>void}=$props();
+  let {marketLayout=$bindable('coverflow'),initialTable,expansion=false,persist=true,motionRate=$bindable(1),onState,onReady}:{marketLayout?:'coverflow'|'grid';initialTable?:Tabletop;expansion?:boolean;persist?:boolean;motionRate?:number;onState?:(table:Tabletop)=>void;onReady?:(revision:number,available:boolean)=>void}=$props();
   export async function play(command:GameCommand){if(ready)await commit(command);}
   $effect(()=>{onState?.(table);});
   $effect(()=>{onReady?.(game?.activity.length??0,ready);});
@@ -228,7 +229,7 @@
 </script>
 
 <svelte:head><title>Pantheon · Tabletop</title><meta name="description" content="Four edges, one shared table. Join a leader, draft, and play Pantheon together on a tabletop display."/></svelte:head>
-<main style:--card-width={`${cardWidth}px`} class="tabletop" data-e2e-layout data-status="synced" data-tabletop-phase={game?.phase ?? 'gathering'} style:--table-art={`url('${base}/assets/ui/table-desktop.webp')`}>
+<main use:animationRate={motionRate} style:--card-width={`${cardWidth}px`} class="tabletop" data-e2e-layout data-status="synced" data-tabletop-phase={game?.phase ?? 'gathering'} style:--table-art={`url('${base}/assets/ui/table-desktop.webp')`}>
   <div class="play-surface" bind:clientWidth={surfaceWidth} bind:clientHeight={surfaceHeight} style:inset={`${readers.east ? 28 : reading ? 6 : 0}vmin ${readers.south ? 28 : reading ? 6 : 0}vmin ${readers.west ? 28 : reading ? 6 : 0}vmin ${readers.north ? 28 : reading ? 6 : 0}vmin`}>
   <div class="table-inlay" aria-hidden="true"></div>
   {#each table.seats as seat, index (seat.edge)}
@@ -300,7 +301,7 @@
         <p>Draft: {game.draftOrder.map(playerName).join(' → ')}</p>
       </div>
     {:else}
-      <div class="market"><SupplyCoverflow bind:this={market} {motionRate} {game} {uid} sharedCardWidth={cardWidth} ready={ready && human && (!selectedTemple || !!choice) && (!choice || choice.kind==='gain')} visible={true} {inspect} onDialog={()=>{}} command={send} selection={marketSelection} {rotation} followAffordable={!animating&&!templeBusy} warnOnActions={false}/></div>
+      <div class="market"><SupplyCoverflow bind:marketLayout bind:this={market} {motionRate} {game} {uid} sharedCardWidth={cardWidth} ready={ready && human && (!selectedTemple || !!choice) && (!choice || choice.kind==='gain')} visible={true} {inspect} onDialog={()=>{}} command={send} selection={marketSelection} {rotation} followAffordable={!animating&&!templeBusy} warnOnActions={false}/></div>
       <div class="temples" class:side={templeDock!=='inline'} aria-label="Worship actions">{#each [...game.sharedEvents].sort((a,b)=>(definition(a).cost??0)-(definition(b).cost??0)||definition(a).name.localeCompare(definition(b).name)) as event}<button disabled={!ready || !human || !!selectedTemple || !!worshipReason(game,uid,event)} data-temple-id={event} class:zoomed={selectedTemple===event} data-public-zone="altar" data-public-card={event} data-motion-angle={rotation} aria-label={`Worship ${definition(event).god}`} onclick={()=>openTemple(event)}><WorshipFace {game} {uid} cardId={event} dimUnavailable/></button>{/each}</div>
       <div class="play-area" class:choosing={!!inlineChoice} inert={!!selectedTemple||!!inlineChoice} data-public-zone="play" data-public-uid={uid} data-motion-angle={rotation} aria-label="Played cards"><span class="reveal-anchor" data-public-zone="reveal" data-public-uid={uid} data-motion-angle={rotation} aria-hidden="true"></span>
         {#if !game.decks[uid].play.length && !tablePurchases(game,uid).length}<span class="empty-play">Your play area</span>{/if}
@@ -319,7 +320,7 @@
     {#if choice && isExpansionChoice(choice) && game}<div class="choice-stage"><EffectChoice {game} {choice} {rotation} ready={ready&&human} readOnly={!human} command={send}/></div>{/if}
     {#if inlineChoice && game}{#key inlineChoice.id}<div class="choice-stage"><InlineChoice bind:this={interaction} {game} {uid} choice={inlineChoice} ready={ready&&human} {error} {reduced} {rotation} autoConfirm={false} homeSelector={`[data-public-zone="${inlineChoice.kind==='trash'?'trash':'discard'}"][data-public-uid="${uid}"] [data-resource="${inlineChoice.kind}"]`} command={send} bind:targets bind:busy={interactionBusy} handled={id=>localChoices=[...localChoices.slice(-15),id]}/></div>{/key}{/if}
     {#if selectedTemple && game}<TabletopWorship covered={!!inlineChoice||isExpansionChoice(choice)} bind:this={templeOverlay} {game} {uid} cardId={selectedTemple} {rotation} source={templeSource} selectedCount={targets.length} resolve={()=>resolve()} ready={ready&&human} busy={templeBusy||working||animating} submit={()=>send({type:'god/worshipped',cardId:selectedTemple})} close={()=>selectedTemple=''} onOpened={()=>{templeOpened?.();templeOpened=undefined;}}/>{/if}
-    {#if inspected}<div class="inspection"><CardFace card={definition(inspected)} players={game?.playerCount??4}/><button class="primary" onclick={()=>inspected=''}>Return to table</button></div>{/if}
+    {#if inspected}<div class="inspection"><CardFace card={definition(inspected)} players={game?.playerCount??4} points={scores.find(score=>game?.leaders[score.uid]===inspected)?.score}/><button class="primary" onclick={()=>inspected=''}>Return to table</button></div>{/if}
     {#if error}<div class="error" role="alert">{error}{#if activeSeat?.mode==='bot'}<button onclick={()=>{worker?.terminate();worker=undefined;error='';working=false;}}>Continue bot turn</button>{/if}<button onclick={()=>requestNewTable(activeSeat?.edge??'south')}>New game</button></div>{/if}
   </section>
   </div>
@@ -329,7 +330,7 @@
         <button aria-pressed={readers[edge]==='chronicle'} onclick={()=>toggleReader(edge,'chronicle')} aria-label={`Chronicle for ${playerName(seatUid(edge))}`}>Chronicle</button>
         <button aria-pressed={readers[edge]==='trash'} onclick={()=>toggleReader(edge,'trash')} aria-label={`Trash for ${playerName(seatUid(edge))}`} data-public-zone="trash" data-public-uid={seatUid(edge)} data-motion-angle={index*90}><ResourceIcon resource="trash" value={game.trash.length} label={`${game.trash.length} cards in the trash`}/></button>
       {/if}
-      <button class="exit" aria-label={`Exit from ${playerName(seatUid(edge))} edge`} onclick={()=>requestExit(edge)}>×</button>
+      <GameSettings bind:marketLayout bind:motionRate /><button class="exit" aria-label={`Exit from ${playerName(seatUid(edge))} edge`} onclick={()=>requestExit(edge)}>×</button>
     </div>
     {#if game && readers[edge]}
       <aside class="reader-dock" data-reader-edge={edge} data-reader-kind={readers[edge]} style:--reader-angle={`${index*90}deg`} style:--reader-top={`${readers.east ? 28 : 0}vmin`} style:--reader-right={`${readers.south ? 28 : 0}vmin`} style:--reader-bottom={`${readers.west ? 28 : 0}vmin`} style:--reader-left={`${readers.north ? 28 : 0}vmin`} aria-label={`${readers[edge]==='chronicle'?'Chronicle':'Trash'} for ${playerName(seatUid(edge))}`}>
@@ -379,6 +380,7 @@
   .play-area{isolation:isolate;}
   .choice-stage{position:absolute;left:0;bottom:4cqmin;width:100%;height:calc(var(--card-width)*1.4);z-index:10;--center-left:0px;--center-width:100%;--play-top:0px;--table-card-width:var(--card-width);--table-card-height:calc(var(--card-width)*1.4);--motion-speed:1.5;}
   .turn-status{width:100%;text-align:center;}.turn-status strong{display:block;font-size:1.35cqmin;line-height:1.3;font-weight:600;text-transform:capitalize;white-space:nowrap;}.counters{display:grid;grid-template-columns:repeat(2,1fr);justify-items:center;gap:0;--icon-size:3.25cqmin;--icon-number-scale:.8;}
+  .market:has(:global(.grid-slot:hover)),.market:has(:global(.grid-slot:focus-within)){position:relative;z-index:20;}
   .market{height:23cqmin;flex-shrink:0;width:100%;}.temples{height:8.5cqmin;display:flex;align-items:center;justify-content:center;gap:1cqmin;}.temples button{width:10cqmin;padding:0;background:none;border:0;}.play-area{height:17cqmin;display:flex;justify-content:center;align-items:center;gap:3cqmin;position:relative;}.played,.purchased{position:relative;flex:var(--count) 1 0;min-width:var(--card-width);max-width:calc(var(--card-width) * (1 + (var(--count) - 1)*1.04));height:calc(var(--card-width)*1.4);--step:calc((100% - var(--card-width))/max(1,var(--count) - 1));}.played:empty,.purchased:empty{display:none;}.table-card,.played button,.purchased button{position:absolute;left:calc(var(--index)*var(--step));top:0;}.table-card{width:var(--card-width);z-index:calc(var(--index)*2);pointer-events:none;}.played button,.purchased button{width:var(--step);height:100%;z-index:calc(var(--index)*2 + 1);padding:0;border:0;background:none;}.played button:last-child,.purchased button:last-child{width:var(--card-width);}.reveal-anchor{position:absolute;width:var(--card-width);height:calc(var(--card-width)*1.4);pointer-events:none;}.empty-play{font:2.3cqmin 'Cormorant Garamond',serif;color:#dfc18a66;}.table-message{position:absolute;bottom:0;left:0;right:0;z-index:4;background:#091b25ee;border-radius:1cqmin;height:5.5cqmin;text-align:center;font-size:1.1cqmin;line-height:1.3;}.table-message button{min-height:2.8cqmin;font-size:1.1cqmin;padding:.4cqmin .8cqmin;}.table-message p{margin:.2cqmin 1cqmin;}.choice-instruction{color:#ffe69e;}
   .shared-table:has(.welcome){width:58cqmin;height:58cqmin;margin:-29cqmin 0 0 -29cqmin;transform:none;}
   .draft{padding:7cqmin 4cqmin;text-align:center;font-size:1.3cqmin;}.draft-leaders{display:grid;grid-template-columns:1fr 1fr;gap:1.5cqmin;margin:2cqmin 0;}.draft-leaders button{border:0;padding:0;background:none;}.draft-leaders button:disabled{opacity:.4;}
