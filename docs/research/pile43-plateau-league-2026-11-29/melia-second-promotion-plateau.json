@@ -1,0 +1,106 @@
+{
+  "batch": 56,
+  "leader": "melia",
+  "actorSHA256": "6ed2291c5f6c47a31572dd021ddb56cb1594c8fb121d4ee4b2d38b501b32eef5",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-8",
+      "delta": 0.019391741071428572,
+      "simultaneous95": [
+        -0.0022749461009493807,
+        0.041058428243806525
+      ],
+      "accepted": false,
+      "baselineShare": 0.5350167410714286,
+      "candidateShare": 0.5544084821428571
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-3",
+      "delta": 0.010881696428571428,
+      "simultaneous95": [
+        -0.011778240925631414,
+        0.03354163378277427
+      ],
+      "accepted": false,
+      "baselineShare": 0.5447823660714286,
+      "candidateShare": 0.5556640625
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-8",
+      "delta": 0.0016741071428571428,
+      "simultaneous95": [
+        -0.021454268237011215,
+        0.024802482522725502
+      ],
+      "accepted": false,
+      "baselineShare": 0.5549665178571429,
+      "candidateShare": 0.556640625
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.5484095982142857,
+      "candidateShare": 0.5484095982142857
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-3",
+      "delta": 0.008370535714285714,
+      "simultaneous95": [
+        -0.012702620419424606,
+        0.029443691847996036
+      ],
+      "accepted": false,
+      "baselineShare": 0.5428292410714286,
+      "candidateShare": 0.5511997767857143
+    },
+    {
+      "candidate": 6,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.54296875,
+      "candidateShare": 0.54296875
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.5472935267857143,
+      "candidateShare": 0.5472935267857143
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-7",
+      "delta": 0.020228794642857144,
+      "simultaneous95": [
+        -0.0024332706750856345,
+        0.04289085996079992
+      ],
+      "accepted": false,
+      "baselineShare": 0.5295758928571429,
+      "candidateShare": 0.5498046875
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 13,
+  "gamesPerSample": 3584,
+  "decision": "No candidate passed corrected confirmation; retain batch 55 Melia."
+}
