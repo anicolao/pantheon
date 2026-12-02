@@ -13,3 +13,7 @@ All eight workers saved checkpoint 5. Candidate 7 was stopped partway through th
 Pending study decision: disqualify checkpoints that produce stalemates, or adopt an explicit game-level stalemate rule. Either needs a documented protocol amendment before this interrupted batch can be interpreted. There is no evidence yet that this batch satisfies the statistical plateau criterion.
 
 Original trajectory SHA-256: `8892ea550774d2d016a5501a2521aca80587adb366db9a7af0d8d1cfa4cd2622`.
+
+## Checkpoint integrity audit
+
+All 48 checkpoint archives passed ZIP integrity verification; their SHA-256 hashes and stored decision counts are recorded in `perseus-batch62-recovery-inventory.json`. All 46 completed screening files contain 896 distinct seed rows with successful replay verification (41,216 game records). Six profiles completed checkpoint-5 screening. Candidate 4 failed that screen; candidate 7 did not reach it. All eight have complete checkpoint-4 archives and screens. No checkpoint-6 archives exist. This verifies recoverability of saved models and completed evaluations, not exact continuation of unsaved environment or random-generator state.
