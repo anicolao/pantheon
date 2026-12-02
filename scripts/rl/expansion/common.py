@@ -11,14 +11,15 @@ from train import evaluate,Progress as BaseProgress
 from train_v2 import collect,fit
 ROOT=Path(__file__).resolve().parents[3]
 class Progress(BaseProgress):
-    def __init__(self):super().__init__();self.truncations=0
+    def __init__(self):super().__init__();self.truncations=0;self.stalemates=0
     def _on_step(self):
         for done,reward,info in zip(self.locals['dones'],self.locals['rewards'],self.locals['infos']):
             if done:
+                self.stalemates+=int(bool(info.get('stalemate')))
                 if info.get('TimeLimit.truncated'):self.truncations+=1
                 else:self.games+=1;self.rewards.append(float(info.get('outcome',reward)))
         if self.num_timesteps%16384==0:
-            print(json.dumps(dict(stage='training',steps=self.num_timesteps,games=self.games,truncatedTrajectories=self.truncations,recentMeanReward=float(np.mean(self.rewards[-100:])) if self.rewards else None,elapsedSeconds=time.monotonic()-self.started)),flush=True)
+            print(json.dumps(dict(stage='training',steps=self.num_timesteps,games=self.games,truncatedTrajectories=self.truncations,stalemates=self.stalemates,recentMeanReward=float(np.mean(self.rewards[-100:])) if self.rewards else None,elapsedSeconds=time.monotonic()-self.started)),flush=True)
         return True
 class Game(gym.Env):
     def __init__(self,rank,workers,prefix,leader,opponent,deploy_queue=False):
@@ -67,7 +68,7 @@ def summary(rows):
     values=np.array([np.mean([r['share'] for r in group]) for group in blocks.values()]);mean=float(values.mean())
     # Bounded Wilson approximation at the independent seed-block level, including all-zero/all-one results.
     z=1.96;n=len(values);den=1+z*z/n;center=(mean+z*z/(2*n))/den;half=z*math.sqrt(mean*(1-mean)/n+z*z/(4*n*n))/den
-    return dict(games=len(rows),share=mean,blockWilson95CI=[max(0,center-half),min(1,center+half)],meanTurns=float(np.mean([r['turns'] for r in rows])))
+    return dict(games=len(rows),stalemates=sum(bool(r.get('stalemate')) for r in rows),share=mean,blockWilson95CI=[max(0,center-half),min(1,center+half)],meanTurns=float(np.mean([r['turns'] for r in rows])))
 def export(model,leader,path,schema,checkpoint):
     state=model.policy.state_dict();layers=[]
     for key in ['mlp_extractor.policy_net.0','mlp_extractor.policy_net.2','action_net']:

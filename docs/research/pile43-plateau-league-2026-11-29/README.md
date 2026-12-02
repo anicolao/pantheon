@@ -446,3 +446,7 @@ The controller advanced to batch 61, Echo. Plateau checks now cover Melia, These
 All eight profiles completed 2,097,152 decisions. All 64 checkpoint archives/screens were verified during training. Verified all 13 distinct fresh confirmation samples of 3,584 games each, including unique seeds, replay flags, paired seats, and candidate/incumbent game identity. Recomputed all eight corrected gates; none passed. Candidate 2 (ppo-8) had the best confirmation gain, +1.186 percentage points, simultaneous 95% interval -1.568 to +3.939 points. The accepted batch 15 Echo actor remains unchanged. This failed improvement batch does not establish equivalence or a theoretical ceiling. See `echo-after-melia-second-promotion-plateau.json`.
 
 The controller advanced to batch 62, Perseus. Plateau checks now cover Melia, Theseus, Doreios, Achilles, Nereon, and Echo against the current field. Perseus’s development share is 54.14%; its strongest opponent is Thaleia (39.75% share). CPU fell briefly to 21.83% as workers exited, then returned to 100% as the new batch began.
+
+## Stalemate-loss continuation (December 2)
+
+Current work continues under the user-approved [stalemate-loss policy](stalemate-loss-policy.md). The active run directory is `balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/`. Earlier batch-62 records remain preserved and are not a completed result.

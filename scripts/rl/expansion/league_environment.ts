@@ -22,7 +22,7 @@ export class LeagueEnvironment extends ExpansionEnvironment {
    this.actors[id]=createActor(actor,queue?deployQueueSignature:schemaSignature);
   }
  }
- opponents(){while(this.game.turn.phase!=='finished'&&activePlayer(this.game)!==this.uid){
+ opponents(){while(!this.stalemate&&this.game.turn.phase!=='finished'&&activePlayer(this.game)!==this.uid){
   const uid=activePlayer(this.game),leader=this.game.leaders[uid],options=commands(this.game),base=observation(this.game);
   const obs=this.queueActors.has(leader)?[...base,...deployQueueFeatures(this.game.turn.deploy??[])]:base;
   const index=this.actors[leader].action(obs,options.map(Boolean));

@@ -6,9 +6,10 @@ import {activePlayer,applyPlayCommand,standings,definition,type ActionCommand} f
 import {createActor,type Actor} from '../../../src/lib/bots/rl-runtime';
 import {commands,observation,leaders,schemaSignature} from './schema';
 import {teacher} from './teacher';
+import {provenEconomicStalemate} from './stalemate';
 export type Manifest={stageLeaders:string[];newest:string;focusNewest?:boolean;actors:Record<string,{path:string;sha256:string}>};
 export class ExpansionEnvironment{
- game!:SetupState;events:SetupEvent[]=[];uid='';seed='';gameSeed='';steps=0;opponent='';first=false;training=false;
+ game!:SetupState;events:SetupEvent[]=[];uid='';seed='';gameSeed='';steps=0;opponent='';first=false;training=false;stalemate=false;
  actors:Record<string,ReturnType<typeof createActor>>={};manifest:Manifest;
  constructor(public leader:string,manifest:string,public fixedOpponent?:string){
   this.manifest=JSON.parse(readFileSync(manifest,'utf8'));
@@ -20,7 +21,7 @@ export class ExpansionEnvironment{
   }
  }
  reset(seed:string,training=false){
-  this.seed=seed;this.steps=0;this.events=[];this.training=training;
+  this.seed=seed;this.steps=0;this.stalemate=false;this.events=[];this.training=training;
   const index=Number(seed.split(':').at(-1));if(!Number.isInteger(index))throw Error('Numbered seed required');
   const block=Math.floor(index/2),{stageLeaders,newest}=this.manifest;
   const others=stageLeaders.filter(l=>l!==this.leader&&l!==newest);
@@ -52,21 +53,23 @@ export class ExpansionEnvironment{
   const uid=activePlayer(this.game),sequence=this.events.length+1;
   this.events.push({schemaVersion:1,reducerVersion:1,commandId:'exp-'+sequence,sequence,actorUid:uid,name:this.game.players.find(p=>p.uid===uid)!.name,playerCount:2,...command});
   applyPlayCommand(this.game,uid,command,sequence);
+  if(command.type==='turn/ended')this.stalemate=provenEconomicStalemate(this.game);
  }
  saveTrajectory(reason:string,command?:ActionCommand){
   const dir=process.env.PANTHEON_RL_FAILURE_DIR??'/tmp/pantheon-rl-failures';mkdirSync(dir,{recursive:true});
-  const path=dir+'/'+reason+'-'+createHash('sha256').update(this.seed+this.leader).digest('hex')+'.json';
+  const path=dir+'/'+reason+'-'+createHash('sha256').update(this.seed+this.leader+(reason==='stalemate'?JSON.stringify(this.events):'')).digest('hex')+'.json';
   writeFileSync(path,JSON.stringify({reason,seed:this.seed,gameSeed:this.gameSeed,leader:this.leader,opponent:this.opponent,command,events:this.events}));return path;
  }
- opponents(){while(this.game.turn.phase!=='finished'&&activePlayer(this.game)!==this.uid){
+ opponents(){while(!this.stalemate&&this.game.turn.phase!=='finished'&&activePlayer(this.game)!==this.uid){
   const uid=activePlayer(this.game),model=this.actors[this.game.leaders[uid]],options=commands(this.game);
   const index=model?model.action(observation(this.game),options.map(Boolean)):teacher(this.game);
   if(!options[index])throw Error('Illegal opponent choice');this.apply(options[index]!);
  }}
  state(){
-  if(this.game.turn.phase==='finished'){
-   const rows=standings(this.game),me=rows.find(r=>r.uid===this.uid)!,share=me.winner?1/rows.filter(r=>r.winner).length:0;
-   return {done:true,reward:2*share-1,info:{seed:this.seed,gameSeed:this.gameSeed,leader:this.leader,opponentLeader:this.opponent,first:this.first,block:Math.floor(Number(this.seed.split(':').at(-1))/2),share,score:me.score,turns:me.turns,field:rows.map(r=>({leader:this.game.leaders[r.uid],score:r.score,winner:r.winner})),replayVerified:this.verify()}};
+  if(this.game.turn.phase==='finished'||this.stalemate){
+   const rows=standings(this.game),me=rows.find(r=>r.uid===this.uid)!,share=this.stalemate?0:me.winner?1/rows.filter(r=>r.winner).length:0;
+   const adjudication=this.stalemate?{stalemate:true,adjudication:'proven-economic-stalemate-learner-loss-v1',opponentShare:0,trajectory:this.saveTrajectory('stalemate')}:{};
+   return {done:true,reward:2*share-1,info:{...adjudication,seed:this.seed,gameSeed:this.gameSeed,leader:this.leader,opponentLeader:this.opponent,first:this.first,block:Math.floor(Number(this.seed.split(':').at(-1))/2),share,score:me.score,turns:me.turns,field:rows.map(r=>({leader:this.game.leaders[r.uid],score:r.score,winner:!this.stalemate&&r.winner})),replayVerified:this.verify()}};
   }
   const mask=commands(this.game).map(Boolean);if(!mask.some(Boolean))throw Error('No legal decisions');
   if(this.training&&this.steps>=5000){

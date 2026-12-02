@@ -7,7 +7,7 @@ from weakest_league import write,paired
 class QueueGame(gym.Wrapper):
  def step(self,action):
   obs,reward,done,truncated,info=self.env.step(action)
-  if done and self.env.namespace.startswith('train-'):
+  if done and self.env.namespace.startswith('train-') and not info.get('stalemate'):
    info['outcome']=reward
    margin=info['score']-max(r['score'] for r in info['field'] if r['leader']!=info['leader'])
    reward+=.5*max(-1.,min(1.,margin/30))
@@ -30,7 +30,7 @@ def main():
  out=Path(args.output).resolve();out.mkdir(parents=True);field=json.loads(Path(args.field).read_text());field['focusNewest']=False;frozen=out/'field.json';write(frozen,field)
  meta=json.loads(subprocess.check_output(['bun','scripts/rl/expansion/deploy_metadata.ts'],text=True))
  source_files=[*sorted((ROOT/'scripts/rl/expansion').glob('*.py')),*sorted((ROOT/'scripts/rl/expansion').glob('*.ts')),*sorted((ROOT/'src/lib/game').glob('*.ts')),ROOT/'src/lib/bots/expansion-schema.ts',ROOT/'src/lib/bots/rl-runtime.ts',ROOT/'flake.nix',ROOT/'flake.lock']
- write(out/'protocol.json',dict(args=vars(args),startedAt=time.time(),field=field,schema=meta,reward='win/tie/loss +1/0/-1 plus training-only 0.5*clipped score margin; evaluation raw win share',selection='8 checkpoints on 896 screen games; fresh 3584 paired confirmation games vs untrained port; lower 95% bound must exceed zero',sources={str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in source_files},queue='first 32 ordered grants plus unbounded total length, counts of 1/2/3 and total resolutions',deployedWeightsChanged=False))
+ write(out/'protocol.json',dict(args=vars(args),startedAt=time.time(),field=field,schema=meta,reward='win/tie/loss +1/0/-1 plus training-only 0.5*clipped score margin; evaluation raw win share; proven economic stalemate is learner loss (reward -1, share 0), with no margin shaping',selection='8 checkpoints on 896 screen games; fresh 3584 paired confirmation games vs untrained port; lower 95% bound must exceed zero',sources={str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in source_files},queue='first 32 ordered grants plus unbounded total length, counts of 1/2/3 and total resolutions',deployedWeightsChanged=False))
  train=vector_queue(args.workers,args.prefix+':train',str(frozen));evaluation=vector_queue(args.workers,args.eval_prefix,str(frozen))
  try:
   source_checkpoint=args.checkpoint or field['checkpoints'][LEADER];old=MaskablePPO.load(source_checkpoint,device='cpu')

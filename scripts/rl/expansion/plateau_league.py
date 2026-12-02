@@ -11,7 +11,7 @@ def matrix_summary(folder):
  for p in Path(folder).glob('*/results.json'):
   rows=json.loads(p.read_text());a,b=p.parent.name.split('--');share=statistics.mean(r['share'] for r in rows)
   assert all(r['replayVerified'] for r in rows)
-  matrix.setdefault(a,{})[b]=share;matrix.setdefault(b,{})[a]=1-share
+  matrix.setdefault(a,{})[b]=share;matrix.setdefault(b,{})[a]=statistics.mean(r.get('opponentShare',1-r['share']) for r in rows)
  assert len(matrix)==8 and all(len(row)==7 for row in matrix.values())
  return matrix
 def rank(matrix):return {hero:statistics.mean(row.values()) for hero,row in matrix.items()}

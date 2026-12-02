@@ -1,7 +1,7 @@
 """Small statistical-gate tests; no simulator or training dependencies."""
 import json,math,statistics,tempfile,unittest
 from pathlib import Path
-from plateau_league import adjusted_gate
+from plateau_league import adjusted_gate,matrix_summary
 class PromotionGateTests(unittest.TestCase):
  def sample(self,positive):
   before=[];after=[]
@@ -24,4 +24,13 @@ class PromotionGateTests(unittest.TestCase):
  def test_rejects_mismatched_confirmation_identity(self):
   a,b=self.sample(1000);b[0]['gameSeed']='different'
   with self.assertRaises(AssertionError):self.gate(a,b)
+ def test_stalemate_is_not_credited_as_opponent_win(self):
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d)
+   for a in range(8):
+    for b in range(a+1,8):
+     folder=root/f'{a}--{b}';folder.mkdir()
+     (folder/'results.json').write_text(json.dumps([dict(share=0,opponentShare=0,stalemate=True,replayVerified=True),dict(share=1,replayVerified=True)]))
+   matrix=matrix_summary(root)
+   self.assertEqual(matrix['0']['1'],.5);self.assertEqual(matrix['1']['0'],0)
 if __name__=='__main__':unittest.main()

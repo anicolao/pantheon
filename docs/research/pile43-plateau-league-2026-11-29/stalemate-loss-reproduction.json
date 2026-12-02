@@ -1,0 +1,39 @@
+{
+  "info": {
+    "stalemate": true,
+    "adjudication": "proven-economic-stalemate-learner-loss-v1",
+    "opponentShare": 0,
+    "trajectory": "/tmp/pantheon-rl-failures/stalemate-1a59e29ae2228db785844342e161cdac482aa84973047c78c29d7aeac31dd4ff.json",
+    "seed": "pile43-plateau-20261129:batch-62:candidate-3:eval:screen:70",
+    "gameSeed": "rl:ee813002330966f2b7f5d9e8ad7db5f5bafc94fb3e6a1d90",
+    "leader": "perseus",
+    "opponentLeader": "echo",
+    "first": true,
+    "block": 35,
+    "share": 0,
+    "score": 0,
+    "turns": 61,
+    "field": [
+      {
+        "leader": "echo",
+        "score": 0,
+        "winner": false
+      },
+      {
+        "leader": "perseus",
+        "score": 0,
+        "winner": false
+      }
+    ],
+    "replayVerified": true,
+    "territoryDeploys": 0,
+    "territoryDeployDraws": 0,
+    "treasureDeploys": 0,
+    "treasureDeployResolutions": 0,
+    "treasureDeployBonusCoins": 0,
+    "nikeMarketActions": 0,
+    "nikeWorships": 0
+  },
+  "reward": -1,
+  "learnerDecisions": 474
+}
