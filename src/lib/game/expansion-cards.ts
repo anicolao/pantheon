@@ -11,7 +11,7 @@ function add(god:CardDefinition['god'],id:string,name:string,type:CardDefinition
 }
 for(const house of houses){
  const {god,leader}=house;
- const trigger=god==='Zeus'?'+1 Echo.':god==='Hermes'?'Seek 2 for an Action.':god==='Nike'?'Deploy 1.':'Bind 2.';
+ const trigger=god==='Zeus'?'+1 Echo.':god==='Hermes'?'Seek 2 for any card.':god==='Nike'?'Deploy 1.':'Bind 2.';
  add(god,leader.toLowerCase(),leader,'Leader',null,`After you resolve the first ${god} Action you play this turn, ${trigger}`);
  add(god,`temple-of-${god.toLowerCase()}`,`Temple of ${god}`,'Action',0,'+1 Worship; +1 Action.',undefined,true);
  if(god==='Zeus'){

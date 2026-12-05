@@ -1,0 +1,7 @@
+{
+  "gamesPerArm": 14000,
+  "prefix": "theseus-any-card-20261204:replication",
+  "confidence": 0.975,
+  "reason": "Initial independent holdout inconclusive; one fixed larger replication, no interim testing or sample extension; Bonferroni across two holdout looks",
+  "startedAt": 1796433305.728707
+}

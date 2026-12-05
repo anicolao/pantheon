@@ -1,0 +1,7 @@
+{
+  "checkpointArchive": "theseus-candidate-checkpoint.tar.gz",
+  "checkpointEntry": "theseus.zip",
+  "checkpointSHA256": "2f0bff881b2311ef82e5ef8a3824ffebea07cd301295d6bf010fd9e87945d54d",
+  "actor": "candidate-model.json",
+  "actorSHA256": "037ab284f373dd2f1c2a5954127bbd960e8b3b5c225888b158282c100e03c938"
+}

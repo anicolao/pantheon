@@ -1,0 +1,56 @@
+{
+  "field": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/candidate-field.json",
+  "fieldSHA256": "6a23add868e1a5eb424d715c1eab8e5d3b88591b0ea03d0c93c9614bd81ac968",
+  "features": 916,
+  "actions": 1174,
+  "actors": [
+    {
+      "leader": "echo",
+      "actorSHA256": "4852c931930c5c08c508e06683a629213f8ba1bb74c0b1ad556d518037bdd350",
+      "checkpointSHA256": "6463fd333214ee3a3df639256bb482070322755b75ef4424cbb4caca7f2c70a9",
+      "exactTensorMatch": true
+    },
+    {
+      "leader": "thaleia",
+      "actorSHA256": "aeb9fc7b1ca0463a14a27d1815ba2b42cae7c9a2e99b7f0cf3985faa62147a0f",
+      "checkpointSHA256": "bd3d2fc112d8c0ee6f07c5a733ee3ab7921e454afcad51d0c8ba6dc869adf66f",
+      "exactTensorMatch": true
+    },
+    {
+      "leader": "nereon",
+      "actorSHA256": "ecc6f927cae1bd93b89652c336c5ff8f240d10d7d0719ae8b8a146c980be3845",
+      "checkpointSHA256": "7b35ef3c6a3c61d9b3a0dc5aeda4c53d33ca27198a0a67e3fa4ced3fb5b3f2cd",
+      "exactTensorMatch": true
+    },
+    {
+      "leader": "melia",
+      "actorSHA256": "638f121bda69cb39b80fe1d9a7ae11af4f9c0739fc096935b61e229f39a2c6b9",
+      "checkpointSHA256": "f912db43931ebffe49105eb72fa557436f080c73651f9c74fd8e76b26d171cfc",
+      "exactTensorMatch": true
+    },
+    {
+      "leader": "doreios",
+      "actorSHA256": "b55b2e0641f6284ada605db9bf5406da852846ae093424adc205c8b6f61cecbb",
+      "checkpointSHA256": "f7cb6d120568741f43fb54b565dfe8f03e4391225b7a0be8624b8de857314b7c",
+      "exactTensorMatch": true
+    },
+    {
+      "leader": "theseus",
+      "actorSHA256": "037ab284f373dd2f1c2a5954127bbd960e8b3b5c225888b158282c100e03c938",
+      "checkpointSHA256": "2f0bff881b2311ef82e5ef8a3824ffebea07cd301295d6bf010fd9e87945d54d",
+      "exactTensorMatch": true
+    },
+    {
+      "leader": "achilles",
+      "actorSHA256": "a8fbb2a2fe7043881080fd6e9452c0dbbc290ff54a9d74341815e76f9a70dc2a",
+      "checkpointSHA256": "77bab7809ee301bbf5f6318b7c58ef021d5f4a2a79a4fa59cbb9a1aee65b7217",
+      "exactTensorMatch": true
+    },
+    {
+      "leader": "perseus",
+      "actorSHA256": "63a15b6911d2dfc1b8106a87f6d09d4be7b6a5832d70521509a7e4a728c73554",
+      "checkpointSHA256": "fe1b6d9b3eb5d634fe1871e796ae52f4a75ba446a3e49046f4c3551f1186f101",
+      "exactTensorMatch": true
+    }
+  ]
+}

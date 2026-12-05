@@ -35,8 +35,8 @@
         "sha256": "b55b2e0641f6284ada605db9bf5406da852846ae093424adc205c8b6f61cecbb"
       },
       "theseus": {
-        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0004-theseus/candidate-2/selected.json",
-        "sha256": "2062d7b24db741aa091f575045cbd947eb6545845af1896a5a69bf35006c8377"
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-8/selected.json",
+        "sha256": "037ab284f373dd2f1c2a5954127bbd960e8b3b5c225888b158282c100e03c938"
       },
       "achilles": {
         "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0050-achilles/candidate-1/selected.json",
@@ -53,18 +53,35 @@
       "nereon": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0027-nereon/candidate-8/ppo-8.zip",
       "melia": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0080-melia/candidate-8/ppo-3.zip",
       "doreios": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0037-doreios/candidate-2/ppo-8.zip",
-      "theseus": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0004-theseus/candidate-2/ppo-7.zip",
+      "theseus": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-8/ppo-7.zip",
       "achilles": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0050-achilles/candidate-1/ppo-2.zip",
       "perseus": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0096-perseus/candidate-5/ppo-2.zip"
     },
     "baseField": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/legacy-field.json"
   },
   "report": "docs/research/pile43-final-2026-12-04/README.md",
-  "rules": "4 Acropolis/player; 3 market Action copies/player; Melia draw 1 then discard 1; independent FIFO Deploy of Actions/Treasures/Territories; Perseus Bind 2; Stillness costs 2 and pays bound VP",
+  "rules": "4 Acropolis/player; 3 market Action copies/player; Melia draw 1 then discard 1; independent FIFO Deploy of Actions/Treasures/Territories; Perseus Bind 2; Stillness costs 2 and pays bound VP; Theseus leader Seek 2 for any card",
   "features": 916,
   "previousFieldReport": "docs/research/perseus-bind-vp-2026-11-28/README.md",
   "acceptedPromotions": 29,
   "finalBatch": 112,
   "evaluation": "5,600 fixed development-seed matrix games; eight final non-improving batches under paired Bonferroni-adjusted confirmation; not an independent final strength estimate",
-  "recovery": "docs/research/pile43-final-2026-12-04/portable-manifest.json"
+  "recovery": "docs/research/pile43-final-2026-12-04/portable-manifest.json",
+  "theseusUpdate": {
+    "study": "theseus-any-card-2026-12-04",
+    "report": "docs/research/theseus-any-card-2026-12-04/README.md",
+    "recovery": "docs/research/theseus-any-card-2026-12-04/candidate-recovery.json",
+    "evaluation": {
+      "gamesPerArm": 14000,
+      "seedBlocks": 7000,
+      "before": 0.6727857142857143,
+      "after": 0.6825357142857142,
+      "delta": 0.00975,
+      "confidence": 0.975,
+      "CI": [
+        0.0019807272190521885,
+        0.017519272780947812
+      ]
+    }
+  }
 }
