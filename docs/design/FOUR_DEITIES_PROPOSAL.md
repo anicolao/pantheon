@@ -154,7 +154,7 @@ Finding a card is not gaining or playing it. A found Action needs normal permiss
 
 **Leader · Hermes.**
 
-After you resolve the first Hermes Action you play this turn, **Seek 2 for an Action.**
+After you resolve the first Hermes Action you play this turn, **Seek 2 for any card.**
 
 ### Temple of Hermes
 

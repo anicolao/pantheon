@@ -150,7 +150,7 @@ export type PlayVariant = 'standard' | 'thaleia-draw' | 'leader-buffs' | 'thalei
 export function leaderEffects(id: string, variant: PlayVariant = 'standard'): Effect[] {
   if (variant === 'base-game') return [];
   if (id === 'echo') return [{kind:'echo',amount:1,source:id}];
-  if (id === 'theseus') return [{kind:'seek',amount:2,filter:'Action',source:id}];
+  if (id === 'theseus') return [{kind:'seek',amount:2,source:id}];
   if (id === 'achilles') return [{kind:'deploy',amount:1,source:id}];
   if (id === 'perseus') return [{kind:'bind',amount:2,source:id}];
   if (id === 'thaleia') return [resource(id, 'actions', variant === 'thaleia-actions' ? 2 : 1),

@@ -160,7 +160,7 @@ test('Seek retains no cards when declining, and cannot reveal a held card twice'
  choose(g,[]);expect(g.turn.choice).toBeNull();expect(g.decks.a.discard.map(card=>card.id)).toEqual(['d0']);
 });
 
-test('Ariadne’s Thread and Theseus produce distinct, ordered Treasure and Action Seeks',()=>{
+test('Ariadne’s Thread and Theseus produce distinct, ordered Treasure and unrestricted Seeks',()=>{
  const g=position('theseus',['ariadnes-thread'],['talent','hamlet','obol','oracles-acolyte','drachma']);
  play(g,'ariadnes-thread');
  expect(g.turn.choice?.source).toBe('ariadnes-thread');
@@ -172,7 +172,8 @@ test('Ariadne’s Thread and Theseus produce distinct, ordered Treasure and Acti
  expect(reveals.every(step=>!!step.batch)).toBe(true);
  const next=choose(g,['d0']);
  expect(g.turn.choice?.source).toBe('theseus');
- expect(g.turn.choice?.filter).toBe('Action');
+ expect(g.turn.choice?.filter).toBeUndefined();
+ expect(effectOptions(g,'a').map(o=>o.card?.cardId)).toEqual(['oracles-acolyte','drachma']);
  expect(g.turn.revealed?.map(card=>card.cardId)).toEqual(['oracles-acolyte','drachma']);
  const leaderIndex=next.steps.findIndex(step=>step.kind==='leader');
  expect(next.steps.slice(0,leaderIndex).filter(step=>step.kind==='discard')).toHaveLength(2);
@@ -379,4 +380,13 @@ test('Perseus triggers Bind 2 once after his first Hades Action without worship 
  play(g,'temple-of-hades');expect(g.turn.choice?.source).toBe('perseus');choose(g,['bound0']);expect(g.turn.choice?.source).toBe('perseus');choose(g,['bound1']);
  expect(g.turn.choice).toBeNull();expect(g.resources.coins).toBe(0);expect(g.turn.leaderUsed).toBe(true);
  play(g,'gorgons-gaze');choose(g,['bound2']);expect(g.resources.coins).toBe(2);expect(g.turn.choice).toBeNull();
+});
+
+for(const picked of ['oracles-acolyte','drachma','hamlet'])test(`Theseus can Seek a ${picked} with his first Hermes Action`,()=>{
+ const g=position('theseus',['temple-of-hermes'],[picked,'obol','talent']);
+ play(g,'temple-of-hermes');expect(g.turn.choice?.source).toBe('theseus');expect(g.turn.choice?.filter).toBeUndefined();
+ expect(g.turn.revealed?.map(c=>c.cardId)).toEqual([picked,'obol']);
+ expect(botCommands(g).some(c=>c?.type==='choice/resolved'&&c.targets.includes('d0'))).toBe(true);
+ choose(g,['d0']);expect(g.decks.a.hand.map(c=>c.cardId)).toEqual([picked]);expect(g.decks.a.discard.map(c=>c.cardId)).toEqual(['obol']);expect(g.decks.a.deck.map(c=>c.cardId)).toEqual(['talent']);
+ expect(g.turn.leaderUsed).toBe(true);expect(g.turn.phase).toBe('actions');
 });
