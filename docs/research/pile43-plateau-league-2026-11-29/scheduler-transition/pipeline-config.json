@@ -1,0 +1,28 @@
+{
+  "source": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/source-v2",
+  "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0001-perseus/candidate-2/ppo-8.zip",
+  "field": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0001-perseus/field.json",
+  "profiles": [
+    [
+      0.0001,
+      0.006,
+      0.85
+    ],
+    [
+      5e-05,
+      0.01,
+      0.7
+    ],
+    [
+      0.0001,
+      0.003,
+      1.0
+    ],
+    [
+      0.0002,
+      0.01,
+      0.8
+    ]
+  ],
+  "reason": "Productive next-batch warm starts while current confirmations finish; next batch re-confirms against its actual accepted incumbent."
+}

@@ -1,0 +1,179 @@
+{
+  "batch": 4,
+  "leader": "theseus",
+  "selectedCandidate": 2,
+  "actorSHA256": "2062d7b24db741aa091f575045cbd947eb6545845af1896a5a69bf35006c8377",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.044224330357142856,
+      "simultaneous95": [
+        0.02097350872967764,
+        0.06747515198460807
+      ],
+      "baselineShare": 0.39634486607142855,
+      "candidateShare": 0.44056919642857145
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.0712890625,
+      "simultaneous95": [
+        0.04945813328689905,
+        0.09311999171310095
+      ],
+      "baselineShare": 0.39090401785714285,
+      "candidateShare": 0.46219308035714285
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-5",
+      "accepted": true,
+      "delta": 0.04701450892857143,
+      "simultaneous95": [
+        0.024013318157076496,
+        0.07001569970006637
+      ],
+      "baselineShare": 0.38267299107142855,
+      "candidateShare": 0.4296875
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "ppo-3",
+      "accepted": true,
+      "delta": 0.030970982142857144,
+      "simultaneous95": [
+        0.010698958479628845,
+        0.05124300580608544
+      ],
+      "baselineShare": 0.40262276785714285,
+      "candidateShare": 0.43359375
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-3",
+      "accepted": true,
+      "delta": 0.051060267857142856,
+      "simultaneous95": [
+        0.03218386352082664,
+        0.06993667219345907
+      ],
+      "baselineShare": 0.37723214285714285,
+      "candidateShare": 0.4282924107142857
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "ppo-1",
+      "accepted": true,
+      "delta": 0.03334263392857143,
+      "simultaneous95": [
+        0.012293212797205893,
+        0.05439205505993697
+      ],
+      "baselineShare": 0.3970424107142857,
+      "candidateShare": 0.43038504464285715
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "ppo-2",
+      "accepted": true,
+      "delta": 0.047154017857142856,
+      "simultaneous95": [
+        0.02734056343529202,
+        0.06696747227899369
+      ],
+      "baselineShare": 0.3803013392857143,
+      "candidateShare": 0.42745535714285715
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-5",
+      "accepted": true,
+      "delta": 0.045200892857142856,
+      "simultaneous95": [
+        0.02207409135235837,
+        0.06832769436192734
+      ],
+      "baselineShare": 0.3980189732142857,
+      "candidateShare": 0.44321986607142855
+    }
+  ],
+  "developmentMatrix": {
+    "melia": {
+      "perseus": 0.54,
+      "theseus": 0.5775,
+      "thaleia": 0.24,
+      "echo": 0.63,
+      "nereon": 0.485,
+      "achilles": 0.545,
+      "doreios": 0.5625
+    },
+    "perseus": {
+      "melia": 0.45999999999999996,
+      "thaleia": 0.16249999999999998,
+      "doreios": 0.5025,
+      "theseus": 0.42000000000000004,
+      "echo": 0.4275,
+      "nereon": 0.3275,
+      "achilles": 0.51
+    },
+    "echo": {
+      "achilles": 0.5625,
+      "nereon": 0.4675,
+      "melia": 0.37,
+      "theseus": 0.5575,
+      "perseus": 0.5725,
+      "doreios": 0.435,
+      "thaleia": 0.47
+    },
+    "achilles": {
+      "echo": 0.4375,
+      "theseus": 0.575,
+      "doreios": 0.55,
+      "thaleia": 0.30000000000000004,
+      "melia": 0.45499999999999996,
+      "nereon": 0.5575,
+      "perseus": 0.49
+    },
+    "theseus": {
+      "melia": 0.4225,
+      "doreios": 0.6525000000000001,
+      "thaleia": 0.19499999999999995,
+      "echo": 0.4425,
+      "perseus": 0.58,
+      "achilles": 0.425,
+      "nereon": 0.5075000000000001
+    },
+    "thaleia": {
+      "melia": 0.76,
+      "perseus": 0.8375,
+      "theseus": 0.805,
+      "nereon": 0.65,
+      "doreios": 0.605,
+      "achilles": 0.7,
+      "echo": 0.53
+    },
+    "nereon": {
+      "echo": 0.5325,
+      "doreios": 0.5175,
+      "melia": 0.515,
+      "thaleia": 0.35,
+      "perseus": 0.6725,
+      "theseus": 0.4925,
+      "achilles": 0.4425
+    },
+    "doreios": {
+      "nereon": 0.48250000000000004,
+      "theseus": 0.3475,
+      "perseus": 0.4975,
+      "echo": 0.565,
+      "thaleia": 0.395,
+      "achilles": 0.45,
+      "melia": 0.4375
+    }
+  },
+  "plateauMarksCleared": true
+}

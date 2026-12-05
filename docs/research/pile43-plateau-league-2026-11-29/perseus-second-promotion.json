@@ -1,0 +1,115 @@
+{
+  "batch": 22,
+  "leader": "perseus",
+  "selectedCandidate": 7,
+  "actorSHA256": "2b6a76f6040d172b3e30d11448f4e1898beeaf2b0687fcc223eb4700de7e64a0",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": 0.01171875,
+      "simultaneous95": [
+        -0.012293415115691982,
+        0.035730915115691986
+      ],
+      "baselineShare": 0.37974330357142855,
+      "candidateShare": 0.39146205357142855
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": 0.005859375,
+      "simultaneous95": [
+        -0.018167802263661124,
+        0.029886552263661124
+      ],
+      "baselineShare": 0.3740234375,
+      "candidateShare": 0.3798828125
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-2",
+      "accepted": false,
+      "delta": 0.005719866071428571,
+      "simultaneous95": [
+        -0.018473520974234752,
+        0.029913253117091896
+      ],
+      "baselineShare": 0.38058035714285715,
+      "candidateShare": 0.3863002232142857
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.37276785714285715,
+      "candidateShare": 0.37276785714285715
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.026785714285714284,
+      "simultaneous95": [
+        0.002295150138777506,
+        0.05127627843265106
+      ],
+      "baselineShare": 0.36495535714285715,
+      "candidateShare": 0.39174107142857145
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.022879464285714284,
+      "simultaneous95": [
+        -0.04863224121047495,
+        0.0028733126390463846
+      ],
+      "baselineShare": 0.37416294642857145,
+      "candidateShare": 0.35128348214285715
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.03264508928571429,
+      "simultaneous95": [
+        0.0069476283332567945,
+        0.05834255023817178
+      ],
+      "baselineShare": 0.36648995535714285,
+      "candidateShare": 0.39913504464285715
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": 0.011997767857142858,
+      "simultaneous95": [
+        -0.012374930341624036,
+        0.03637046605590975
+      ],
+      "baselineShare": 0.37569754464285715,
+      "candidateShare": 0.3876953125
+    }
+  ],
+  "developmentMatrix": {
+    "melia": 0.5682142857142857,
+    "perseus": 0.40964285714285714,
+    "echo": 0.5478571428571428,
+    "achilles": 0.4925,
+    "theseus": 0.4217857142857143,
+    "thaleia": 0.6728571428571429,
+    "nereon": 0.46178571428571424,
+    "doreios": 0.4253571428571429
+  },
+  "decision": "Promote candidate-7 ppo-7; clear all plateau marks and continue Perseus in batch 23. All 15 distinct confirmation samples contain 3584 replay-verified games."
+}

@@ -1,0 +1,9 @@
+{
+  "referenceMatchesAcceptedIncumbent": true,
+  "referenceDiffersFromWarmStart": true,
+  "warmStartMigrationLogitDelta": 0.0,
+  "trainingDecisions": 16384,
+  "screenGamesPerCheckpoint": 112,
+  "confirmationGamesPerModel": 112,
+  "testOnlyNotPromoted": true
+}

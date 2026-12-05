@@ -1,0 +1,103 @@
+{
+  "batch": 11,
+  "leader": "doreios",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": -0.021623883928571428,
+      "simultaneous95": [
+        -0.046316240707882886,
+        0.003068472850740033
+      ],
+      "baselineShare": 0.44070870535714285,
+      "candidateShare": 0.41908482142857145
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": 0.019112723214285716,
+      "simultaneous95": [
+        -0.005106120163285165,
+        0.04333156659185659
+      ],
+      "baselineShare": 0.45284598214285715,
+      "candidateShare": 0.47195870535714285
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": -0.0033482142857142855,
+      "simultaneous95": [
+        -0.026576340328942957,
+        0.019879911757514388
+      ],
+      "baselineShare": 0.4380580357142857,
+      "candidateShare": 0.43470982142857145
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.46456473214285715,
+      "candidateShare": 0.46456473214285715
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": -0.0008370535714285714,
+      "simultaneous95": [
+        -0.023106085704924128,
+        0.021431978562066984
+      ],
+      "baselineShare": 0.455078125,
+      "candidateShare": 0.45424107142857145
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": -0.0009765625,
+      "simultaneous95": [
+        -0.025537013328161676,
+        0.023583888328161676
+      ],
+      "baselineShare": 0.44224330357142855,
+      "candidateShare": 0.44126674107142855
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": 0.006696428571428571,
+      "simultaneous95": [
+        -0.018874000365082584,
+        0.03226685750793973
+      ],
+      "baselineShare": 0.4468470982142857,
+      "candidateShare": 0.4535435267857143
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": 0.0048828125,
+      "simultaneous95": [
+        -0.017917124853341203,
+        0.027682749853341203
+      ],
+      "baselineShare": 0.44810267857142855,
+      "candidateShare": 0.45298549107142855
+    }
+  ],
+  "decision": "Retain incumbent; no candidate passed the eight-profile corrected gate."
+}

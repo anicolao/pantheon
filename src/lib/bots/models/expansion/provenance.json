@@ -1,0 +1,70 @@
+{
+  "study": "pile43-final-2026-12-04",
+  "field": {
+    "stageLeaders": [
+      "echo",
+      "thaleia",
+      "nereon",
+      "melia",
+      "doreios",
+      "theseus",
+      "achilles",
+      "perseus"
+    ],
+    "newest": "perseus",
+    "focusNewest": false,
+    "actors": {
+      "echo": {
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0067-echo/candidate-1/selected.json",
+        "sha256": "4852c931930c5c08c508e06683a629213f8ba1bb74c0b1ad556d518037bdd350"
+      },
+      "thaleia": {
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0104-thaleia/candidate-5/selected.json",
+        "sha256": "aeb9fc7b1ca0463a14a27d1815ba2b42cae7c9a2e99b7f0cf3985faa62147a0f"
+      },
+      "nereon": {
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0027-nereon/candidate-8/selected.json",
+        "sha256": "ecc6f927cae1bd93b89652c336c5ff8f240d10d7d0719ae8b8a146c980be3845"
+      },
+      "melia": {
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0080-melia/candidate-8/selected.json",
+        "sha256": "638f121bda69cb39b80fe1d9a7ae11af4f9c0739fc096935b61e229f39a2c6b9"
+      },
+      "doreios": {
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0037-doreios/candidate-2/selected.json",
+        "sha256": "b55b2e0641f6284ada605db9bf5406da852846ae093424adc205c8b6f61cecbb"
+      },
+      "theseus": {
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0004-theseus/candidate-2/selected.json",
+        "sha256": "2062d7b24db741aa091f575045cbd947eb6545845af1896a5a69bf35006c8377"
+      },
+      "achilles": {
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0050-achilles/candidate-1/selected.json",
+        "sha256": "a8fbb2a2fe7043881080fd6e9452c0dbbc290ff54a9d74341815e76f9a70dc2a"
+      },
+      "perseus": {
+        "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0096-perseus/candidate-5/selected.json",
+        "sha256": "63a15b6911d2dfc1b8106a87f6d09d4be7b6a5832d70521509a7e4a728c73554"
+      }
+    },
+    "checkpoints": {
+      "echo": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0067-echo/candidate-1/ppo-5.zip",
+      "thaleia": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0104-thaleia/candidate-5/ppo-3.zip",
+      "nereon": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0027-nereon/candidate-8/ppo-8.zip",
+      "melia": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0080-melia/candidate-8/ppo-3.zip",
+      "doreios": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0037-doreios/candidate-2/ppo-8.zip",
+      "theseus": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0004-theseus/candidate-2/ppo-7.zip",
+      "achilles": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/batch-0050-achilles/candidate-1/ppo-2.zip",
+      "perseus": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/batch-0096-perseus/candidate-5/ppo-2.zip"
+    },
+    "baseField": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/legacy-field.json"
+  },
+  "report": "docs/research/pile43-final-2026-12-04/README.md",
+  "rules": "4 Acropolis/player; 3 market Action copies/player; Melia draw 1 then discard 1; independent FIFO Deploy of Actions/Treasures/Territories; Perseus Bind 2; Stillness costs 2 and pays bound VP",
+  "features": 916,
+  "previousFieldReport": "docs/research/perseus-bind-vp-2026-11-28/README.md",
+  "acceptedPromotions": 29,
+  "finalBatch": 112,
+  "evaluation": "5,600 fixed development-seed matrix games; eight final non-improving batches under paired Bonferroni-adjusted confirmation; not an independent final strength estimate",
+  "recovery": "docs/research/pile43-final-2026-12-04/portable-manifest.json"
+}

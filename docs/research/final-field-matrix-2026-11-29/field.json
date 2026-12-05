@@ -1,0 +1,59 @@
+{
+  "stageLeaders": [
+    "echo",
+    "thaleia",
+    "nereon",
+    "melia",
+    "doreios",
+    "theseus",
+    "achilles",
+    "perseus"
+  ],
+  "newest": "perseus",
+  "focusNewest": false,
+  "actors": {
+    "echo": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-003/echo/selected.json",
+      "sha256": "c872769f00f9b1de09154664e2c210bcb6cb9c186acf65de24466a856fbd8f6a"
+    },
+    "thaleia": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-004/thaleia/selected.json",
+      "sha256": "de9f599a92f13a779b2993a7ac08e66f0251989d86174079dd3828c4ce527bb5"
+    },
+    "nereon": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-001/nereon/selected.json",
+      "sha256": "fb3f76453d7e7b59b0d2be798bbf6f27ca0fd4d03083f7a764b700fe33969ed6"
+    },
+    "melia": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-002/melia/selected.json",
+      "sha256": "d30117627cf0c62784b9fb8cea68f39337b9d672948c5fde68fe3b368ec68657"
+    },
+    "doreios": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-002/doreios/selected.json",
+      "sha256": "c1de42aace5ac28ff0422749a16e310dafbe1137d901ddd3a90d1ed54567fa00"
+    },
+    "theseus": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-001/theseus/selected.json",
+      "sha256": "e7eaef97ffbb48660fb07cee1f87bdfb49d6d2eb7358529a1d45e7ca6b04f242"
+    },
+    "achilles": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-004/achilles/selected.json",
+      "sha256": "3a949d8ccd59ab21bb0928469c7786e57dfaa5e4dbe9e52bd33aebd8ed0c13f8"
+    },
+    "perseus": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-004/perseus/selected.json",
+      "sha256": "f44ccabe6bc5621c6bd8ce7564e6eb9e68f305a3dd99076e0a58d7566dbecf4e"
+    }
+  },
+  "checkpoints": {
+    "echo": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-003/echo/ppo-5.zip",
+    "thaleia": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-004/thaleia/ppo-6.zip",
+    "nereon": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-001/nereon/ppo-8.zip",
+    "melia": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-002/melia/ppo-7.zip",
+    "doreios": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-002/doreios/ppo-4.zip",
+    "theseus": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-001/theseus/ppo-4.zip",
+    "achilles": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-004/achilles/ppo-8.zip",
+    "perseus": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/round-004/perseus/ppo-5.zip"
+  },
+  "baseField": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/full-field-stillness-league-20261128/baseline/legacy-field.json"
+}

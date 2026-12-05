@@ -1,0 +1,106 @@
+{
+  "batch": 38,
+  "leader": "doreios",
+  "actorSHA256": "b55b2e0641f6284ada605db9bf5406da852846ae093424adc205c8b6f61cecbb",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.00013950892857142856,
+      "simultaneous95": [
+        -0.024664444157558897,
+        0.02438542630041604
+      ],
+      "baselineShare": 0.44935825892857145,
+      "candidateShare": 0.44921875
+    },
+    {
+      "candidate": 2,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.45228794642857145,
+      "candidateShare": 0.45228794642857145
+    },
+    {
+      "candidate": 3,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.45633370535714285,
+      "candidateShare": 0.45633370535714285
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.45186941964285715,
+      "candidateShare": 0.45186941964285715
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.015764508928571428,
+      "simultaneous95": [
+        -0.03994529216292261,
+        0.008416274305779754
+      ],
+      "baselineShare": 0.44559151785714285,
+      "candidateShare": 0.42982700892857145
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.015066964285714286,
+      "simultaneous95": [
+        -0.03961116171715185,
+        0.009477233145723277
+      ],
+      "baselineShare": 0.45382254464285715,
+      "candidateShare": 0.43875558035714285
+    },
+    {
+      "candidate": 7,
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": -0.029157366071428572,
+      "simultaneous95": [
+        -0.05407579726904096,
+        -0.004238934873816186
+      ],
+      "baselineShare": 0.4585658482142857,
+      "candidateShare": 0.42940848214285715
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.004045758928571429,
+      "simultaneous95": [
+        -0.028699573779475063,
+        0.020608055922332207
+      ],
+      "baselineShare": 0.4585658482142857,
+      "candidateShare": 0.4545200892857143
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 13,
+  "gamesPerSample": 3584,
+  "decision": "No candidate passed corrected confirmation. Retain accepted Doreios model and mark operational plateau against the current field."
+}

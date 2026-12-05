@@ -1,3 +1,4 @@
+import {runHistoricalExperiment} from './historical-rules';
 import {expect,test} from 'bun:test';
 import {readFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
@@ -16,7 +17,7 @@ test('modern defaults share one endgame policy while historical controls remain 
 test('default profiles exactly reproduce every validated ordered parent/Thin matchup',()=>{
  for(const first of Object.keys(baseProfiles))for(const second of Object.keys(baseProfiles)){
   const saved=JSON.parse(gunzipSync(readFileSync('balance-results/shared-endgame-validation-v1/replays/0-'+first+'@turn-2-'+second+'@turn-2.json.gz')).toString());
-  const next=runExperiment({...saved.options,profiles:[baseProfiles[first],baseProfiles[second]]});
+  const next=runHistoricalExperiment({...saved.options,profiles:[baseProfiles[first],baseProfiles[second]]});
   expect(next.events).toEqual(saved.events);expect(next.result).toEqual(saved.result);
  }
 },180000);

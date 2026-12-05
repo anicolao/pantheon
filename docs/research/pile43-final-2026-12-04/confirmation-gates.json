@@ -1,0 +1,4082 @@
+[
+  {
+    "batch": 62,
+    "leader": "perseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-7",
+        "delta": -0.022600446428571428,
+        "simultaneous95": [
+          -0.04836555642650019,
+          0.003164663569357337
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.010044642857142858,
+        "simultaneous95": [
+          -0.03619607842958692,
+          0.01610679271530121
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.03515625,
+        "simultaneous95": [
+          -0.06147820787874321,
+          -0.00883429212125679
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 63,
+    "leader": "theseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-8",
+        "delta": 0.017717633928571428,
+        "simultaneous95": [
+          -0.005151432245979592,
+          0.040586700103122444
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.006138392857142857,
+        "simultaneous95": [
+          -0.029048551424840505,
+          0.016771765710554793
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.0037667410714285715,
+        "simultaneous95": [
+          -0.026490804296683684,
+          0.01895732215382654
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.005998883928571429,
+        "simultaneous95": [
+          -0.028727351741184508,
+          0.01672958388404165
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 64,
+    "leader": "doreios",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.0030691964285714285,
+        "simultaneous95": [
+          -0.02050132087492816,
+          0.026639713732071017
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.008928571428571428,
+        "simultaneous95": [
+          -0.014405983005957367,
+          0.03226312586310022
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": 0.012416294642857142,
+        "simultaneous95": [
+          -0.01073303503935556,
+          0.03556562432506984
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 65,
+    "leader": "achilles",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-5",
+        "delta": 0.011997767857142858,
+        "simultaneous95": [
+          -0.007368347068887617,
+          0.031363882783173334
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.004603794642857143,
+        "simultaneous95": [
+          -0.01527621579913355,
+          0.024483805084847838
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.0015345982142857143,
+        "simultaneous95": [
+          -0.014739187371089832,
+          0.01780838379966126
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.00027901785714285713,
+        "simultaneous95": [
+          -0.013489443840496758,
+          0.014047479554782473
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.011439732142857142,
+        "simultaneous95": [
+          -0.0318682644460451,
+          0.008988800160330811
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.013811383928571428,
+        "simultaneous95": [
+          -0.031836652035660135,
+          0.004213884178517282
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 66,
+    "leader": "nereon",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-8",
+        "delta": -0.010463169642857142,
+        "simultaneous95": [
+          -0.03507954407100223,
+          0.014153204785287947
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": -0.037388392857142856,
+        "simultaneous95": [
+          -0.06052306266662353,
+          -0.014253723047662183
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.0023716517857142855,
+        "simultaneous95": [
+          -0.02642252056381935,
+          0.021679216992390782
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.0302734375,
+        "simultaneous95": [
+          -0.05499858523327002,
+          -0.0055482897667299864
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 67,
+    "leader": "echo",
+    "accepted": true,
+    "selectedCandidate": 1,
+    "candidates": [
+      {
+        "selected": "ppo-5",
+        "delta": 0.027204241071428572,
+        "simultaneous95": [
+          0.0008402271248432805,
+          0.05356825501801386
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.006417410714285714,
+        "simultaneous95": [
+          -0.01837858453567657,
+          0.031213405964248
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.0004185267857142857,
+        "simultaneous95": [
+          -0.02632169751793554,
+          0.027158751089364108
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.0013950892857142857,
+        "simultaneous95": [
+          -0.022888049416803665,
+          0.025678227988232234
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.03724888392857143,
+        "simultaneous95": [
+          -0.06321064366951842,
+          -0.011287124187624446
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.0008370535714285714,
+        "simultaneous95": [
+          -0.026205300048701488,
+          0.024531192905844344
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 68,
+    "leader": "echo",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.01171875,
+        "simultaneous95": [
+          -0.03595422924762981,
+          0.01251672924762981
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": 0.0037667410714285715,
+        "simultaneous95": [
+          -0.02097568562666173,
+          0.028509167769518874
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.013253348214285714,
+        "simultaneous95": [
+          -0.03868460393207159,
+          0.012177907503500165
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 69,
+    "leader": "theseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-4",
+        "delta": -0.015066964285714286,
+        "simultaneous95": [
+          -0.035867164519921224,
+          0.0057332359484926505
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.0020926339285714285,
+        "simultaneous95": [
+          -0.02296056491151487,
+          0.018775297054372014
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.006975446428571429,
+        "simultaneous95": [
+          -0.029641808297605307,
+          0.01569091544046245
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.014508928571428572,
+        "simultaneous95": [
+          -0.005761179187060723,
+          0.03477903632991787
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.018415178571428572,
+        "simultaneous95": [
+          -0.04143108952343754,
+          0.004600732380580397
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.006975446428571429,
+        "simultaneous95": [
+          -0.015078832274392284,
+          0.02902972513153514
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 70,
+    "leader": "doreios",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-8",
+        "delta": 0.023297991071428572,
+        "simultaneous95": [
+          -0.00037025393081108887,
+          0.04696623607366823
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.009207589285714286,
+        "simultaneous95": [
+          -0.03323644375520382,
+          0.014821265183775247
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.022181919642857144,
+        "simultaneous95": [
+          -0.04630548660023083,
+          0.0019416473145165425
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.007254464285714286,
+        "simultaneous95": [
+          -0.016435468194299183,
+          0.03094439676572775
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 71,
+    "leader": "achilles",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-4",
+        "delta": -0.015206473214285714,
+        "simultaneous95": [
+          -0.03478381691648448,
+          0.004370870487913051
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.0020926339285714285,
+        "simultaneous95": [
+          -0.016475921120874815,
+          0.012290653263731958
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.005301339285714286,
+        "simultaneous95": [
+          -0.013334208915305115,
+          0.023936887486733685
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.0034877232142857145,
+        "simultaneous95": [
+          -0.016568231080258348,
+          0.02354367750882978
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.012137276785714286,
+        "simultaneous95": [
+          -0.0025262233410090467,
+          0.026800776912437617
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.004045758928571429,
+        "simultaneous95": [
+          -0.014696275203742996,
+          0.022787793060885853
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.005161830357142857,
+        "simultaneous95": [
+          -0.014009192423673229,
+          0.02433285313795894
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 72,
+    "leader": "nereon",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-3",
+        "delta": -0.019810267857142856,
+        "simultaneous95": [
+          -0.039662264567930865,
+          4.1728853645152386e-05
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.0015345982142857143,
+        "simultaneous95": [
+          -0.021879873632813903,
+          0.01881067720424247
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.04547991071428571,
+        "simultaneous95": [
+          -0.0680500008366338,
+          -0.022909820591937625
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.026506696428571428,
+        "simultaneous95": [
+          -0.04887968871616204,
+          -0.004133704140980823
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.019112723214285716,
+        "simultaneous95": [
+          -0.04126555023709093,
+          0.0030401038085194933
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.016462053571428572,
+        "simultaneous95": [
+          -0.03839593190008894,
+          0.005471824757231802
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.008370535714285714,
+        "simultaneous95": [
+          -0.031150267411692155,
+          0.014409195983120725
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 73,
+    "leader": "perseus",
+    "accepted": true,
+    "selectedCandidate": 5,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.018833705357142856,
+        "simultaneous95": [
+          -0.04499550193697989,
+          0.007328091222694174
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.04534040178571429,
+        "simultaneous95": [
+          0.020150482390605105,
+          0.07053032118082347
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.015904017857142856,
+        "simultaneous95": [
+          -0.010033978929274708,
+          0.041842014643560424
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": -0.002650669642857143,
+        "simultaneous95": [
+          -0.027008206721827653,
+          0.021706867436113365
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 74,
+    "leader": "perseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-7",
+        "delta": -0.043247767857142856,
+        "simultaneous95": [
+          -0.0688172244623523,
+          -0.017678311251933407
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.024553571428571428,
+        "simultaneous95": [
+          -0.05133112029891112,
+          0.002223977441768263
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 75,
+    "leader": "theseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-7",
+        "delta": -0.012555803571428572,
+        "simultaneous95": [
+          -0.03166309079530723,
+          0.00655148365245008
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.018833705357142856,
+        "simultaneous95": [
+          -0.04128133155002678,
+          0.003613920835741063
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.014229910714285714,
+        "simultaneous95": [
+          -0.03547579199567705,
+          0.0070159705671056175
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.005859375,
+        "simultaneous95": [
+          -0.017397996133899325,
+          0.029116746133899325
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 76,
+    "leader": "doreios",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-7",
+        "delta": -0.004185267857142857,
+        "simultaneous95": [
+          -0.027046368980982737,
+          0.018675833266697025
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.009347098214285714,
+        "simultaneous95": [
+          -0.033499626658692036,
+          0.01480543023012061
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.003208705357142857,
+        "simultaneous95": [
+          -0.019909548627433823,
+          0.026326959341719535
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.011858258928571428,
+        "simultaneous95": [
+          -0.034724042054528344,
+          0.011007524197385488
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.006138392857142857,
+        "simultaneous95": [
+          -0.0180334928748924,
+          0.030310278589178112
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 77,
+    "leader": "achilles",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-3",
+        "delta": 0.0030691964285714285,
+        "simultaneous95": [
+          -0.012625243239666385,
+          0.01876363609680924
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.0004185267857142857,
+        "simultaneous95": [
+          -0.018888487842539662,
+          0.018051434271111094
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.0016741071428571428,
+        "simultaneous95": [
+          -0.014406111751106848,
+          0.017754326036821134
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.008370535714285714,
+        "simultaneous95": [
+          -0.029256308944708605,
+          0.012515237516137178
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.013113839285714286,
+        "simultaneous95": [
+          -0.0019816457787242576,
+          0.02820932435015283
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.013532366071428572,
+        "simultaneous95": [
+          -0.00494844859477819,
+          0.03201318073763533
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.024274553571428572,
+        "simultaneous95": [
+          -0.043539781684962725,
+          -0.005009325457894422
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.00027901785714285713,
+        "simultaneous95": [
+          -0.01286520842413456,
+          0.012307172709848845
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 78,
+    "leader": "nereon",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-1",
+        "delta": -0.0004185267857142857,
+        "simultaneous95": [
+          -0.022566321156694706,
+          0.021729267585266138
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.015206473214285714,
+        "simultaneous95": [
+          -0.0053716198677815855,
+          0.035784566296353015
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.007393973214285714,
+        "simultaneous95": [
+          -0.02866464229865625,
+          0.013876695870084823
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.009765625,
+        "simultaneous95": [
+          -0.032104134051531494,
+          0.012572884051531497
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": 0.0004185267857142857,
+        "simultaneous95": [
+          -0.018317541206660726,
+          0.019154594778089295
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 79,
+    "leader": "melia",
+    "accepted": true,
+    "selectedCandidate": 3,
+    "candidates": [
+      {
+        "selected": "ppo-6",
+        "delta": 0.009765625,
+        "simultaneous95": [
+          -0.013417285046324747,
+          0.03294853504632475
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.018694196428571428,
+        "simultaneous95": [
+          -0.004541141182137092,
+          0.041929534039279945
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.030970982142857144,
+        "simultaneous95": [
+          0.008831397630122622,
+          0.05311056665559166
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": 0.0015345982142857143,
+        "simultaneous95": [
+          -0.021324702704398506,
+          0.024393899132969937
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.029436383928571428,
+        "simultaneous95": [
+          0.007436470130520498,
+          0.05143629772662236
+        ],
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "batch": 80,
+    "leader": "melia",
+    "accepted": true,
+    "selectedCandidate": 8,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.0016741071428571428,
+        "simultaneous95": [
+          -0.02088944587742429,
+          0.01754123159171
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.027483258928571428,
+        "simultaneous95": [
+          -0.04721975495231566,
+          -0.0077467629048272
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.02734375,
+        "simultaneous95": [
+          0.0046903752751208255,
+          0.049997124724879174
+        ],
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "batch": 81,
+    "leader": "melia",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.003627232142857143,
+        "simultaneous95": [
+          -0.02678612935747058,
+          0.019531665071756292
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 82,
+    "leader": "theseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-5",
+        "delta": 0.0126953125,
+        "simultaneous95": [
+          -0.009951043845818349,
+          0.03534166884581835
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.005022321428571429,
+        "simultaneous95": [
+          -0.02520356953020828,
+          0.015158926673065422
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.021205357142857144,
+        "simultaneous95": [
+          -0.04304236131204577,
+          0.0006316470263314847
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.0008370535714285714,
+        "simultaneous95": [
+          -0.0229024701374758,
+          0.021228362994618655
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.0013950892857142857,
+        "simultaneous95": [
+          -0.02042779876491077,
+          0.017637620193482202
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 83,
+    "leader": "doreios",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-3",
+        "delta": -0.009905133928571428,
+        "simultaneous95": [
+          -0.033021757112540684,
+          0.013211489255397831
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 84,
+    "leader": "achilles",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-8",
+        "delta": 0.005998883928571429,
+        "simultaneous95": [
+          -0.013732539630099516,
+          0.025730307487242372
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.0004185267857142857,
+        "simultaneous95": [
+          -0.015988460542147195,
+          0.015151406970718624
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.010463169642857142,
+        "simultaneous95": [
+          -0.008492566403920118,
+          0.0294189056896344
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.00013950892857142856,
+        "simultaneous95": [
+          -0.020313069736778943,
+          0.0205920875939218
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.005859375,
+        "simultaneous95": [
+          -0.01096898709640597,
+          0.02268773709640597
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 85,
+    "leader": "nereon",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-1",
+        "delta": -0.024693080357142856,
+        "simultaneous95": [
+          -0.047259374075562126,
+          -0.0021267866387235865
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.002232142857142857,
+        "simultaneous95": [
+          -0.0252909687906276,
+          0.020826683076341886
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.009626116071428572,
+        "simultaneous95": [
+          -0.029940633887072847,
+          0.010688401744215703
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": 0.008231026785714286,
+        "simultaneous95": [
+          -0.013188430536755452,
+          0.029650484108184022
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 86,
+    "leader": "echo",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-7",
+        "delta": -0.008370535714285714,
+        "simultaneous95": [
+          -0.03497701311662936,
+          0.01823594168805793
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.0013950892857142857,
+        "simultaneous95": [
+          -0.026170891638376183,
+          0.023380713066947615
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.0023716517857142855,
+        "simultaneous95": [
+          -0.02061438698017949,
+          0.02535769055160806
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.006975446428571429,
+        "simultaneous95": [
+          -0.01797796148487356,
+          0.031928854342016415
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.004464285714285714,
+        "simultaneous95": [
+          -0.020503190935237274,
+          0.029431762363808706
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.009765625,
+        "simultaneous95": [
+          -0.035326233597822304,
+          0.0157949835978223
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 87,
+    "leader": "perseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.018694196428571428,
+        "simultaneous95": [
+          -0.04397044491655197,
+          0.006582052059409111
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": -0.011997767857142858,
+        "simultaneous95": [
+          -0.03617854605134316,
+          0.012183010337057444
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 88,
+    "leader": "thaleia",
+    "accepted": true,
+    "selectedCandidate": 8,
+    "candidates": [
+      {
+        "selected": "ppo-7",
+        "delta": 0.03571428571428571,
+        "simultaneous95": [
+          0.010364846745547353,
+          0.06106372468302407
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.039760044642857144,
+        "simultaneous95": [
+          0.01576725731105084,
+          0.06375283197466344
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.07142857142857142,
+        "simultaneous95": [
+          0.046777167448995516,
+          0.09607997540814733
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-2",
+        "delta": 0.022600446428571428,
+        "simultaneous95": [
+          -0.0016509252437792062,
+          0.046851818100922066
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.06766183035714286,
+        "simultaneous95": [
+          0.043814940489179194,
+          0.09150872022510653
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-2",
+        "delta": 0.048828125,
+        "simultaneous95": [
+          0.024396452679745217,
+          0.07325979732025478
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.03752790178571429,
+        "simultaneous95": [
+          0.012163558241396661,
+          0.06289224533003192
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.08063616071428571,
+        "simultaneous95": [
+          0.056722711423863606,
+          0.10454961000470782
+        ],
+        "accepted": true
+      }
+    ]
+  },
+  {
+    "batch": 89,
+    "leader": "thaleia",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.003627232142857143,
+        "simultaneous95": [
+          -0.01751363537357072,
+          0.024768099659285007
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.0004185267857142857,
+        "simultaneous95": [
+          -0.02219506518211406,
+          0.02135801161068549
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.0126953125,
+        "simultaneous95": [
+          -0.03410566403105604,
+          0.008715039031056044
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 90,
+    "leader": "theseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": 0.0048828125,
+        "simultaneous95": [
+          -0.01766669666392753,
+          0.02743232166392753
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.009486607142857142,
+        "simultaneous95": [
+          -0.013406067821477229,
+          0.032379282107191515
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.0004185267857142857,
+        "simultaneous95": [
+          -0.0230732912970416,
+          0.02223623772561303
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.007393973214285714,
+        "simultaneous95": [
+          -0.010895520306600652,
+          0.025683466735172078
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.013113839285714286,
+        "simultaneous95": [
+          -0.036208036078946994,
+          0.009980357507518424
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.006417410714285714,
+        "simultaneous95": [
+          -0.028511971265290786,
+          0.015677149836719355
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 91,
+    "leader": "doreios",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-5",
+        "delta": -0.0005580357142857143,
+        "simultaneous95": [
+          -0.02530457506422389,
+          0.024188503635652458
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.009068080357142858,
+        "simultaneous95": [
+          -0.03172171152645235,
+          0.013585550812166633
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": -0.013113839285714286,
+        "simultaneous95": [
+          -0.03739435463182107,
+          0.011166676060392499
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 92,
+    "leader": "achilles",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": -0.009765625,
+        "simultaneous95": [
+          -0.027982663294119924,
+          0.008451413294119924
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.0023716517857142855,
+        "simultaneous95": [
+          -0.017597679921608617,
+          0.022340983493037186
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.008091517857142858,
+        "simultaneous95": [
+          -0.026021997567675252,
+          0.009838961853389535
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.013671875,
+        "simultaneous95": [
+          -0.0021008112682506658,
+          0.029444561268250666
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.0008370535714285714,
+        "simultaneous95": [
+          -0.018888349782802925,
+          0.01721424263994578
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": 0.0,
+        "simultaneous95": [
+          -0.013295039876908245,
+          0.013295039876908245
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 93,
+    "leader": "nereon",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-3",
+        "delta": -0.0078125,
+        "simultaneous95": [
+          -0.029411990027579025,
+          0.013786990027579025
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.002650669642857143,
+        "simultaneous95": [
+          -0.02079929602440272,
+          0.02610063531011701
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.006138392857142857,
+        "simultaneous95": [
+          -0.028618717595236362,
+          0.01634193188095065
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.010602678571428572,
+        "simultaneous95": [
+          -0.03365177734403102,
+          0.012446420201173876
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.018415178571428572,
+        "simultaneous95": [
+          -0.03883668580212231,
+          0.002006328659265165
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 94,
+    "leader": "echo",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-7",
+        "delta": -0.023018973214285716,
+        "simultaneous95": [
+          -0.04893186524430719,
+          0.002893918815735759
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.0005580357142857143,
+        "simultaneous95": [
+          -0.024539039388079893,
+          0.025655110816651325
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.021205357142857144,
+        "simultaneous95": [
+          -0.046622706530475316,
+          0.004211992244761032
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.010044642857142858,
+        "simultaneous95": [
+          -0.014391398904651935,
+          0.03448068461893765
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": -0.010602678571428572,
+        "simultaneous95": [
+          -0.03605915017196766,
+          0.014853793029110517
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.007672991071428571,
+        "simultaneous95": [
+          -0.018058068760551382,
+          0.033404050903408526
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.014787946428571428,
+        "simultaneous95": [
+          -0.03963354112970222,
+          0.010057648272559366
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 95,
+    "leader": "melia",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-6",
+        "delta": -0.012974330357142858,
+        "simultaneous95": [
+          -0.035652151090251105,
+          0.009703490375965388
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.0016741071428571428,
+        "simultaneous95": [
+          -0.02488417696121066,
+          0.021535962675496373
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 96,
+    "leader": "perseus",
+    "accepted": true,
+    "selectedCandidate": 5,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.0205078125,
+        "simultaneous95": [
+          -0.04682528646199952,
+          0.005809661461999523
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": 0.026785714285714284,
+        "simultaneous95": [
+          0.0028605187595491764,
+          0.050710909811879396
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.016183035714285716,
+        "simultaneous95": [
+          -0.04278540854360728,
+          0.010419337115035853
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 97,
+    "leader": "perseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.011160714285714286,
+        "simultaneous95": [
+          -0.0350219252023563,
+          0.01270049663092773
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.020647321428571428,
+        "simultaneous95": [
+          -0.04612951803750281,
+          0.0048348751803599516
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.024972098214285716,
+        "simultaneous95": [
+          -0.04970430353064674,
+          -0.00023989289792468796
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 98,
+    "leader": "theseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-6",
+        "delta": -0.005022321428571429,
+        "simultaneous95": [
+          -0.027105206925268414,
+          0.017060564068125558
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": 0.007393973214285714,
+        "simultaneous95": [
+          -0.010435979191696481,
+          0.025223925620267908
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.0146484375,
+        "simultaneous95": [
+          -0.0021358800980828124,
+          0.03143275509808281
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 99,
+    "leader": "doreios",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.005022321428571429,
+        "simultaneous95": [
+          -0.01703417498255079,
+          0.027078817839693646
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.0009765625,
+        "simultaneous95": [
+          -0.02257848806264769,
+          0.02062536306264769
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.006138392857142857,
+        "simultaneous95": [
+          -0.03048433389068773,
+          0.01820754817640202
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.003627232142857143,
+        "simultaneous95": [
+          -0.02031680374000274,
+          0.02757126802571703
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 100,
+    "leader": "achilles",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-2",
+        "delta": -0.0012555803571428572,
+        "simultaneous95": [
+          -0.016665531557681967,
+          0.014154370843396252
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.0037667410714285715,
+        "simultaneous95": [
+          -0.021844688602788463,
+          0.014311206459931319
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.005719866071428571,
+        "simultaneous95": [
+          -0.025056596743980312,
+          0.013616864601123168
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.0006975446428571429,
+        "simultaneous95": [
+          -0.017087465036978493,
+          0.015692375751264205
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.005859375,
+        "simultaneous95": [
+          -0.024742596129083496,
+          0.013023846129083496
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": -0.0009765625,
+        "simultaneous95": [
+          -0.02079268017448074,
+          0.01883955517448074
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.007672991071428571,
+        "simultaneous95": [
+          -0.007748091750215967,
+          0.023094073893073108
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 101,
+    "leader": "nereon",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.0015345982142857143,
+        "simultaneous95": [
+          -0.018746166971510554,
+          0.021815363400081986
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.013811383928571428,
+        "simultaneous95": [
+          -0.0353341635838664,
+          0.007711395726723549
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.015625,
+        "simultaneous95": [
+          -0.03685993341762383,
+          0.005609933417623829
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.0037667410714285715,
+        "simultaneous95": [
+          -0.01665589407297097,
+          0.024189376215828114
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 102,
+    "leader": "echo",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-1",
+        "delta": -0.009765625,
+        "simultaneous95": [
+          -0.0361226930895591,
+          0.0165914430895591
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.010323660714285714,
+        "simultaneous95": [
+          -0.03681758879980866,
+          0.01617026737123723
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.016741071428571428,
+        "simultaneous95": [
+          -0.008884104297802144,
+          0.042366247154945
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": -0.002650669642857143,
+        "simultaneous95": [
+          -0.02679205384542471,
+          0.02149071455971042
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.006975446428571429,
+        "simultaneous95": [
+          -0.030983192031211113,
+          0.017032299174068257
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.021065848214285716,
+        "simultaneous95": [
+          -0.04835922639655113,
+          0.006227529967979699
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.013392857142857142,
+        "simultaneous95": [
+          -0.039246824150647695,
+          0.01246110986493341
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 103,
+    "leader": "melia",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.007952008928571428,
+        "simultaneous95": [
+          -0.03112210739670894,
+          0.015218089539566083
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": 0.0023716517857142855,
+        "simultaneous95": [
+          -0.021251648687969135,
+          0.025994952259397703
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.005301339285714286,
+        "simultaneous95": [
+          -0.0266258853643844,
+          0.01602320679295583
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 104,
+    "leader": "thaleia",
+    "accepted": true,
+    "selectedCandidate": 5,
+    "candidates": [
+      {
+        "selected": "ppo-6",
+        "delta": 0.024135044642857144,
+        "simultaneous95": [
+          0.002629969766294586,
+          0.0456401195194197
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.023297991071428572,
+        "simultaneous95": [
+          0.002407178693546355,
+          0.04418880344931079
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.024832589285714284,
+        "simultaneous95": [
+          0.0043753135636084226,
+          0.045289865007820146
+        ],
+        "accepted": true
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.016741071428571428,
+        "simultaneous95": [
+          -0.03843376979156636,
+          0.004951626934423508
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.018833705357142856,
+        "simultaneous95": [
+          -0.0020689270351765578,
+          0.03973633774946227
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 105,
+    "leader": "thaleia",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.001953125,
+        "simultaneous95": [
+          -0.019986264647527036,
+          0.023892514647527036
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.0068359375,
+        "simultaneous95": [
+          -0.02669127977654222,
+          0.013019404776542221
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.0068359375,
+        "simultaneous95": [
+          -0.013866626489683394,
+          0.027538501489683394
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 106,
+    "leader": "theseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-4",
+        "delta": -0.011858258928571428,
+        "simultaneous95": [
+          -0.031467549690996924,
+          0.007751031833854068
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.017020089285714284,
+        "simultaneous95": [
+          -0.038798965073932434,
+          0.004758786502503866
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.010463169642857142,
+        "simultaneous95": [
+          -0.033395374782089225,
+          0.01246903549637494
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.0009765625,
+        "simultaneous95": [
+          -0.022806449590601845,
+          0.020853324590601845
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.0107421875,
+        "simultaneous95": [
+          -0.03304294496236923,
+          0.011558569962369234
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 107,
+    "leader": "doreios",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.021763392857142856,
+        "simultaneous95": [
+          -0.04550835645493498,
+          0.0019815707406492626
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-3",
+        "delta": 0.001953125,
+        "simultaneous95": [
+          -0.022197581752898682,
+          0.026103831752898682
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.005301339285714286,
+        "simultaneous95": [
+          -0.028944217280420854,
+          0.01834153870899228
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 108,
+    "leader": "achilles",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-4",
+        "delta": -0.0146484375,
+        "simultaneous95": [
+          -0.03294356315914011,
+          0.003646688159140113
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": 0.010463169642857142,
+        "simultaneous95": [
+          -0.0041161098438275805,
+          0.025042449129541865
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.010323660714285714,
+        "simultaneous95": [
+          -0.007364915203210509,
+          0.028012236631781935
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.009486607142857142,
+        "simultaneous95": [
+          -0.009157632749819547,
+          0.028130847035533833
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.0034877232142857145,
+        "simultaneous95": [
+          -0.013613712342510896,
+          0.020589158771082326
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": -0.007533482142857143,
+        "simultaneous95": [
+          -0.02754481798276158,
+          0.012477853697047292
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": 0.0,
+        "simultaneous95": [
+          -0.017527562668079293,
+          0.017527562668079293
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 109,
+    "leader": "nereon",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-3",
+        "delta": 0.0004185267857142857,
+        "simultaneous95": [
+          -0.020775209768103806,
+          0.021612263339532374
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": -0.01953125,
+        "simultaneous95": [
+          -0.039762166226571014,
+          0.0006996662265710135
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.011160714285714286,
+        "simultaneous95": [
+          -0.015216130889950738,
+          0.03753755946137931
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.015904017857142856,
+        "simultaneous95": [
+          -0.03792573467629643,
+          0.006117698962010719
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": 0.013113839285714286,
+        "simultaneous95": [
+          -0.008073281232699998,
+          0.03430095980412857
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 110,
+    "leader": "echo",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "ppo-5",
+        "delta": -0.015764508928571428,
+        "simultaneous95": [
+          -0.040855443506470565,
+          0.009326425649327705
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-5",
+        "delta": 0.006417410714285714,
+        "simultaneous95": [
+          -0.018768929744444357,
+          0.03160375117301578
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-1",
+        "delta": -0.006696428571428571,
+        "simultaneous95": [
+          -0.03239182163307042,
+          0.018998964490213276
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-8",
+        "delta": 0.0020926339285714285,
+        "simultaneous95": [
+          -0.0251007991444112,
+          0.029286067001554054
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 111,
+    "leader": "melia",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-4",
+        "delta": -0.014927455357142858,
+        "simultaneous95": [
+          -0.03767719046301048,
+          0.007822279748724766
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.018694196428571428,
+        "simultaneous95": [
+          -0.04176603483304449,
+          0.004377641975901635
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-2",
+        "delta": -0.0087890625,
+        "simultaneous95": [
+          -0.029691539409208927,
+          0.012113414409208927
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-7",
+        "delta": -0.014927455357142858,
+        "simultaneous95": [
+          -0.037348411488087985,
+          0.007493500773802271
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  },
+  {
+    "batch": 112,
+    "leader": "perseus",
+    "accepted": false,
+    "selectedCandidate": null,
+    "candidates": [
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "ppo-6",
+        "delta": -0.008649553571428572,
+        "simultaneous95": [
+          -0.03319483015286229,
+          0.015895723010005147
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      },
+      {
+        "selected": "incumbent",
+        "delta": 0.0,
+        "simultaneous95": [
+          0.0,
+          0.0
+        ],
+        "accepted": false
+      }
+    ]
+  }
+]

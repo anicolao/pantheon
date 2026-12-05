@@ -1,0 +1,19 @@
+{
+  "games": 28000,
+  "allReconstructed": true,
+  "checks": [
+    "results table equals replay record",
+    "seed identity",
+    "leaders",
+    "starting seat",
+    "finished phase",
+    "equal turns",
+    "score",
+    "turns",
+    "win share",
+    "complete standings"
+  ],
+  "replayHashesSHA256": "f42d41988822a72bca1235a19f7188c94dfefbf4a3c58da5d7a49571ece4e511",
+  "auditSourceSHA256": "b5d48dd094a2a004de248ab70fa44cbe417a4a3eca00f16feef2abe7908e8b71",
+  "protocolSHA256": "b046c4dc54278a3c2c0076c4dbd7347db6490dc0bdd309fec4c5cce4ee91bb40"
+}

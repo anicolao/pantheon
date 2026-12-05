@@ -1,3 +1,4 @@
+import {runHistoricalExperiment} from './historical-rules';
 import {expect,test} from 'bun:test';
 import {readFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
@@ -45,7 +46,7 @@ test('End Game off reproduces all previous parent/thinning matchups',()=>{
  for(const first of Object.keys(baseProfiles))for(const second of Object.keys(baseProfiles)){
   const saved=JSON.parse(gunzipSync(readFileSync('balance-results/base-thinning-v1/replays/0-'+first+'-'+second+'.json.gz')).toString());
   const options={...saved.options,profiles:saved.options.profiles.map((p:Profile)=>({...p,endGame:false}))};
-  const next=runExperiment(options);expect(next.events).toEqual(saved.events);
+  const next=runHistoricalExperiment(options);expect(next.events).toEqual(saved.events);
   expect({...next.result,profiles:saved.result.profiles}).toEqual(saved.result);
  }
 },180000);

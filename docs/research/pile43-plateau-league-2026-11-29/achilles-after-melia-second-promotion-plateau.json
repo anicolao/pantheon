@@ -1,0 +1,106 @@
+{
+  "batch": 59,
+  "leader": "achilles",
+  "actorSHA256": "a8fbb2a2fe7043881080fd6e9452c0dbbc290ff54a9d74341815e76f9a70dc2a",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-4",
+      "delta": 0.005161830357142857,
+      "simultaneous95": [
+        -0.01334451879781854,
+        0.023668179512104252
+      ],
+      "accepted": false,
+      "baselineShare": 0.4605189732142857,
+      "candidateShare": 0.46568080357142855
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-5",
+      "delta": 0.003627232142857143,
+      "simultaneous95": [
+        -0.015072384230058005,
+        0.022326848515772293
+      ],
+      "accepted": false,
+      "baselineShare": 0.44893973214285715,
+      "candidateShare": 0.4525669642857143
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-8",
+      "delta": -0.00027901785714285713,
+      "simultaneous95": [
+        -0.019615506922364526,
+        0.019057471208078814
+      ],
+      "accepted": false,
+      "baselineShare": 0.45340401785714285,
+      "candidateShare": 0.453125
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.4517299107142857,
+      "candidateShare": 0.4517299107142857
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-2",
+      "delta": 0.0029296875,
+      "simultaneous95": [
+        -0.012825049148833867,
+        0.018684424148833867
+      ],
+      "accepted": false,
+      "baselineShare": 0.46595982142857145,
+      "candidateShare": 0.46888950892857145
+    },
+    {
+      "candidate": 6,
+      "selected": "incumbent",
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "accepted": false,
+      "baselineShare": 0.4722377232142857,
+      "candidateShare": 0.4722377232142857
+    },
+    {
+      "candidate": 7,
+      "selected": "ppo-2",
+      "delta": -0.006975446428571429,
+      "simultaneous95": [
+        -0.024679082129753324,
+        0.010728189272610468
+      ],
+      "accepted": false,
+      "baselineShare": 0.4644252232142857,
+      "candidateShare": 0.4574497767857143
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-4",
+      "delta": -0.006138392857142857,
+      "simultaneous95": [
+        -0.023342827548897244,
+        0.011066041834611531
+      ],
+      "accepted": false,
+      "baselineShare": 0.45731026785714285,
+      "candidateShare": 0.451171875
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 14,
+  "gamesPerSample": 3584,
+  "decision": "No profile passed corrected confirmation; retain batch 50 Achilles."
+}

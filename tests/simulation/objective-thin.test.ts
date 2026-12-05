@@ -49,7 +49,7 @@ test('tools compete for purchases, decline redundant capacity, and retain parent
   expect(objectiveToolPremium(covered,family,'seed-keeper')).toBeLessThan(objectiveToolPremium(dirty,family,'seed-keeper'));
   const clean=view({talent:3,'sacred-academy':3});
   expect(objectiveToolPremium(clean,family,'seed-keeper')).toBe(0);
-  const buy=view();buy.phase='buys';buy.resources.coins=8;
+  const buy=view();buy.phase='buys';buy.resources.coins=8;buy.supply.acropolis=1; // A concrete ending opportunity: both policies retain point scoring.
   expect(strategyCommand(buy,profile(family,true))).toEqual(strategyCommand(buy,profile(family,false)));
   if(family==='treasure')expect(strategyCommand(buy,profile(family,true))).toMatchObject({cardId:'acropolis'});
  }

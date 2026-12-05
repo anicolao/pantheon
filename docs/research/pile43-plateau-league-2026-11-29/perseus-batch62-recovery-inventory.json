@@ -1,0 +1,528 @@
+[
+  {
+    "candidate": "candidate-1",
+    "checkpoints": [
+      {
+        "file": "incumbent.zip",
+        "sha256": "0b511f36c7f36fe11728ac1ed0644f989c2432c911794bdf9c317416c453e50f",
+        "steps": 0
+      },
+      {
+        "file": "ppo-1.zip",
+        "sha256": "0c2fc584de7809e435734946b7a64fe7e874aebf89fcfc2a389980875f5827e7",
+        "steps": 262144
+      },
+      {
+        "file": "ppo-2.zip",
+        "sha256": "dff3fc3b00fb3739b5f85e963a0f2ee9e72ecb3f0ac5594fc658cd7f1a44434c",
+        "steps": 524288
+      },
+      {
+        "file": "ppo-3.zip",
+        "sha256": "dc7b13bf69932ffe4472de8ab440a28b5b8948be2c0fe5aabe2a4c8ef2107e30",
+        "steps": 786432
+      },
+      {
+        "file": "ppo-4.zip",
+        "sha256": "aea722cc6f1520889841c63c9e9404d4d696b0599e576a13b95fce3200d106d6",
+        "steps": 1048576
+      },
+      {
+        "file": "ppo-5.zip",
+        "sha256": "8729ca316962dc9a6600b1e6e7c23feb4efc79904a36d08e22db3eea30c0b979",
+        "steps": 1310720
+      }
+    ],
+    "completeScreens": [
+      {
+        "file": "incumbent-screen.json",
+        "games": 896,
+        "sha256": "5fbd2ea6baa78e8e3ff0fdf222befcc735e95ed5752916f17c4d62edb1a76ea2"
+      },
+      {
+        "file": "ppo-1-screen.json",
+        "games": 896,
+        "sha256": "55979f124746e8920c8f66b290ee50ea5047093ab87cb965d0932d2f57f29d89"
+      },
+      {
+        "file": "ppo-2-screen.json",
+        "games": 896,
+        "sha256": "e0675dad509cabb4f3ea5d3f9e3e7053c57c429d73dcc6c157ae2dda2d7af308"
+      },
+      {
+        "file": "ppo-3-screen.json",
+        "games": 896,
+        "sha256": "4109dcf99c7825145775a43cd456a7e74ec2d8a2224c76ab277edd986639d6d2"
+      },
+      {
+        "file": "ppo-4-screen.json",
+        "games": 896,
+        "sha256": "0e95d6be3822e8aab9c9f3dd3b68bea054b23392c37437d5412c0be5059ecd2f"
+      },
+      {
+        "file": "ppo-5-screen.json",
+        "games": 896,
+        "sha256": "e4b76ada173e20afc9189bfb8fc54e89105d1374c7dd2128f1333107cd3815ef"
+      }
+    ]
+  },
+  {
+    "candidate": "candidate-2",
+    "checkpoints": [
+      {
+        "file": "incumbent.zip",
+        "sha256": "65c61c7b8be476849b97add5a14a7d0e637744b18c9e02ff7d02eee3ca29e967",
+        "steps": 0
+      },
+      {
+        "file": "ppo-1.zip",
+        "sha256": "fc42d3fde5533f0d2ddce0f4d8a78921a03b9c6fdd16487c1a1799884ce212bb",
+        "steps": 262144
+      },
+      {
+        "file": "ppo-2.zip",
+        "sha256": "fd895a7fd414bc83df69687c65a639ba7f16c6358c8c888fd3efaa7bceea5892",
+        "steps": 524288
+      },
+      {
+        "file": "ppo-3.zip",
+        "sha256": "2e2176ea0e38b2e10aec49dcd6fd43c787148c439a104f8e91f066e5edfc0cf5",
+        "steps": 786432
+      },
+      {
+        "file": "ppo-4.zip",
+        "sha256": "fc2d8038bf1ed6b5d18aa23d8bce7f975ac4889ebb0c9f02fe47204c3a543846",
+        "steps": 1048576
+      },
+      {
+        "file": "ppo-5.zip",
+        "sha256": "36da73bd1798aa9d1fd35aa997ba0c6d6831f45191d1fa9a5630636a9b58214c",
+        "steps": 1310720
+      }
+    ],
+    "completeScreens": [
+      {
+        "file": "incumbent-screen.json",
+        "games": 896,
+        "sha256": "02c1dde617f8066c50e2f4c129bfc5ac50893b0784546753619eaa380ec263dd"
+      },
+      {
+        "file": "ppo-1-screen.json",
+        "games": 896,
+        "sha256": "af44a62a0a7015ab9f9e95ae6149c7b76aa7276777581e615301e10eef4362f1"
+      },
+      {
+        "file": "ppo-2-screen.json",
+        "games": 896,
+        "sha256": "ccec6c59ac24bb44e420c4b5eeb93c3ca8afa017ef0dd8a068161e4351ef0b6e"
+      },
+      {
+        "file": "ppo-3-screen.json",
+        "games": 896,
+        "sha256": "22dc7fc92fc9009c8abc7e16a266d85b7fd84643546c9104657a165fff3a05e9"
+      },
+      {
+        "file": "ppo-4-screen.json",
+        "games": 896,
+        "sha256": "da21b5dd82f02a9df3d8e63adb51f91db473d318ebdf02060a58fdf718904214"
+      },
+      {
+        "file": "ppo-5-screen.json",
+        "games": 896,
+        "sha256": "c2369054f9cb11bb4bc62263f35bc82be95a2f0fb0d1471c4233bd55d25baa27"
+      }
+    ]
+  },
+  {
+    "candidate": "candidate-3",
+    "checkpoints": [
+      {
+        "file": "incumbent.zip",
+        "sha256": "03c46800f8759e70198a2736c3d981831b56f8005a5ca79c643564bd5ffaafec",
+        "steps": 0
+      },
+      {
+        "file": "ppo-1.zip",
+        "sha256": "51ac986560afc920e0f3a584cf1e8cd441d3fffc951c5502902323f417fbbb7c",
+        "steps": 262144
+      },
+      {
+        "file": "ppo-2.zip",
+        "sha256": "b4a9ef7d1ff5156b60bf344d1d60ecdd3a9f086e4e347a4f34f81136f657797e",
+        "steps": 524288
+      },
+      {
+        "file": "ppo-3.zip",
+        "sha256": "80e48fb2bb03885cb46d3d1c1e4524e48d4d692dfa1ad885ebf33fb4b2a3a62d",
+        "steps": 786432
+      },
+      {
+        "file": "ppo-4.zip",
+        "sha256": "f9268e146db8372021b38fdc6e679538653fc42496750a0ef4c9098b20f556bb",
+        "steps": 1048576
+      },
+      {
+        "file": "ppo-5.zip",
+        "sha256": "f9f5a9ed7b15284c9de6b94949a4f46eae085e40425256ed47d5faef3fb336f1",
+        "steps": 1310720
+      }
+    ],
+    "completeScreens": [
+      {
+        "file": "incumbent-screen.json",
+        "games": 896,
+        "sha256": "2e8caabac5dcdfeeb3ad7cbb53dc021a16c7c40f7661393144de869fe8b75c59"
+      },
+      {
+        "file": "ppo-1-screen.json",
+        "games": 896,
+        "sha256": "7a315f63f09d748b4122d2c6680839a3d00c013d721f72a41315a7fb7970f11f"
+      },
+      {
+        "file": "ppo-2-screen.json",
+        "games": 896,
+        "sha256": "4acd6fef69365d307cac5d23c9ab2fc4fae806dab4af3b3044f5ceef6c98edc0"
+      },
+      {
+        "file": "ppo-3-screen.json",
+        "games": 896,
+        "sha256": "291082ff57f98962c9f111c1170d404fec8101c4e745c9dae92b12449fc0a298"
+      },
+      {
+        "file": "ppo-4-screen.json",
+        "games": 896,
+        "sha256": "27f3f7452bf002bb972b5b92733be1744ff38319494b3e88a883ee77814c9a26"
+      },
+      {
+        "file": "ppo-5-screen.json",
+        "games": 896,
+        "sha256": "02adbc96e5f3d79ba5821f0191afabebc0922e8b09e7c3415166ce25b946a25f"
+      }
+    ]
+  },
+  {
+    "candidate": "candidate-4",
+    "checkpoints": [
+      {
+        "file": "incumbent.zip",
+        "sha256": "3995981e5a0a24d330f7664529459577e5fa564a64ad7e0aba76fe349b2b5481",
+        "steps": 0
+      },
+      {
+        "file": "ppo-1.zip",
+        "sha256": "fbfc64272d0b00b47eeead5163aa2dcbb5a0f585474b727a59e811ec782426b4",
+        "steps": 262144
+      },
+      {
+        "file": "ppo-2.zip",
+        "sha256": "6998621e84639f253283fe08d3af80cb29a8d6dcd019670893940659087615b9",
+        "steps": 524288
+      },
+      {
+        "file": "ppo-3.zip",
+        "sha256": "f4ac2ab680537acfc7b6615826b996419064c41317291745eabd6c4c09033b3c",
+        "steps": 786432
+      },
+      {
+        "file": "ppo-4.zip",
+        "sha256": "db7e6a31febf3bbb925f2c4e023d120c24736f1486d97d359992aa43e2f95123",
+        "steps": 1048576
+      },
+      {
+        "file": "ppo-5.zip",
+        "sha256": "758b15f5b122c6091a68a6ba0881a10338f7bcdab1642f3abfdecbfc7842d4e0",
+        "steps": 1310720
+      }
+    ],
+    "completeScreens": [
+      {
+        "file": "incumbent-screen.json",
+        "games": 896,
+        "sha256": "46bd0ce107283036936782d05f9f981735aee2d3c469d8d767da6ed507ef49a9"
+      },
+      {
+        "file": "ppo-1-screen.json",
+        "games": 896,
+        "sha256": "bea428c96347242c2882b289aea5dcb4a7582348f52cb2520a59256a57e2188a"
+      },
+      {
+        "file": "ppo-2-screen.json",
+        "games": 896,
+        "sha256": "1b991d0a55d88b16c4d68aa4e7b52e31101382954a94a7c17ac9c402765d036c"
+      },
+      {
+        "file": "ppo-3-screen.json",
+        "games": 896,
+        "sha256": "2f542c6bedcea66d46246d6d4afcbc70b1f1f50b1b5c3437e0809260a3883ef3"
+      },
+      {
+        "file": "ppo-4-screen.json",
+        "games": 896,
+        "sha256": "a9d8361a19ac598815b8c9d9db4307f74a92d77bc5107d662c0d865ecc29f666"
+      }
+    ]
+  },
+  {
+    "candidate": "candidate-5",
+    "checkpoints": [
+      {
+        "file": "incumbent.zip",
+        "sha256": "0e661bb7ab2bbe5762e62b97777743c6848c05b7edab3eeef7d858f5fee5f02b",
+        "steps": 0
+      },
+      {
+        "file": "ppo-1.zip",
+        "sha256": "bff2b60e9f0beb986704e0bb5e05e5add7c097c8247f8184c8b46b0d7eafaa83",
+        "steps": 262144
+      },
+      {
+        "file": "ppo-2.zip",
+        "sha256": "f7732bc1030edd7255a20c1693fa9947316532c3d9bfc21b9a8c1f7b9ce8483f",
+        "steps": 524288
+      },
+      {
+        "file": "ppo-3.zip",
+        "sha256": "13bb17c74f8641255143531ffd2a40d76ab4dfbd9a3e7e2acd74532a455912da",
+        "steps": 786432
+      },
+      {
+        "file": "ppo-4.zip",
+        "sha256": "58fbde229cbe64ae157614f3e12a4909617fd1868a08660027c289760d3f2de0",
+        "steps": 1048576
+      },
+      {
+        "file": "ppo-5.zip",
+        "sha256": "a1fbd159b2c0f455974f0558bafdd8c9cfc9b429b4476af5212003521b5c4fda",
+        "steps": 1310720
+      }
+    ],
+    "completeScreens": [
+      {
+        "file": "incumbent-screen.json",
+        "games": 896,
+        "sha256": "b9a0e0524d7c91437bd603c087bb4859175061fafb630022176cdf340e400f06"
+      },
+      {
+        "file": "ppo-1-screen.json",
+        "games": 896,
+        "sha256": "37e010a08f1fee8d9bae408ffd9003b8647173a5377960f9d855cf4dc8c810cd"
+      },
+      {
+        "file": "ppo-2-screen.json",
+        "games": 896,
+        "sha256": "df436b41aff3139c5aab6fc5ee02573ef8c54734e7f49cc6a1a534c394c23de1"
+      },
+      {
+        "file": "ppo-3-screen.json",
+        "games": 896,
+        "sha256": "da720362dce501e78155a15d695b9e582bdbbebc3f11a138802db01592f60b0c"
+      },
+      {
+        "file": "ppo-4-screen.json",
+        "games": 896,
+        "sha256": "8ee19522dde78fdc4638c814703dc7f5e4011478cfb33ac237f9a783ebe63138"
+      },
+      {
+        "file": "ppo-5-screen.json",
+        "games": 896,
+        "sha256": "99e4b7d36952c5fbcc7167f48fc7eef59a69103ddcc8e979228aeceffe54d0b5"
+      }
+    ]
+  },
+  {
+    "candidate": "candidate-6",
+    "checkpoints": [
+      {
+        "file": "incumbent.zip",
+        "sha256": "5ef970b75f7973839168c0210813d0656f727eb36554d4b903289144ca057082",
+        "steps": 0
+      },
+      {
+        "file": "ppo-1.zip",
+        "sha256": "e2043b77f8631e5d6b29e392df1665f1d7ad6a5b810b27db072b13d0acb75bf1",
+        "steps": 262144
+      },
+      {
+        "file": "ppo-2.zip",
+        "sha256": "d913ede183a415809eb373e123e132350ba7d15da8653e9a8de090f8cb4a966a",
+        "steps": 524288
+      },
+      {
+        "file": "ppo-3.zip",
+        "sha256": "9429fc6e89733fdccf9c1fd5b1fa8d687bd1049005e5bda12fcbc8d872e02a45",
+        "steps": 786432
+      },
+      {
+        "file": "ppo-4.zip",
+        "sha256": "374da1fc286314347a310ec64097e515b3b391e29aefcb054f1d038f758863e6",
+        "steps": 1048576
+      },
+      {
+        "file": "ppo-5.zip",
+        "sha256": "3593826b809af7b5a70b83f0ba6d3787233907d4841aaf625cd2ccd09a256a05",
+        "steps": 1310720
+      }
+    ],
+    "completeScreens": [
+      {
+        "file": "incumbent-screen.json",
+        "games": 896,
+        "sha256": "72f9fcb7c3a593e731ff7fb89a16a004e44e1baf9d0409b331562c5c5d63bb68"
+      },
+      {
+        "file": "ppo-1-screen.json",
+        "games": 896,
+        "sha256": "27a4683e1f72591d0721d6f1ae99c2e593015c4165356df232a47bb2c588c8bb"
+      },
+      {
+        "file": "ppo-2-screen.json",
+        "games": 896,
+        "sha256": "4ec4f26bf5a444318b9dfb41742188b882c346dd238a970d7dd8f5c79590145d"
+      },
+      {
+        "file": "ppo-3-screen.json",
+        "games": 896,
+        "sha256": "7a2e5d06dd3f167b8e3a58fca35a8e03e734a213ac82d5ba5332fa94bf27df72"
+      },
+      {
+        "file": "ppo-4-screen.json",
+        "games": 896,
+        "sha256": "843ae5f7cdc024e0d1af6308d8048ef556c6eec92369a6a33abacd1b92f826ab"
+      },
+      {
+        "file": "ppo-5-screen.json",
+        "games": 896,
+        "sha256": "94095dff2eb1bc9a083bf38e5721418a509ee6e3ab9023df00a072094a674626"
+      }
+    ]
+  },
+  {
+    "candidate": "candidate-7",
+    "checkpoints": [
+      {
+        "file": "incumbent.zip",
+        "sha256": "007a0799d81ebc8cbe12d6a6334442ede7ab7140cafa466f528b8db6baf62dad",
+        "steps": 0
+      },
+      {
+        "file": "ppo-1.zip",
+        "sha256": "7d803540e3934dafb4f70bcb34fc70f432ad507d9b6dcdbc7f8905aadbf55719",
+        "steps": 262144
+      },
+      {
+        "file": "ppo-2.zip",
+        "sha256": "934e9196d9ddc1407328259dee0c83d1552507f91e33bf31c07adee140f10b5c",
+        "steps": 524288
+      },
+      {
+        "file": "ppo-3.zip",
+        "sha256": "3665e8aad977da68a16619ee651037cdf94e88e4303cec8d80a390a6cd94fb30",
+        "steps": 786432
+      },
+      {
+        "file": "ppo-4.zip",
+        "sha256": "e50fa2dd483dbdaa96424b75a2fb85c2dc6aeb1c9b1672580b5ad860397fc73e",
+        "steps": 1048576
+      },
+      {
+        "file": "ppo-5.zip",
+        "sha256": "02c6ff26e0f5d53b56875e4c94a546c00d2f0f148de30231d0f223eb6e7674a0",
+        "steps": 1309928
+      }
+    ],
+    "completeScreens": [
+      {
+        "file": "incumbent-screen.json",
+        "games": 896,
+        "sha256": "b759074d763eae42d50993a91136a6d6be1c0954e720ffed7207025b5baf809c"
+      },
+      {
+        "file": "ppo-1-screen.json",
+        "games": 896,
+        "sha256": "554fd08176bcb404b725930122715f19ad20f8e5cceacf45287d6d606eedbf81"
+      },
+      {
+        "file": "ppo-2-screen.json",
+        "games": 896,
+        "sha256": "9acfbb1839c91baa1683be83568a9c4687ccde269ed56ba0ddada4eec2dba32c"
+      },
+      {
+        "file": "ppo-3-screen.json",
+        "games": 896,
+        "sha256": "8bcff1f48360675e4be256567c53fe6f4df75f5fef4e10ae17b07faed536d97f"
+      },
+      {
+        "file": "ppo-4-screen.json",
+        "games": 896,
+        "sha256": "b3f1aecebe87c6f46455f45a5136ac66ba3d8de829816596e99119b24d9a341e"
+      }
+    ]
+  },
+  {
+    "candidate": "candidate-8",
+    "checkpoints": [
+      {
+        "file": "incumbent.zip",
+        "sha256": "d01ea28a3ae1f9072ae139e72357363a59166cd60af2e1df468112c04215c0fd",
+        "steps": 0
+      },
+      {
+        "file": "ppo-1.zip",
+        "sha256": "7ac044048700447514f23e29f36f4f945ffcceffa7630239a9297601c21d681c",
+        "steps": 262144
+      },
+      {
+        "file": "ppo-2.zip",
+        "sha256": "fb27335d0ab9c57e5a8e91133dfaaa288086d5ae3cce380af0c1f83702a25b86",
+        "steps": 524288
+      },
+      {
+        "file": "ppo-3.zip",
+        "sha256": "a5258e2f01ba0a78ef8b9959a00e63a83f6a7946c251fca48e30d5fc1e0b7606",
+        "steps": 786432
+      },
+      {
+        "file": "ppo-4.zip",
+        "sha256": "621a9323e58d96e185c4eb0d89f3116f27a39e6b6616ed12e905cfe69cbac8e6",
+        "steps": 1048576
+      },
+      {
+        "file": "ppo-5.zip",
+        "sha256": "36b6555128d8b04adc306c47b32b968036cec720a2e36676001d32c84ccb50d8",
+        "steps": 1310720
+      }
+    ],
+    "completeScreens": [
+      {
+        "file": "incumbent-screen.json",
+        "games": 896,
+        "sha256": "49740467268fd84fa8c3ca93ca08bcf7aa95a276bbf1253c716d85f1d53116ed"
+      },
+      {
+        "file": "ppo-1-screen.json",
+        "games": 896,
+        "sha256": "08d2ca0b3ef2cf46ccd65c414732d04902f351dad9c78d0cdc0de4703588a7cd"
+      },
+      {
+        "file": "ppo-2-screen.json",
+        "games": 896,
+        "sha256": "75c13f8ac067d7cda2863699efc8f6100c63281b70c8c339a75e72511846b9f9"
+      },
+      {
+        "file": "ppo-3-screen.json",
+        "games": 896,
+        "sha256": "438a1109026e89f609e638536e0f3fcf89ce87f420fcfe1f03058b1a7b277f2e"
+      },
+      {
+        "file": "ppo-4-screen.json",
+        "games": 896,
+        "sha256": "dce8c3ef5ea9ea5e0790089e34a9c73f90a057a7adf4ca19c7966a9f758daf6f"
+      },
+      {
+        "file": "ppo-5-screen.json",
+        "games": 896,
+        "sha256": "5f7959a851aa10ccd124ca273070c426ec294522ca3d943b13646cb21f41bca3"
+      }
+    ]
+  }
+]

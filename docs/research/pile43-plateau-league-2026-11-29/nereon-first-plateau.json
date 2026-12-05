@@ -1,0 +1,106 @@
+{
+  "batch": 28,
+  "leader": "nereon",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.00013950892857142856,
+      "simultaneous95": [
+        -0.02338430526777253,
+        0.023105287410629675
+      ],
+      "baselineShare": 0.5266462053571429,
+      "candidateShare": 0.5265066964285714
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5196707589285714,
+      "candidateShare": 0.5196707589285714
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": -0.028041294642857144,
+      "simultaneous95": [
+        -0.051792497022588486,
+        -0.004290092263125801
+      ],
+      "baselineShare": 0.5311104910714286,
+      "candidateShare": 0.5030691964285714
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": -0.020647321428571428,
+      "simultaneous95": [
+        -0.04605513028245511,
+        0.0047604874253122514
+      ],
+      "baselineShare": 0.5272042410714286,
+      "candidateShare": 0.5065569196428571
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": 0.009207589285714286,
+      "simultaneous95": [
+        -0.014387128002751234,
+        0.032802306574179804
+      ],
+      "baselineShare": 0.5192522321428571,
+      "candidateShare": 0.5284598214285714
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5140904017857143,
+      "candidateShare": 0.5140904017857143
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5239955357142857,
+      "candidateShare": 0.5239955357142857
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5237165178571429,
+      "candidateShare": 0.5237165178571429
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 12,
+  "gamesPerSample": 3584,
+  "actorSHA256": "ecc6f927cae1bd93b89652c336c5ff8f240d10d7d0719ae8b8a146c980be3845",
+  "decision": "No profile passed corrected confirmation; retain promoted Nereon and continue with the weakest unchecked leader."
+}

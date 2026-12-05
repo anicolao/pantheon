@@ -1,0 +1,104 @@
+{
+  "batch": 3,
+  "leader": "perseus",
+  "results": [
+    {
+      "candidate": "candidate-1",
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.023018973214285716,
+      "simultaneous95": [
+        -0.003614350009957055,
+        0.04965229643852849
+      ],
+      "baselineShare": 0.4146205357142857,
+      "candidateShare": 0.43763950892857145
+    },
+    {
+      "candidate": "candidate-2",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.42494419642857145,
+      "candidateShare": 0.42494419642857145
+    },
+    {
+      "candidate": "candidate-3",
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": -0.016322544642857144,
+      "simultaneous95": [
+        -0.04081290807427088,
+        0.008167818788556595
+      ],
+      "baselineShare": 0.41964285714285715,
+      "candidateShare": 0.4033203125
+    },
+    {
+      "candidate": "candidate-4",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.42020089285714285,
+      "candidateShare": 0.42020089285714285
+    },
+    {
+      "candidate": "candidate-5",
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": -0.0030691964285714285,
+      "simultaneous95": [
+        -0.027578484578207774,
+        0.021440091721064918
+      ],
+      "baselineShare": 0.4165736607142857,
+      "candidateShare": 0.4135044642857143
+    },
+    {
+      "candidate": "candidate-6",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.4164341517857143,
+      "candidateShare": 0.4164341517857143
+    },
+    {
+      "candidate": "candidate-7",
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.41782924107142855,
+      "candidateShare": 0.41782924107142855
+    },
+    {
+      "candidate": "candidate-8",
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": 0.008370535714285714,
+      "simultaneous95": [
+        -0.016317097120437052,
+        0.03305816854900848
+      ],
+      "baselineShare": 0.41476004464285715,
+      "candidateShare": 0.42313058035714285
+    }
+  ],
+  "nextLeader": "theseus",
+  "meaning": "No significant improvement detected against current field; any later promotion clears this plateau mark."
+}

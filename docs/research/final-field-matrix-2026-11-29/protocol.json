@@ -1,0 +1,162 @@
+{
+  "manifest": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/final-field-matrix-20261129/field.json",
+  "manifestSHA256": "e6eaa6674bc540e493b767a9059a87d0b2a6e28e67b98b4aa5e9357c5bf32405",
+  "gamesPerPair": 1000,
+  "workers": 16,
+  "prefix": "final-field-stillness-audit-20261129-v1",
+  "pairs": [
+    {
+      "a": "echo",
+      "b": "thaleia",
+      "pair": "echo--thaleia"
+    },
+    {
+      "a": "echo",
+      "b": "nereon",
+      "pair": "echo--nereon"
+    },
+    {
+      "a": "echo",
+      "b": "melia",
+      "pair": "echo--melia"
+    },
+    {
+      "a": "echo",
+      "b": "doreios",
+      "pair": "echo--doreios"
+    },
+    {
+      "a": "echo",
+      "b": "theseus",
+      "pair": "echo--theseus"
+    },
+    {
+      "a": "echo",
+      "b": "achilles",
+      "pair": "echo--achilles"
+    },
+    {
+      "a": "echo",
+      "b": "perseus",
+      "pair": "echo--perseus"
+    },
+    {
+      "a": "thaleia",
+      "b": "nereon",
+      "pair": "thaleia--nereon"
+    },
+    {
+      "a": "thaleia",
+      "b": "melia",
+      "pair": "thaleia--melia"
+    },
+    {
+      "a": "thaleia",
+      "b": "doreios",
+      "pair": "thaleia--doreios"
+    },
+    {
+      "a": "thaleia",
+      "b": "theseus",
+      "pair": "thaleia--theseus"
+    },
+    {
+      "a": "thaleia",
+      "b": "achilles",
+      "pair": "thaleia--achilles"
+    },
+    {
+      "a": "thaleia",
+      "b": "perseus",
+      "pair": "thaleia--perseus"
+    },
+    {
+      "a": "nereon",
+      "b": "melia",
+      "pair": "nereon--melia"
+    },
+    {
+      "a": "nereon",
+      "b": "doreios",
+      "pair": "nereon--doreios"
+    },
+    {
+      "a": "nereon",
+      "b": "theseus",
+      "pair": "nereon--theseus"
+    },
+    {
+      "a": "nereon",
+      "b": "achilles",
+      "pair": "nereon--achilles"
+    },
+    {
+      "a": "nereon",
+      "b": "perseus",
+      "pair": "nereon--perseus"
+    },
+    {
+      "a": "melia",
+      "b": "doreios",
+      "pair": "melia--doreios"
+    },
+    {
+      "a": "melia",
+      "b": "theseus",
+      "pair": "melia--theseus"
+    },
+    {
+      "a": "melia",
+      "b": "achilles",
+      "pair": "melia--achilles"
+    },
+    {
+      "a": "melia",
+      "b": "perseus",
+      "pair": "melia--perseus"
+    },
+    {
+      "a": "doreios",
+      "b": "theseus",
+      "pair": "doreios--theseus"
+    },
+    {
+      "a": "doreios",
+      "b": "achilles",
+      "pair": "doreios--achilles"
+    },
+    {
+      "a": "doreios",
+      "b": "perseus",
+      "pair": "doreios--perseus"
+    },
+    {
+      "a": "theseus",
+      "b": "achilles",
+      "pair": "theseus--achilles"
+    },
+    {
+      "a": "theseus",
+      "b": "perseus",
+      "pair": "theseus--perseus"
+    },
+    {
+      "a": "achilles",
+      "b": "perseus",
+      "pair": "achilles--perseus"
+    }
+  ],
+  "sourceHashes": {
+    "scripts/rl/expansion/matrix.ts": "5ac64e41a8067570d177565a42290e45175371685d9bd464e84a30687b54a0e4",
+    "scripts/rl/expansion/environment.ts": "28157c11f103c987bc32227fd91afe2e5231eed40ba43c9a4ea27b17fc9a7398",
+    "scripts/rl/expansion/league_environment.ts": "38bfb1bcecb314e8314d897b25d67bb7b0e34aef7c114fa6b1edf643a8fa4ce8",
+    "scripts/rl/expansion/schema.ts": "5a83885bd2ca9dda755c13c233e6a5f3853eab5e7d36b248e0d91b5f4475649b",
+    "src/lib/bots/expansion-schema.ts": "2659a9b641e0c5dc5b678b423e7015c5e6ef9f2f94c5da36af431cd4b2f8c1dc",
+    "src/lib/bots/deploy-schema.ts": "420d596cd156df004268910fa571c929c5006410a370d9a482d3d2208a47ced3",
+    "src/lib/bots/rl-runtime.ts": "6e51e9064b6c2d9feeaa97ea5bf5fccbc0a445aad1597fe466a324ffadd31e6e",
+    "src/lib/game/actions.ts": "227240fc2563e72518b16b0ac1f6a4cc42e3ee9a72d1919d854f93bf386d7d36",
+    "src/lib/game/setup.ts": "ffce21396805c5e782182fa807bfa8406401de17a1b91aa0ebaf9c7fea175b63",
+    "src/lib/game/cards.ts": "e3d8ded026328091551fa57a49aa03d6ce87a1a1fd9474f7fac7bf436c83c536",
+    "src/lib/game/expansion-cards.ts": "0a6c5de6c8fbada33529995bae2e9bdf89bb95932bbc0e0d29bbf933880f3f18"
+  }
+}

@@ -1,3 +1,4 @@
+import {runHistoricalExperiment} from './historical-rules';
 import {test,expect} from 'bun:test';
 import {setupExperiment,runExperiment} from '../../scripts/balance/experiment';
 import {activePlayer} from '../../src/lib/game/actions';
@@ -61,7 +62,7 @@ test('no retained plan crosses decisions',()=>{
 test('v18 controls exactly replay pre-planner Money and Engine',()=>{
  for(const first of ['treasure','engine']){
   const saved=JSON.parse(gunzipSync(readFileSync('balance-results/effective-validation-v3/replays/0-'+first+'@raw-'+first+'@raw.json.gz')).toString());
-  expect(runExperiment({...saved.options,profiles:[v18BaseProfiles[first],v18BaseProfiles[first]]})).toEqual({result:{...saved.result,profiles:[v18BaseProfiles[first],v18BaseProfiles[first]]},events:saved.events});
+  expect(runHistoricalExperiment({...saved.options,profiles:[v18BaseProfiles[first],v18BaseProfiles[first]]})).toEqual({result:{...saved.result,profiles:[v18BaseProfiles[first],v18BaseProfiles[first]]},events:saved.events});
  }
 },180000);
 

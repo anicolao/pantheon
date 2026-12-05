@@ -20,8 +20,8 @@ Prepare the following cards. Starting cards are separate from the listed supply 
 | Talent supply | 20 |
 | Hamlet supply | 3 per player: 6 / 9 / 12 for 2 / 3 / 4 players |
 | Polis supply | 3 per player: 6 / 9 / 12 for 2 / 3 / 4 players |
-| Acropolis supply | 3 per player: 6 / 9 / 12 for 2 / 3 / 4 players |
-| Each of the 12 Action cards in section 8 | 4 per player: 8 / 12 / 16 of each for 2 / 3 / 4 players |
+| Acropolis supply | 4 per player: 8 / 12 / 16 for 2 / 3 / 4 players |
+| Each of the 12 Action cards in section 8 | 3 per player: 6 / 9 / 12 of each for 2 / 3 / 4 players |
 | Unique starting Temples | 4, one per leader; no supply pile |
 | Unique leaders | 4, one of each in section 9 |
 | God event cards | 4, one of each in section 10 |
@@ -125,7 +125,7 @@ The three starting Hamlets score normally if still in your possession at the end
 
 ## 8. Action supply
 
-Use four copies per player of every card below: 8 in a 2-player game, 12 in a 3-player game, or 16 in a 4-player game. All are single-type **Action** cards. Semicolons separate instructions in resolution order.
+Use three copies per player of every card below: 6 in a 2-player game, 9 in a 3-player game, or 12 in a 4-player game. All are single-type **Action** cards. Semicolons separate instructions in resolution order.
 
 | Card | God | Cost | Complete effect |
 | --- | --- | ---: | --- |
@@ -157,7 +157,7 @@ These four leaders are original mythic characters. Each has exactly one god affi
 | --- | --- | --- |
 | Thaleia, Keeper of the Owl | Athena | After you resolve the first Athena Action you play this turn, +1 Action. |
 | Nereon, Heir of the Tide | Poseidon | After you resolve the first Poseidon Action you play this turn, +1 Coin. |
-| Melia, Warden of the Fields | Demeter | After you resolve the first Demeter Action you play this turn, +1 Card. |
+| Melia, Warden of the Fields | Demeter | After you resolve the first Demeter Action you play this turn, +1 Card; discard 1 card. |
 | Doreios, Bearer of the Red Spear | Ares | After you resolve the first Ares Action you play this turn, you may trash 1 card from your hand. |
 
 “First” refers to the first matching Action actually played, not the first Action drawn or gained. A card whose own effect accomplishes nothing still triggers the leader. Doreios’s opportunity is used when it triggers, even if you choose not to trash a card; it cannot be saved for a later Ares Action.

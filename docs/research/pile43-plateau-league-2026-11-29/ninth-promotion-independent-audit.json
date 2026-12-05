@@ -1,0 +1,104 @@
+{
+  "field": "accepted after batch 23, ninth promotion",
+  "seedPrefix": "pile43-ninth-promotion-independent-20261130-v1",
+  "games": 5600,
+  "gamesPerPair": 200,
+  "pairedSeedsPerPair": 100,
+  "replayVerified": true,
+  "manifestSHA256": "02c374f1c12f384ad83991004b32c5aeecf6c64d25aa137b276f257c3563ce9b",
+  "actorSHA256": {
+    "echo": "fb9ff20c07ddacddce8016c3f0eadffd646e4e4cd850f7a7fa4e445518eaff23",
+    "thaleia": "de9f599a92f13a779b2993a7ac08e66f0251989d86174079dd3828c4ce527bb5",
+    "nereon": "fb3f76453d7e7b59b0d2be798bbf6f27ca0fd4d03083f7a764b700fe33969ed6",
+    "melia": "8c385d0eca704d1523aeb79a1f8b8d9da1fea464b49e19a2df18fac180a5c3cd",
+    "doreios": "c1de42aace5ac28ff0422749a16e310dafbe1137d901ddd3a90d1ed54567fa00",
+    "theseus": "2062d7b24db741aa091f575045cbd947eb6545845af1896a5a69bf35006c8377",
+    "achilles": "c89f16c0a585863bdd4a3fcd2667ea8eb974e2ad8aedca6224b77254cc8f9d2e",
+    "perseus": "cc8fd383d547dfc1cd3cec815ef517eda6397d30650058258248abaaa6e5bc4d"
+  },
+  "matrix": {
+    "achilles": {
+      "perseus": 0.435,
+      "doreios": 0.6025,
+      "echo": 0.45499999999999996,
+      "melia": 0.4375,
+      "nereon": 0.62,
+      "thaleia": 0.275,
+      "theseus": 0.5275000000000001
+    },
+    "perseus": {
+      "achilles": 0.565,
+      "doreios": 0.5449999999999999,
+      "echo": 0.47750000000000004,
+      "melia": 0.43000000000000005,
+      "nereon": 0.63,
+      "thaleia": 0.16000000000000003,
+      "theseus": 0.5025
+    },
+    "doreios": {
+      "achilles": 0.3975,
+      "perseus": 0.455,
+      "theseus": 0.365,
+      "echo": 0.495,
+      "melia": 0.48,
+      "nereon": 0.485,
+      "thaleia": 0.375
+    },
+    "theseus": {
+      "doreios": 0.635,
+      "echo": 0.4325,
+      "melia": 0.23750000000000004,
+      "nereon": 0.48250000000000004,
+      "thaleia": 0.18500000000000005,
+      "achilles": 0.4725,
+      "perseus": 0.4975
+    },
+    "echo": {
+      "achilles": 0.545,
+      "doreios": 0.505,
+      "melia": 0.415,
+      "nereon": 0.5225,
+      "perseus": 0.5225,
+      "thaleia": 0.495,
+      "theseus": 0.5675
+    },
+    "melia": {
+      "echo": 0.585,
+      "achilles": 0.5625,
+      "doreios": 0.52,
+      "perseus": 0.57,
+      "theseus": 0.7625,
+      "nereon": 0.5475,
+      "thaleia": 0.33499999999999996
+    },
+    "nereon": {
+      "echo": 0.47750000000000004,
+      "achilles": 0.38,
+      "doreios": 0.515,
+      "melia": 0.4525,
+      "perseus": 0.37,
+      "theseus": 0.5175,
+      "thaleia": 0.31999999999999995
+    },
+    "thaleia": {
+      "echo": 0.505,
+      "achilles": 0.725,
+      "doreios": 0.625,
+      "melia": 0.665,
+      "nereon": 0.68,
+      "perseus": 0.84,
+      "theseus": 0.815
+    }
+  },
+  "winShares": {
+    "achilles": 0.4789285714285714,
+    "perseus": 0.47285714285714286,
+    "doreios": 0.43607142857142855,
+    "theseus": 0.4203571428571429,
+    "echo": 0.5103571428571428,
+    "melia": 0.5546428571428571,
+    "nereon": 0.4332142857142857,
+    "thaleia": 0.6935714285714286
+  },
+  "purpose": "Independent descriptive audit; not used for promotion or plateau selection."
+}

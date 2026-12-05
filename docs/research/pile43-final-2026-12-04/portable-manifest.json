@@ -1,0 +1,82 @@
+{
+  "actors": {
+    "echo": {
+      "path": "src/lib/bots/models/expansion/echo.json",
+      "sha256": "4852c931930c5c08c508e06683a629213f8ba1bb74c0b1ad556d518037bdd350"
+    },
+    "thaleia": {
+      "path": "src/lib/bots/models/expansion/thaleia.json",
+      "sha256": "aeb9fc7b1ca0463a14a27d1815ba2b42cae7c9a2e99b7f0cf3985faa62147a0f"
+    },
+    "nereon": {
+      "path": "src/lib/bots/models/expansion/nereon.json",
+      "sha256": "ecc6f927cae1bd93b89652c336c5ff8f240d10d7d0719ae8b8a146c980be3845"
+    },
+    "melia": {
+      "path": "src/lib/bots/models/expansion/melia.json",
+      "sha256": "638f121bda69cb39b80fe1d9a7ae11af4f9c0739fc096935b61e229f39a2c6b9"
+    },
+    "doreios": {
+      "path": "src/lib/bots/models/expansion/doreios.json",
+      "sha256": "b55b2e0641f6284ada605db9bf5406da852846ae093424adc205c8b6f61cecbb"
+    },
+    "theseus": {
+      "path": "src/lib/bots/models/expansion/theseus.json",
+      "sha256": "2062d7b24db741aa091f575045cbd947eb6545845af1896a5a69bf35006c8377"
+    },
+    "achilles": {
+      "path": "src/lib/bots/models/expansion/achilles.json",
+      "sha256": "a8fbb2a2fe7043881080fd6e9452c0dbbc290ff54a9d74341815e76f9a70dc2a"
+    },
+    "perseus": {
+      "path": "src/lib/bots/models/expansion/perseus.json",
+      "sha256": "63a15b6911d2dfc1b8106a87f6d09d4be7b6a5832d70521509a7e4a728c73554"
+    }
+  },
+  "checkpoints": {
+    "echo": {
+      "path": "checkpoints/echo.zip",
+      "sha256": "6463fd333214ee3a3df639256bb482070322755b75ef4424cbb4caca7f2c70a9"
+    },
+    "thaleia": {
+      "path": "checkpoints/thaleia.zip",
+      "sha256": "bd3d2fc112d8c0ee6f07c5a733ee3ab7921e454afcad51d0c8ba6dc869adf66f"
+    },
+    "nereon": {
+      "path": "checkpoints/nereon.zip",
+      "sha256": "7b35ef3c6a3c61d9b3a0dc5aeda4c53d33ca27198a0a67e3fa4ced3fb5b3f2cd"
+    },
+    "melia": {
+      "path": "checkpoints/melia.zip",
+      "sha256": "f912db43931ebffe49105eb72fa557436f080c73651f9c74fd8e76b26d171cfc"
+    },
+    "doreios": {
+      "path": "checkpoints/doreios.zip",
+      "sha256": "f7cb6d120568741f43fb54b565dfe8f03e4391225b7a0be8624b8de857314b7c"
+    },
+    "theseus": {
+      "path": "checkpoints/theseus.zip",
+      "sha256": "f34807a2cce68462a292f68950098829cd4fef670700090680b4cfcdad165dd7"
+    },
+    "achilles": {
+      "path": "checkpoints/achilles.zip",
+      "sha256": "77bab7809ee301bbf5f6318b7c58ef021d5f4a2a79a4fa59cbb9a1aee65b7217"
+    },
+    "perseus": {
+      "path": "checkpoints/perseus.zip",
+      "sha256": "fe1b6d9b3eb5d634fe1871e796ae52f4a75ba446a3e49046f4c3551f1186f101"
+    }
+  },
+  "stageLeaders": [
+    "echo",
+    "thaleia",
+    "nereon",
+    "melia",
+    "doreios",
+    "theseus",
+    "achilles",
+    "perseus"
+  ],
+  "focusNewest": false,
+  "newest": "perseus"
+}

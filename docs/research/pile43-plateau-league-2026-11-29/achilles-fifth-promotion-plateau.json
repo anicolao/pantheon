@@ -1,0 +1,106 @@
+{
+  "batch": 51,
+  "leader": "achilles",
+  "actorSHA256": "a8fbb2a2fe7043881080fd6e9452c0dbbc290ff54a9d74341815e76f9a70dc2a",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": -0.019670758928571428,
+      "simultaneous95": [
+        -0.03835589867136357,
+        -0.0009856191857792879
+      ],
+      "baselineShare": 0.47684151785714285,
+      "candidateShare": 0.45717075892857145
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-6",
+      "accepted": false,
+      "delta": -0.0015345982142857143,
+      "simultaneous95": [
+        -0.01810978689052799,
+        0.015040590461956561
+      ],
+      "baselineShare": 0.478515625,
+      "candidateShare": 0.4769810267857143
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": -0.027483258928571428,
+      "simultaneous95": [
+        -0.04485790227267984,
+        -0.010108615584463018
+      ],
+      "baselineShare": 0.46693638392857145,
+      "candidateShare": 0.439453125
+    },
+    {
+      "candidate": 4,
+      "selected": "ppo-1",
+      "accepted": false,
+      "delta": 0.008370535714285714,
+      "simultaneous95": [
+        -0.008889121573004187,
+        0.025630193001575617
+      ],
+      "baselineShare": 0.4603794642857143,
+      "candidateShare": 0.46875
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": 0.006138392857142857,
+      "simultaneous95": [
+        -0.010366316018011273,
+        0.022643101732296986
+      ],
+      "baselineShare": 0.48214285714285715,
+      "candidateShare": 0.48828125
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-3",
+      "accepted": false,
+      "delta": -0.025669642857142856,
+      "simultaneous95": [
+        -0.046698242733864914,
+        -0.004641042980420795
+      ],
+      "baselineShare": 0.4751674107142857,
+      "candidateShare": 0.44949776785714285
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.47279575892857145,
+      "candidateShare": 0.47279575892857145
+    },
+    {
+      "candidate": 8,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.46888950892857145,
+      "candidateShare": 0.46888950892857145
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 14,
+  "gamesPerSample": 3584,
+  "decision": "No candidate passes the eight-comparison adjusted gate. Retain batch 50 Achilles; mark Achilles plateaued against the current field and train Theseus next."
+}

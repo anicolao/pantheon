@@ -1,0 +1,106 @@
+{
+  "batch": 54,
+  "leader": "nereon",
+  "actorSHA256": "ecc6f927cae1bd93b89652c336c5ff8f240d10d7d0719ae8b8a146c980be3845",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-2",
+      "accepted": false,
+      "delta": -0.005998883928571429,
+      "simultaneous95": [
+        -0.028222063033832793,
+        0.016224295176689937
+      ],
+      "baselineShare": 0.47865513392857145,
+      "candidateShare": 0.47265625
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": 0.009068080357142858,
+      "simultaneous95": [
+        -0.012873803373776438,
+        0.031009964088062156
+      ],
+      "baselineShare": 0.482421875,
+      "candidateShare": 0.49148995535714285
+    },
+    {
+      "candidate": 3,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.4789341517857143,
+      "candidateShare": 0.4789341517857143
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.48158482142857145,
+      "candidateShare": 0.48158482142857145
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.013671875,
+      "simultaneous95": [
+        -0.03507631517917685,
+        0.007732565179176847
+      ],
+      "baselineShare": 0.48842075892857145,
+      "candidateShare": 0.47474888392857145
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-8",
+      "accepted": false,
+      "delta": -0.008091517857142858,
+      "simultaneous95": [
+        -0.030549820933998502,
+        0.014366785219712784
+      ],
+      "baselineShare": 0.4859095982142857,
+      "candidateShare": 0.47781808035714285
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.47391183035714285,
+      "candidateShare": 0.47391183035714285
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-4",
+      "accepted": false,
+      "delta": -0.015345982142857142,
+      "simultaneous95": [
+        -0.03857902572464769,
+        0.007887061438933406
+      ],
+      "baselineShare": 0.4892578125,
+      "candidateShare": 0.47391183035714285
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 13,
+  "gamesPerSample": 3584,
+  "decision": "No candidate passed the eight-comparison corrected gate. Retain batch 27 Nereon; mark Nereon plateaued against the current field."
+}

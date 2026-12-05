@@ -1,0 +1,198 @@
+{
+  "batch": 55,
+  "leader": "melia",
+  "selectedCandidate": 1,
+  "actorSHA256": "6ed2291c5f6c47a31572dd021ddb56cb1594c8fb121d4ee4b2d38b501b32eef5",
+  "results": [
+    {
+      "candidate": 1,
+      "selected": "ppo-8",
+      "accepted": true,
+      "delta": 0.044224330357142856,
+      "simultaneous95": [
+        0.01982461296344764,
+        0.06862404775083808
+      ],
+      "baselineShare": 0.5020926339285714,
+      "candidateShare": 0.5463169642857143
+    },
+    {
+      "candidate": 2,
+      "selected": "ppo-7",
+      "accepted": false,
+      "delta": 0.018694196428571428,
+      "simultaneous95": [
+        -0.004603719973964717,
+        0.04199211283110757
+      ],
+      "baselineShare": 0.5227399553571429,
+      "candidateShare": 0.5414341517857143
+    },
+    {
+      "candidate": 3,
+      "selected": "ppo-5",
+      "accepted": false,
+      "delta": 0.023297991071428572,
+      "simultaneous95": [
+        -0.0006940783268249637,
+        0.04729006046968211
+      ],
+      "baselineShare": 0.5,
+      "candidateShare": 0.5232979910714286
+    },
+    {
+      "candidate": 4,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.5108816964285714,
+      "candidateShare": 0.5108816964285714
+    },
+    {
+      "candidate": 5,
+      "selected": "ppo-5",
+      "accepted": true,
+      "delta": 0.03236607142857143,
+      "simultaneous95": [
+        0.009888840714407165,
+        0.054843302142735695
+      ],
+      "baselineShare": 0.5080915178571429,
+      "candidateShare": 0.5404575892857143
+    },
+    {
+      "candidate": 6,
+      "selected": "ppo-4",
+      "accepted": true,
+      "delta": 0.03529575892857143,
+      "simultaneous95": [
+        0.010769988850689475,
+        0.05982152900645339
+      ],
+      "baselineShare": 0.5103236607142857,
+      "candidateShare": 0.5456194196428571
+    },
+    {
+      "candidate": 7,
+      "selected": "incumbent",
+      "accepted": false,
+      "delta": 0.0,
+      "simultaneous95": [
+        0.0,
+        0.0
+      ],
+      "baselineShare": 0.48828125,
+      "candidateShare": 0.48828125
+    },
+    {
+      "candidate": 8,
+      "selected": "ppo-7",
+      "accepted": true,
+      "delta": 0.03669084821428571,
+      "simultaneous95": [
+        0.01287247277022165,
+        0.06050922365834978
+      ],
+      "baselineShare": 0.5048828125,
+      "candidateShare": 0.5415736607142857
+    }
+  ],
+  "verifiedDistinctConfirmationSamples": 14,
+  "gamesPerSample": 3584,
+  "decision": "Promote candidate 1 checkpoint 8: largest delta among four candidates passing the Bonferroni-eight simultaneous 95% gate. Development matrix refresh verified; continue Melia training against the updated field.",
+  "developmentMatrix": {
+    "echo": {
+      "thaleia": 0.5125,
+      "nereon": 0.4025,
+      "melia": 0.45,
+      "doreios": 0.5325,
+      "theseus": 0.605,
+      "achilles": 0.57,
+      "perseus": 0.5225
+    },
+    "thaleia": {
+      "echo": 0.48750000000000004,
+      "nereon": 0.6375,
+      "melia": 0.58,
+      "doreios": 0.6125,
+      "theseus": 0.805,
+      "achilles": 0.625,
+      "perseus": 0.6025
+    },
+    "nereon": {
+      "echo": 0.5974999999999999,
+      "thaleia": 0.36250000000000004,
+      "melia": 0.595,
+      "doreios": 0.56,
+      "theseus": 0.57,
+      "achilles": 0.5075,
+      "perseus": 0.2325
+    },
+    "melia": {
+      "echo": 0.55,
+      "thaleia": 0.42000000000000004,
+      "nereon": 0.405,
+      "doreios": 0.6425,
+      "theseus": 0.7,
+      "achilles": 0.65,
+      "perseus": 0.4575
+    },
+    "doreios": {
+      "echo": 0.4675,
+      "thaleia": 0.38749999999999996,
+      "nereon": 0.43999999999999995,
+      "melia": 0.35750000000000004,
+      "theseus": 0.3625,
+      "achilles": 0.5525,
+      "perseus": 0.3975
+    },
+    "theseus": {
+      "echo": 0.395,
+      "thaleia": 0.19499999999999995,
+      "nereon": 0.43000000000000005,
+      "melia": 0.30000000000000004,
+      "doreios": 0.6375,
+      "achilles": 0.3875,
+      "perseus": 0.4275
+    },
+    "achilles": {
+      "echo": 0.43000000000000005,
+      "thaleia": 0.375,
+      "nereon": 0.49250000000000005,
+      "melia": 0.35,
+      "doreios": 0.4475,
+      "theseus": 0.6125,
+      "perseus": 0.57
+    },
+    "perseus": {
+      "echo": 0.47750000000000004,
+      "thaleia": 0.39749999999999996,
+      "nereon": 0.7675,
+      "melia": 0.5425,
+      "doreios": 0.6025,
+      "theseus": 0.5725,
+      "achilles": 0.43000000000000005
+    }
+  },
+  "developmentMeanShares": {
+    "echo": 0.5135714285714286,
+    "thaleia": 0.6214285714285714,
+    "nereon": 0.48928571428571427,
+    "melia": 0.5464285714285715,
+    "doreios": 0.42357142857142854,
+    "theseus": 0.3960714285714286,
+    "achilles": 0.46821428571428575,
+    "perseus": 0.5414285714285715
+  },
+  "matrixVerification": {
+    "games": 5600,
+    "pairs": 28,
+    "manifestSHA256": "40a82a3905f3739328b7e55a0ce2e4a9924bfe8401d94f17e36439fd175d8ed7",
+    "prefix": "acropolis-count-exploratory-20261129-v1",
+    "replaysAndMetadataVerified": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "melia": {
+    "perseus": 0.485,
+    "theseus": 0.7375,
+    "thaleia": 0.315,
+    "echo": 0.6225,
+    "nereon": 0.4425,
+    "achilles": 0.67,
+    "doreios": 0.6475
+  },
+  "perseus": {
+    "melia": 0.515,
+    "thaleia": 0.2225,
+    "doreios": 0.6725,
+    "theseus": 0.665,
+    "echo": 0.4475,
+    "nereon": 0.7775,
+    "achilles": 0.6725
+  },
+  "echo": {
+    "achilles": 0.645,
+    "nereon": 0.4925,
+    "melia": 0.3775,
+    "theseus": 0.6825,
+    "perseus": 0.5525,
+    "doreios": 0.5325,
+    "thaleia": 0.4825
+  },
+  "achilles": {
+    "echo": 0.355,
+    "theseus": 0.6125,
+    "doreios": 0.4475,
+    "thaleia": 0.2625,
+    "melia": 0.33,
+    "nereon": 0.4925,
+    "perseus": 0.3275
+  },
+  "theseus": {
+    "melia": 0.2625,
+    "doreios": 0.6375,
+    "thaleia": 0.1525,
+    "echo": 0.3175,
+    "perseus": 0.335,
+    "achilles": 0.3875,
+    "nereon": 0.43
+  },
+  "thaleia": {
+    "melia": 0.685,
+    "perseus": 0.7775,
+    "theseus": 0.8475,
+    "nereon": 0.8025,
+    "doreios": 0.6925,
+    "achilles": 0.7375,
+    "echo": 0.5175
+  },
+  "nereon": {
+    "echo": 0.5075,
+    "doreios": 0.56,
+    "melia": 0.5575,
+    "thaleia": 0.1975,
+    "perseus": 0.2225,
+    "theseus": 0.57,
+    "achilles": 0.5075
+  },
+  "doreios": {
+    "nereon": 0.44,
+    "theseus": 0.3625,
+    "perseus": 0.3275,
+    "echo": 0.4675,
+    "thaleia": 0.3075,
+    "achilles": 0.5525,
+    "melia": 0.3525
+  }
+}
