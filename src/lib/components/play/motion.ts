@@ -48,3 +48,27 @@ export const TABLE_PAUSE = motionDuration(160);
 export function isBlockingAnimation(animation:Animation) {
   return !(animation.effect as KeyframeEffect|null)?.target?.closest('[data-ambient-motion]');
 }
+
+/** Player preferences are multipliers relative to the standard game timings. */
+export const ANIMATION_SPEEDS = [
+  { label: 'Slow', value: 0.8 },
+  { label: 'Standard', value: 1 },
+  { label: 'Speedy', value: 1.2 },
+  { label: 'Fast', value: 1.8 },
+  { label: 'Blazing', value: 3 }
+] as const;
+
+/** Apply one rate to card flights, CSS transitions, and Svelte animations. */
+export function animationRate(_node: HTMLElement, rate: number) {
+  let frame = 0;
+  function update() {
+    for (const animation of document.getAnimations()) {
+      if ((animation.playState === 'running' || animation.pending) && animation.playbackRate !== rate) {
+        animation.updatePlaybackRate(rate);
+      }
+    }
+    frame = requestAnimationFrame(update);
+  }
+  frame = requestAnimationFrame(update);
+  return { update(next: number) { rate = next; }, destroy() { cancelAnimationFrame(frame); } };
+}

@@ -68,7 +68,7 @@ Project code, documentation, and original generated illustrations are distribute
 
 ### Card layout checks
 
-The local gallery shows a live card layout report above the collection. `CardFace` measures all visible text lines and nested icons against named frame panels, checks number overlays against their icons, and detects content collisions. Checks rerun after card resizing, content changes, image loads, and font loading. They do not clip content or automatically shrink it to suppress errors. The report is shown in development; `data-layout-state` and `data-layout-issues` remain available to browser tests in production builds.
+The local gallery shows a live card layout report above the collection. `CardFace` measures all visible text lines and nested icons against named frame panels, checks number overlays against their icons, and detects content collisions. Checks rerun after card resizing, content changes, image loads, and font loading. Card titles stay on one line and scale down only when they exceed the title well; rules and metadata retain the normal overflow diagnostics. The report is shown in development; `data-layout-state` and `data-layout-issues` remain available to browser tests in production builds.
 
 The e2e suite checks gallery, tabletop, inspector, rules-page, and physical print sizes. Regression cases deliberately move nested icons beyond every panel edge, overflow a clipped title, and overlap the title and cost to verify detection. Dense rules use smaller inline icons, four-bonus cards use a single row, and Territory wreaths and event footer icons are sized for their frame windows.
 
@@ -79,3 +79,13 @@ See [the first milestone](EVENT_SOURCING.md) for backend configuration and scope
 User stories live in numbered directories under `tests/e2e/`, with a `TestStepHelper` that verifies named assertions, waits for committed state, fonts, images, and finite animations, checks viewport containment and control collisions, and captures each step. Setup stories must fit the viewport without scrolling. Gallery and rules documents intentionally scroll and retain their own layout checks.
 
 Screenshot comparisons have **zero differing pixels and zero color threshold**, with no masks or per-step tolerance overrides. Baselines are explicit per OS and viewport. `bun run test:e2e:update` regenerates local baselines for review; normal CI never updates them. The `update_snapshots` workflow-dispatch option generates Linux baseline artifacts without deploying. Review those images, commit them, then require a normal CI comparison run. The desktop macOS story run also generates the adjacent illustrated README.
+
+## Card and market reskin preview
+
+The gear beside **Sanctuary** opens player settings for the Coverflow or Grid market and animation speed: Slow (0.8×), Standard (1×), Speedy (1.2×), Fast (1.8×), and Blazing (3×). Preferences are stored in this browser. Tabletop players have the same gear beside their corner controls.
+
+The grid uses the existing market rectangle, chooses two or three rows, and shows the top half of each card. Hover or keyboard focus reveals a full card with its top center fixed; the remaining count follows the visible bottom-left corner. Purchases, gain choices, inspection, and public card flights use the existing game interactions.
+
+For an immediate playable review, open `/dev/animations/?market=grid&speed=1&tools=closed`. The lab selector and player settings stay in sync. Explicit `market` and `speed` query parameters override remembered preferences. The gallery at `/gallery/` uses the regenerated transparent frames, single-line titles, larger affiliation/type tags, and leader VP counters. Image generation prompts and final asset paths are recorded in [reskin-frame-v2-prompts.json](reskin-frame-v2-prompts.json).
+
+PR deployment runs independently from verification, so the playable preview is available without waiting for the screenshot suite.

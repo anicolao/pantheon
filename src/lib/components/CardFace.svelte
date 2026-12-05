@@ -1,10 +1,12 @@
 <script lang="ts">
   import { auditCardFit } from '$lib/layout/card-fit';
+  import { fitCardTitle } from '$lib/layout/card-title';
   import { base } from '$app/paths';
   import type { Snippet } from 'svelte';
   import { godSymbols, type God, type CardFaceDefinition } from '$lib/game/types';
   import { cardFormat, cardSerial, copyCount, type PlayerCount } from '$lib/game/presentation';
   import ResourceIcon from './ResourceIcon.svelte';
+  import VictoryCounter from './play/VictoryCounter.svelte';
   import RuleText from './RuleText.svelte';
 
   let { card, players = 2, copy = 1, points, rules, symbol, accent }: { card: CardFaceDefinition; players?: PlayerCount; copy?: number; points?: number; rules?: Snippet<[string]>; symbol?: string; accent?: string } = $props();
@@ -16,16 +18,17 @@
 <article use:auditCardFit class="card" style:--god={accent} data-card-id={card.id} data-format={format} data-god={card.god} data-type={card.type} data-serial={serial} aria-label={`${card.name}, ${card.god} ${card.type}, copy ${copy} of ${total}`}>
   <!-- Layer 0: illustration. Layer 1: separate colored substrates behind tag windows. -->
   <img class="illustration" data-layer="illustration" src={`${base}/assets/cards/${card.art}.webp`} alt={card.artDescription} draggable="false" />
+  <div class="title-substrate" aria-hidden="true"></div>
   <div class="tag-substrate god-substrate" aria-hidden="true"></div>
   <div class="tag-substrate type-substrate" aria-hidden="true"></div>
   <!-- Layer 2: opaque sculpted chassis, with genuine alpha windows. -->
-  <img class="frame" data-layer="frame" src={`${base}/assets/frames/frame-${format}.webp`} alt="" aria-hidden="true" draggable="false" />
-  <!-- Layers 3–4: component art, then live values and metadata. -->
-  <header class="card-title" data-fit="title"><h3>{card.name}</h3></header>
+  <img class="frame" data-layer="frame" src={`${base}/assets/frames/frame-${format}-legibility-v2.webp`} alt="" aria-hidden="true" draggable="false" />
+  <!-- The title sits below the frame and is visible through its title window. -->
+  <header class="card-title" data-fit="title"><h3 use:fitCardTitle>{card.name}</h3></header>
   {#if card.cost !== null}
     <div class="cost" data-fit="cost"><ResourceIcon resource="coins" value={card.cost} label={`${card.cost} Coins${card.type === 'Event' ? ' and 1 Worship to worship' : card.uniqueStartingCard ? '; starting card, not for sale' : ' to buy'}`} /></div>
   {/if}
-  {#if card.type === 'Leader' && points !== undefined}<div class="leader-points" data-fit="points"><ResourceIcon resource="victory" value={points} label={`${points} victory points`} /></div>{/if}
+  {#if card.type === 'Leader'}<div class="leader-points" data-fit="points"><VictoryCounter points={points ?? 0} /></div>{/if}
   <div class="tag-label god-label" data-fit="god"><span aria-hidden="true">{symbol ?? godSymbols[card.god as God]}</span> {card.god}</div>
   <div class="tag-label type-label" data-fit="type">{card.type}</div>
   <div class="rules" class:long={Math.max(card.effect.length, card.favored?.length ?? 0) > 120} data-fit="rules">
@@ -53,15 +56,16 @@
   [data-god='Zeus']{--god:#536ca0}[data-god='Hermes']{--god:#347e79}[data-god='Nike']{--god:#a76a30}[data-god='Hades']{--god:#76558e}
   [data-god='Athena'] { --god: #424c72; } [data-god='Poseidon'] { --god: #225a65; } [data-god='Demeter'] { --god: #52672e; } [data-god='Ares'] { --god: #893e35; }
   [data-type='Treasure'] { --type: #725819; } [data-type='Territory'] { --type: #2e5c48; } [data-type='Event'] { --type: #574169; } [data-type='Leader'] { --type: #6d3048; }
-  .illustration { position: absolute; z-index: 0; left: 8%; top: 15%; width: 84%; height: 39%; object-fit: cover; object-position: center 15%; }
-  .tag-substrate { position: absolute; z-index: 1; top: 53%; height: 9%; }
+  .illustration { position: absolute; z-index: 0; left: 6%; top: 18%; width: 88%; height: 31%; object-fit: cover; object-position: center 15%; }
+  .tag-substrate { position: absolute; z-index: 1; top: 49%; height: 13%; }
   .god-substrate { left: 9%; width: 40%; background: var(--god); }
   .type-substrate { left: 51%; width: 41%; background: var(--type); }
   .frame { position: absolute; z-index: 2; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-  .card-title { position: absolute; z-index: 4; top: 7%; left: 12%; width: 53%; height: 6.6%; display: flex; align-items: center; }
-  h3 { margin: 0; width: 100%; font: 700 5.4cqi/0.96 'Cormorant Garamond', serif; text-wrap: balance; }
-  .cost { position: absolute; z-index: 3; top: 6.2%; right: 11%; --icon-size: 10.8cqi; --icon-number-scale: 0.76; }
-  .tag-label { position: absolute; z-index: 4; top: 57.65%; height: 5.1%; transform: translateY(-50%); display: flex; align-items: center; justify-content: center; gap: 1cqi; font-size: 3.25cqi; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #fff2d5; }
+  .title-substrate { position: absolute; z-index: 0; left: 7.5%; top: 5%; width: 87%; height: 12.5%; background: #f4e6c9; }
+  .card-title { position: absolute; z-index: 1; top: 6.5%; left: 11%; width: 63%; height: 9.5%; display: flex; align-items: center; color: #211b16; }
+  h3 { margin: 0; width: 100%; font: 700 calc(7.6cqi * var(--title-fit, 1))/1.02 'Atkinson Hyperlegible', sans-serif; letter-spacing: -0.025em; white-space: nowrap; }
+  .cost { position: absolute; z-index: 3; top: 11%; left: 85.8%; display: flex; transform: translate(-50%, -50%); --icon-size: 8cqi; --icon-number-scale: 0.95; }
+  .tag-label { position: absolute; z-index: 4; top: 55.2%; height: 10%; transform: translateY(-50%); display: flex; align-items: center; justify-content: center; gap: 1cqi; font-size: 4.4cqi; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #fff2d5; }
   .god-label { left: 11%; width: 36%; } .type-label { left: 54%; width: 34%; }
   .god-label > span { font-size: 1.5em; line-height: 1; }
   .rules { position: absolute; z-index: 4; left: 12%; top: 64%; width: 76%; height: 25%; display: flex; flex-direction: column; justify-content: center; gap: 2cqi; font-size: 3.8cqi; line-height: 1.23; }
@@ -75,31 +79,35 @@
   [data-format='event'] { aspect-ratio: 7 / 5; }
   [data-format='leader'] { aspect-ratio: 8 / 5; }
   [data-format='event'] .illustration, [data-format='leader'] .illustration { left: 8%; top: 23%; width: 40%; height: 56%; object-position: 23% center; }
-  [data-format='leader'] .illustration { top: 18%; height: 60%; }
-  [data-format='event'] .card-title { top: 13%; left: 11%; width: 71%; height: 7%; }
-  [data-format='leader'] .card-title { top: 7%; left: 19%; width: 62%; height: 9%; }
-  [data-format='event'] h3 { font-size: 3.8cqi; }
-  [data-format='leader'] h3 { font-size: 3.5cqi; }
-  [data-format='event'] .cost { top: 15.2%; left: 91.4%; right: auto; display: flex; transform: translate(-50%, -50%); --icon-size: 5.2cqi; --icon-number-scale: 1.34; }
-  [data-format='event'] .tag-substrate { top: 80%; height: 11%; }
-  [data-format='leader'] .tag-substrate { top: 80%; height: 10%; }
+  [data-format='leader'] .illustration { left: 7.5%; top: 23%; width: 40.5%; height: 54%; }
+
+  [data-format='event'] .title-substrate { left: 6%; top: 11%; width: 89%; height: 11.5%; }
+  [data-format='event'] .card-title { top: 11.2%; left: 8%; width: 75%; height: 10.7%; }
+
+  [data-format='leader'] .title-substrate { left: 5.5%; top: 7%; width: 89%; height: 14%; }
+  [data-format='leader'] .card-title { top: 8.5%; left: 8%; width: 73%; height: 10.5%; }
+  [data-format='event'] h3 { font-size: calc(7.6cqi / 1.4 * var(--title-fit, 1)); }
+  [data-format='leader'] h3 { font-size: calc(4.8cqi * var(--title-fit, 1)); }
+  [data-format='event'] .cost { top: 16.5%; left: 90.4%; --icon-size: 4cqi; --icon-number-scale: 1.6; }
+  [data-format='event'] .tag-substrate { top: 76.8%; height: 14%; }
+  [data-format='leader'] .tag-substrate { top: 77.5%; height: 13%; }
   [data-format='event'] .god-substrate { left: 8.25%; width: 18.5%; }
-  [data-format='leader'] .god-substrate { left: 10.5%; width: 17%; }
-  [data-format='event'] .type-substrate { left: 28%; width: 18.5%; }
-  [data-format='leader'] .type-substrate { left: 29%; width: 17%; }
-  [data-format='event'] .tag-label, [data-format='leader'] .tag-label { height: 5%; font-size: 2.3cqi; }
-  [data-format='event'] .tag-label { top: 85.47%; }
-  [data-format='leader'] .tag-label { top: 85.02%; }
-  [data-format='event'] .god-label { left: 10%; width: 15%; }
-  [data-format='leader'] .god-label { left: 11%; width: 15.5%; }
-  [data-format='event'] .type-label, [data-format='leader'] .type-label { left: 31%; width: 14%; }
+  [data-format='leader'] .god-substrate { left: 9%; width: 18.5%; }
+  [data-format='event'] .type-substrate { left: 28%; width: 19.5%; }
+  [data-format='leader'] .type-substrate { left: 28.5%; width: 19%; }
+  [data-format='event'] .tag-label, [data-format='leader'] .tag-label { height: 10%; font-size: 3.1cqi; }
+  [data-format='event'] .tag-label { top: 83.75%; }
+  [data-format='leader'] .tag-label { top: 83.8%; }
+  [data-format='event'] .god-label { left: 8.7%; width: 17.5%; }
+  [data-format='leader'] .god-label { left: 9.5%; width: 17.5%; }
+  [data-format='event'] .type-label, [data-format='leader'] .type-label { left: 30%; width: 16%; }
   [data-format='event'] .rules { --bonus-icon-size: 5cqi; --compact-icon-size: 1.2em; left: 51%; top: 24%; width: 39%; height: 57%; font-size: 2.4cqi; gap: 1.2cqi; --inline-icon-size: 1.25em; }
   [data-format='leader'] .rules { left: 51%; top: 23%; width: 39%; height: 54%; font-size: 2.65cqi; gap: 2cqi; }
-  [data-format='event'] .god-label, [data-format='leader'] .god-label { font-size: 2.05cqi; }
+  [data-format='event'] .god-label, [data-format='leader'] .god-label { font-size: 2.6cqi; }
   [data-format='event'] .god-label > span, [data-format='leader'] .god-label > span { font-size: 1.15em; }
   [data-format='event'] .rules.long { font-size: 2.25cqi; --inline-icon-size: 1.1em; }
   [data-format='event'] h4, [data-format='leader'] h4 { font-size: 1.85cqi; }
   [data-format='event'] footer, [data-format='leader'] footer { left: 51%; top: 85%; width: 39%; height: 5%; font-size: 1.8cqi; }
-  .leader-points{display:flex;line-height:1;position:absolute;z-index:4;left:86.8%;top:11.6%;transform:translate(-50%,-50%);--icon-size:3.8cqi;--icon-number-scale:1.05;}
+  .leader-points { position: absolute; z-index: 4; left: 87%; top: 13.7%; width: 9.5cqi; transform: translate(-50%, -50%); }
   @media print { .card { filter: none; print-color-adjust: exact; } }
 </style>
