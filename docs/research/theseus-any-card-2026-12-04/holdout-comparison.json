@@ -1,0 +1,101 @@
+{
+  "overall": {
+    "gamesPerArm": 1400,
+    "seedBlocks": 700,
+    "before": 0.6771428571428572,
+    "after": 0.695,
+    "delta": 0.017857142857142856,
+    "CI95": [
+      -0.0024017133306018824,
+      0.03811599904488759
+    ]
+  },
+  "opponents": {
+    "achilles": {
+      "gamesPerArm": 200,
+      "seedBlocks": 100,
+      "before": 0.6875,
+      "after": 0.7225,
+      "delta": 0.035,
+      "CI95": [
+        -0.010145401966946306,
+        0.0801454019669463
+      ]
+    },
+    "doreios": {
+      "gamesPerArm": 200,
+      "seedBlocks": 100,
+      "before": 0.8825,
+      "after": 0.8975,
+      "delta": 0.015,
+      "CI95": [
+        -0.02238802190508085,
+        0.05238802190508085
+      ]
+    },
+    "echo": {
+      "gamesPerArm": 200,
+      "seedBlocks": 100,
+      "before": 0.67,
+      "after": 0.7325,
+      "delta": 0.0625,
+      "CI95": [
+        6.242989576436125e-05,
+        0.12493757010423565
+      ]
+    },
+    "melia": {
+      "gamesPerArm": 200,
+      "seedBlocks": 100,
+      "before": 0.6325,
+      "after": 0.6325,
+      "delta": 0.0,
+      "CI95": [
+        -0.05527843955917712,
+        0.05527843955917712
+      ]
+    },
+    "nereon": {
+      "gamesPerArm": 200,
+      "seedBlocks": 100,
+      "before": 0.76,
+      "after": 0.79,
+      "delta": 0.03,
+      "CI95": [
+        -0.03617306876250938,
+        0.09617306876250938
+      ]
+    },
+    "perseus": {
+      "gamesPerArm": 200,
+      "seedBlocks": 100,
+      "before": 0.6575,
+      "after": 0.625,
+      "delta": -0.0325,
+      "CI95": [
+        -0.07744890016407263,
+        0.01244890016407263
+      ]
+    },
+    "thaleia": {
+      "gamesPerArm": 200,
+      "seedBlocks": 100,
+      "before": 0.45,
+      "after": 0.465,
+      "delta": 0.015,
+      "CI95": [
+        -0.042354089928783915,
+        0.07235408992878392
+      ]
+    }
+  },
+  "replayRecordsVerified": 2800,
+  "sourceArms": [
+    "holdout-incumbent",
+    "holdout-candidate"
+  ],
+  "resultsSHA256": {
+    "holdout-incumbent": "9b12756fd41cd521929c5b81bbe0e587f3a45ced3acf959162c9debd66b01c12",
+    "holdout-candidate": "8843ecb9700e1e5f586351b087a5ebc25a691a5b87d854197b43cecff85d2a3d"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "overall": {
+    "gamesPerArm": 14000,
+    "seedBlocks": 7000,
+    "before": 0.6727857142857143,
+    "after": 0.6825357142857142,
+    "delta": 0.00975,
+    "confidence": 0.975,
+    "CI": [
+      0.0019807272190521885,
+      0.017519272780947812
+    ]
+  },
+  "opponents": {
+    "achilles": {
+      "gamesPerArm": 2000,
+      "seedBlocks": 1000,
+      "before": 0.707,
+      "after": 0.70825,
+      "delta": 0.00125,
+      "confidence": 0.975,
+      "CI": [
+        -0.017637318692654086,
+        0.020137318692654088
+      ]
+    },
+    "doreios": {
+      "gamesPerArm": 2000,
+      "seedBlocks": 1000,
+      "before": 0.88125,
+      "after": 0.90575,
+      "delta": 0.0245,
+      "confidence": 0.975,
+      "CI": [
+        0.009224516258940028,
+        0.03977548374105998
+      ]
+    },
+    "echo": {
+      "gamesPerArm": 2000,
+      "seedBlocks": 1000,
+      "before": 0.69075,
+      "after": 0.682,
+      "delta": -0.00875,
+      "confidence": 0.975,
+      "CI": [
+        -0.03153518740774277,
+        0.014035187407742768
+      ]
+    },
+    "melia": {
+      "gamesPerArm": 2000,
+      "seedBlocks": 1000,
+      "before": 0.6065,
+      "after": 0.6035,
+      "delta": -0.003,
+      "confidence": 0.975,
+      "CI": [
+        -0.02322826503245612,
+        0.01722826503245612
+      ]
+    },
+    "nereon": {
+      "gamesPerArm": 2000,
+      "seedBlocks": 1000,
+      "before": 0.7275,
+      "after": 0.78,
+      "delta": 0.0525,
+      "confidence": 0.975,
+      "CI": [
+        0.02919567850501372,
+        0.07580432149498628
+      ]
+    },
+    "perseus": {
+      "gamesPerArm": 2000,
+      "seedBlocks": 1000,
+      "before": 0.64425,
+      "after": 0.6095,
+      "delta": -0.03475,
+      "confidence": 0.975,
+      "CI": [
+        -0.0526873820259665,
+        -0.016812617974033512
+      ]
+    },
+    "thaleia": {
+      "gamesPerArm": 2000,
+      "seedBlocks": 1000,
+      "before": 0.45225,
+      "after": 0.48875,
+      "delta": 0.0365,
+      "confidence": 0.975,
+      "CI": [
+        0.013042536892333777,
+        0.05995746310766622
+      ]
+    }
+  },
+  "replayRecordsVerified": 28000,
+  "sourceArms": [
+    "replication-incumbent",
+    "replication-candidate"
+  ],
+  "resultsSHA256": {
+    "replication-incumbent": "cb97f8a93d9320d8a0608206305dac592df842d7069d37783d6d9795091803c1",
+    "replication-candidate": "e6d10187afbb101f82eb2874069edf2ec891a7812c45352a3d1386bd705cd2b8"
+  }
+}

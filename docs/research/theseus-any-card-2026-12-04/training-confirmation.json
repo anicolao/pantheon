@@ -1,0 +1,130 @@
+{
+  "1": {
+    "selected": "ppo-6",
+    "delta": 0.0011160714285714285,
+    "simultaneous95": [
+      -0.01951005866460291,
+      0.021742201521745767
+    ],
+    "accepted": false,
+    "before": 0.6707589285714286,
+    "after": 0.671875,
+    "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-1/ppo-6.zip",
+    "actor": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-1/selected.json",
+      "sha256": "d820080bd49fac9cd9ef6ffbf22e536c546e132108a6c5144772f77465cb4b00"
+    }
+  },
+  "2": {
+    "selected": "ppo-2",
+    "delta": 0.009905133928571428,
+    "simultaneous95": [
+      -0.009484702312139135,
+      0.02929497016928199
+    ],
+    "accepted": false,
+    "before": 0.6759207589285714,
+    "after": 0.6858258928571429,
+    "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-2/ppo-2.zip",
+    "actor": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-2/selected.json",
+      "sha256": "4868b808c412ec3d5781184236713373dd71ea0694da5ad065758d635494a5f9"
+    }
+  },
+  "3": {
+    "selected": "ppo-5",
+    "delta": 0.017996651785714284,
+    "simultaneous95": [
+      0.0016568768959722285,
+      0.03433642667545634
+    ],
+    "accepted": true,
+    "before": 0.6650390625,
+    "after": 0.6830357142857143,
+    "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-3/ppo-5.zip",
+    "actor": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-3/selected.json",
+      "sha256": "814114b79d1ca7ea86a141f4f2482d52bbcb9236f204e2f6ce63f987d7d606d4"
+    }
+  },
+  "4": {
+    "selected": "incumbent",
+    "delta": 0.0,
+    "simultaneous95": [
+      0.0,
+      0.0
+    ],
+    "accepted": false,
+    "before": 0.6766183035714286,
+    "after": 0.6766183035714286,
+    "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-4/incumbent.zip",
+    "actor": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-4/selected.json",
+      "sha256": "70babfd0b9556c46581f01b937cc9dab88aa2a285ea89c15a29ef695783ef868"
+    }
+  },
+  "5": {
+    "selected": "ppo-1",
+    "delta": -0.0018136160714285715,
+    "simultaneous95": [
+      -0.022079921545420562,
+      0.018452689402563418
+    ],
+    "accepted": false,
+    "before": 0.6805245535714286,
+    "after": 0.6787109375,
+    "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-5/ppo-1.zip",
+    "actor": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-5/selected.json",
+      "sha256": "4f29d5115d6af2fe14bc864f157881482b4ac5bcbfa7595e7a06dea9830ebfc6"
+    }
+  },
+  "6": {
+    "selected": "incumbent",
+    "delta": 0.0,
+    "simultaneous95": [
+      0.0,
+      0.0
+    ],
+    "accepted": false,
+    "before": 0.6805245535714286,
+    "after": 0.6805245535714286,
+    "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-6/incumbent.zip",
+    "actor": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-6/selected.json",
+      "sha256": "336067c0e0fb7806e16a2e9a48088c99a8d58235f3e098ba7922a8e1ebf89b53"
+    }
+  },
+  "7": {
+    "selected": "ppo-1",
+    "delta": 0.011858258928571428,
+    "simultaneous95": [
+      -0.008184322083351445,
+      0.0319008399404943
+    ],
+    "accepted": false,
+    "before": 0.6766183035714286,
+    "after": 0.6884765625,
+    "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-7/ppo-1.zip",
+    "actor": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-7/selected.json",
+      "sha256": "bda45f14e921debc36b97d96dd3969d31682919d5247559af79c1bbb9a15cdc7"
+    }
+  },
+  "8": {
+    "selected": "ppo-7",
+    "delta": 0.019252232142857144,
+    "simultaneous95": [
+      0.0007099759983885505,
+      0.037794488287325734
+    ],
+    "accepted": true,
+    "before": 0.6743861607142857,
+    "after": 0.6936383928571429,
+    "checkpoint": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-8/ppo-7.zip",
+    "actor": {
+      "path": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/theseus-any-card-20261204/train/candidate-8/selected.json",
+      "sha256": "037ab284f373dd2f1c2a5954127bbd960e8b3b5c225888b158282c100e03c938"
+    }
+  }
+}
