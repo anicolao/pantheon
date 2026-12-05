@@ -3,7 +3,12 @@ import {activePlayer,canPlayAction,definition,type ActionCommand} from '../../sr
 export type MatchGoal='acropolis'|'actions';
 export function matchCommand(game:SetupState,goal:MatchGoal,spender?:string):ActionCommand{
   const uid=activePlayer(game),zones=game.decks[uid];
-  if(game.turn.choice)return {type:'choice/resolved',choiceId:game.turn.choice.id,targets:[]};
+  if(game.turn.choice){
+    const choice=game.turn.choice;
+    // Melia's draw now requires a discard; optional trash effects can still be declined.
+    const targets=choice.kind==='discard'?zones.hand.slice(0,choice.min).map(card=>card.id):[];
+    return {type:'choice/resolved',choiceId:choice.id,targets};
+  }
   if(game.turn.phase==='actions'){
     if(!spender||spender===uid)for(const id of [`temple-of-${definition(game.leaders[uid]).god.toLowerCase()}`,'oracles-acolyte','harbor-pilot','bronze-recruit']){
       const card=zones.hand.find(card=>card.cardId===id&&canPlayAction(game,uid,card.id));if(card)return {type:'action/played',instanceId:card.id};

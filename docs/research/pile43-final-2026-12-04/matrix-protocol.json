@@ -1,0 +1,163 @@
+{
+  "manifest": "/Users/anicolao/projects/games/pantheon/balance-diagnostics/pile43-plateau-league-20261129/stalemate-loss-v1/latest-field.json",
+  "manifestSHA256": "6d6380c16a565793e44013ed909142b25f3c3080fc2d5edab64dc34443cf8a9e",
+  "gamesPerPair": 200,
+  "workers": 16,
+  "prefix": "acropolis-count-exploratory-20261129-v1",
+  "pairs": [
+    {
+      "a": "echo",
+      "b": "thaleia",
+      "pair": "echo--thaleia"
+    },
+    {
+      "a": "echo",
+      "b": "nereon",
+      "pair": "echo--nereon"
+    },
+    {
+      "a": "echo",
+      "b": "melia",
+      "pair": "echo--melia"
+    },
+    {
+      "a": "echo",
+      "b": "doreios",
+      "pair": "echo--doreios"
+    },
+    {
+      "a": "echo",
+      "b": "theseus",
+      "pair": "echo--theseus"
+    },
+    {
+      "a": "echo",
+      "b": "achilles",
+      "pair": "echo--achilles"
+    },
+    {
+      "a": "echo",
+      "b": "perseus",
+      "pair": "echo--perseus"
+    },
+    {
+      "a": "thaleia",
+      "b": "nereon",
+      "pair": "thaleia--nereon"
+    },
+    {
+      "a": "thaleia",
+      "b": "melia",
+      "pair": "thaleia--melia"
+    },
+    {
+      "a": "thaleia",
+      "b": "doreios",
+      "pair": "thaleia--doreios"
+    },
+    {
+      "a": "thaleia",
+      "b": "theseus",
+      "pair": "thaleia--theseus"
+    },
+    {
+      "a": "thaleia",
+      "b": "achilles",
+      "pair": "thaleia--achilles"
+    },
+    {
+      "a": "thaleia",
+      "b": "perseus",
+      "pair": "thaleia--perseus"
+    },
+    {
+      "a": "nereon",
+      "b": "melia",
+      "pair": "nereon--melia"
+    },
+    {
+      "a": "nereon",
+      "b": "doreios",
+      "pair": "nereon--doreios"
+    },
+    {
+      "a": "nereon",
+      "b": "theseus",
+      "pair": "nereon--theseus"
+    },
+    {
+      "a": "nereon",
+      "b": "achilles",
+      "pair": "nereon--achilles"
+    },
+    {
+      "a": "nereon",
+      "b": "perseus",
+      "pair": "nereon--perseus"
+    },
+    {
+      "a": "melia",
+      "b": "doreios",
+      "pair": "melia--doreios"
+    },
+    {
+      "a": "melia",
+      "b": "theseus",
+      "pair": "melia--theseus"
+    },
+    {
+      "a": "melia",
+      "b": "achilles",
+      "pair": "melia--achilles"
+    },
+    {
+      "a": "melia",
+      "b": "perseus",
+      "pair": "melia--perseus"
+    },
+    {
+      "a": "doreios",
+      "b": "theseus",
+      "pair": "doreios--theseus"
+    },
+    {
+      "a": "doreios",
+      "b": "achilles",
+      "pair": "doreios--achilles"
+    },
+    {
+      "a": "doreios",
+      "b": "perseus",
+      "pair": "doreios--perseus"
+    },
+    {
+      "a": "theseus",
+      "b": "achilles",
+      "pair": "theseus--achilles"
+    },
+    {
+      "a": "theseus",
+      "b": "perseus",
+      "pair": "theseus--perseus"
+    },
+    {
+      "a": "achilles",
+      "b": "perseus",
+      "pair": "achilles--perseus"
+    }
+  ],
+  "sourceHashes": {
+    "scripts/rl/expansion/matrix.ts": "aac51f97e877d16cec762e88bc0d120e0b2ce1782002a3ddd2f18e8eb6eee722",
+    "scripts/rl/expansion/environment.ts": "ca5af163fcc65a564ab6b90b8df2996384e9dc19938fd868fc661f98d2c3cf8f",
+    "scripts/rl/expansion/stalemate.ts": "4c175d0d2fa03230bd5178f18fab44028aeeed8f630e97dad16cd3e392decb9c",
+    "scripts/rl/expansion/league_environment.ts": "cb31b8c79783c27aee5cf7e2e18c5f83965d330b66c3a958927703873db3cc6e",
+    "scripts/rl/expansion/schema.ts": "5a83885bd2ca9dda755c13c233e6a5f3853eab5e7d36b248e0d91b5f4475649b",
+    "src/lib/bots/expansion-schema.ts": "2659a9b641e0c5dc5b678b423e7015c5e6ef9f2f94c5da36af431cd4b2f8c1dc",
+    "src/lib/bots/deploy-schema.ts": "420d596cd156df004268910fa571c929c5006410a370d9a482d3d2208a47ced3",
+    "src/lib/bots/rl-runtime.ts": "6e51e9064b6c2d9feeaa97ea5bf5fccbc0a445aad1597fe466a324ffadd31e6e",
+    "src/lib/game/actions.ts": "d9c4feb5d31dbb5ed732f2c100f6925baf1c2b534ce76a95c940ddfacb448e80",
+    "src/lib/game/setup.ts": "ffce21396805c5e782182fa807bfa8406401de17a1b91aa0ebaf9c7fea175b63",
+    "src/lib/game/cards.ts": "d50223a2806b3cc1b5208f27c06b47d5ff918d3d92ceb874e68bfebb433a34da",
+    "src/lib/game/expansion-cards.ts": "1767af16e9c23d58d1f88369d37013aeab744e78e5ed497541c6402a702b53ce"
+  }
+}

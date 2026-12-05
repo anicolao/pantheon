@@ -277,7 +277,7 @@ test('Worship commands authenticate, serialize payment, and retry a topdeck choi
       const choice={type:'choice/resolved' as const,choiceId:state.turn.choice!.id,targets:['oracles-acolyte']};
       await appendGameCommand(db,'worship-stream',uid,'gain',choice);await appendGameCommand(db,'worship-stream',uid,'gain',choice);
       await expect(appendGameCommand(db,'worship-stream',uid,'stale-browse',browse)).rejects.toThrow();
-      const events=await history();state=replaySetup(events);expect(state.decks[uid].deck[0].cardId).toBe('oracles-acolyte');expect(events.filter(event=>event.type==='god/worshipped')).toHaveLength(1);expect(state.supply['oracles-acolyte']).toBe(7);expect(replaySetup([...events].reverse())).toEqual(state);return;
+      const events=await history();state=replaySetup(events);expect(state.decks[uid].deck[0].cardId).toBe('oracles-acolyte');expect(events.filter(event=>event.type==='god/worshipped')).toHaveLength(1);expect(state.supply['oracles-acolyte']).toBe(5);expect(replaySetup([...events].reverse())).toEqual(state);return;
     }
     await appendGameCommand(db,'worship-stream',uid,`end-${counter++}`,{type:'turn/ended'});state=replaySetup(await history());
   }
